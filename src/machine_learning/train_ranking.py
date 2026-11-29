@@ -9,6 +9,7 @@ from sklearn.ensemble import (GradientBoostingRegressor, RandomForestRegressor, 
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import ElasticNetCV, LassoCV, LinearRegression, Ridge, RidgeCV
 from sklearn.metrics import mean_absolute_error, mean_squared_error
+from sklearn.model_selection import GridSearchCV, TimeSeriesSplit
 from sklearn.neighbors import KNeighborsRegressor
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import SplineTransformer, StandardScaler
@@ -20,20 +21,71 @@ DEFAULT_WINDOW_SIZE = 7
 RANDOM_STATE = 42
 
 
+def _tune_grid(estimator, param_grid):
+    inner_cv = TimeSeriesSplit(n_splits=3)
+    return GridSearchCV(
+        estimator=estimator,
+        param_grid=param_grid,
+        cv=inner_cv,
+        scoring="neg_mean_squared_error",
+    )
+
+
 def get_model_suite():
     linear = Pipeline([("scaler", StandardScaler()), ("m", LinearRegression())])
     ridge = Pipeline([("scaler", StandardScaler()), ("m", RidgeCV(alphas=np.logspace(-2, 3, 20)))])
     lasso = Pipeline([("scaler", StandardScaler()), ("m", LassoCV(cv=3, random_state=RANDOM_STATE, max_iter=2000))])
     elastic_net = Pipeline([("scaler", StandardScaler()), ("m", ElasticNetCV(cv=3, random_state=RANDOM_STATE, max_iter=2000))])
-    pcr = Pipeline([("scaler", StandardScaler()), ("pca", PCA(n_components=3, random_state=RANDOM_STATE)), ("m", LinearRegression())])
-    pls = Pipeline([("scaler", StandardScaler()), ("m", PLSRegression(n_components=3))])
-    mars = Pipeline([("scaler", StandardScaler()), ("splines", SplineTransformer(n_knots=3, degree=1, knots="quantile", include_bias=False)), ("m", RidgeCV(alphas=np.logspace(-2, 3, 20)))])
-    knn = Pipeline([("scaler", StandardScaler()), ("m", KNeighborsRegressor(n_neighbors=7, weights="distance"))])
-    svr = Pipeline([("scaler", StandardScaler()), ("m", SVR(kernel="linear", C=0.1, epsilon=0.1))])
-    rf = RandomForestRegressor(n_estimators=200, min_samples_leaf=3, random_state=RANDOM_STATE, n_jobs=-1)
-    gb = GradientBoostingRegressor(n_estimators=60, learning_rate=0.04, max_depth=2, loss="squared_error", random_state=RANDOM_STATE)
-    voting = VotingRegressor(estimators=[("rf", clone(rf)), ("svr", clone(svr)), ("ridge", clone(ridge))], weights=[0.5, 0.25, 0.25])
-    stacking = StackingRegressor(estimators=[("mars", clone(mars)), ("pcr", clone(pcr)), ("svr", clone(svr)), ("rf", clone(rf))], final_estimator=RidgeCV(alphas=np.logspace(-2, 3, 20)), cv=3,)
+
+    pcr_base = Pipeline([("scaler", StandardScaler()), ("pca", PCA(n_components=3, random_state=RANDOM_STATE)), ("m", LinearRegression())])
+    pcr = _tune_grid(
+        Pipeline([("scaler", StandardScaler()), ("pca", PCA(random_state=RANDOM_STATE)), ("m", LinearRegression())]),
+        {"pca__n_components": [2, 3, 4, 5]},
+    )
+
+    pls = _tune_grid(
+        Pipeline([("scaler", StandardScaler()), ("m", PLSRegression())]),
+        {"m__n_components": [2, 3, 4, 5]},
+    )
+
+    mars_base = Pipeline([("scaler", StandardScaler()), ("splines", SplineTransformer(n_knots=3, degree=1, knots="quantile", include_bias=False)), ("m", RidgeCV(alphas=np.logspace(-2, 3, 20)))])
+    mars = _tune_grid(
+        Pipeline([("scaler", StandardScaler()), ("splines", SplineTransformer(degree=1, knots="quantile", include_bias=False)), ("m", RidgeCV(alphas=np.logspace(-2, 3, 20)))]),
+        {"splines__n_knots": [2, 3, 4, 5]},
+    )
+
+    knn = _tune_grid(
+        Pipeline([("scaler", StandardScaler()), ("m", KNeighborsRegressor(weights="distance"))]),
+        {"m__n_neighbors": [5, 7, 11, 15, 21]},
+    )
+
+    svr_base = Pipeline([("scaler", StandardScaler()), ("m", SVR(kernel="linear", C=0.1, epsilon=0.1))])
+    svr = _tune_grid(
+        Pipeline([("scaler", StandardScaler()), ("m", SVR(kernel="linear"))]),
+        {"m__C": [0.05, 0.1, 0.25, 0.5], "m__epsilon": [0.05, 0.1]},
+    )
+
+    rf_base = RandomForestRegressor(n_estimators=60, max_depth=4, min_samples_leaf=3, random_state=RANDOM_STATE)
+    rf = _tune_grid(
+        RandomForestRegressor(n_estimators=80, min_samples_leaf=3, random_state=RANDOM_STATE),
+        {"max_depth": [3, 4, 6, None]},
+    )
+
+    gb = _tune_grid(
+        GradientBoostingRegressor(learning_rate=0.04, loss="squared_error", random_state=RANDOM_STATE),
+        {"n_estimators": [50, 80], "max_depth": [2, 3]},
+    )
+
+    voting = _tune_grid(
+        VotingRegressor(estimators=[("rf", clone(rf_base)), ("svr", clone(svr_base)), ("ridge", clone(ridge))]),
+        {"weights": [[0.5, 0.25, 0.25], [0.34, 0.33, 0.33], [0.25, 0.35, 0.40]]},
+    )
+
+    stacking = StackingRegressor(
+        estimators=[("mars", clone(mars_base)), ("pcr", clone(pcr_base)), ("svr", clone(svr_base)), ("rf", clone(rf_base))],
+        final_estimator=RidgeCV(alphas=np.logspace(-2, 3, 20)),
+        cv=3,
+    )
 
     return {
         "PLSRegression": pls,
@@ -48,7 +100,7 @@ def get_model_suite():
         "LassoCV": lasso,
         "RandomForest": rf,
         "GradientBoosting": gb,
-        "KNN (k=7)": knn
+        "KNN": knn,
     }
 
 
@@ -270,7 +322,7 @@ def build_tuned_estimator(param_name, val, n_features):
     if param_name == "KNN_neighbors":
         return Pipeline([("scaler", StandardScaler()), ("m", KNeighborsRegressor(n_neighbors=val, weights="distance"))])
     if param_name == "RandomForest_max_depth":
-        return RandomForestRegressor(n_estimators=150, max_depth=val, min_samples_leaf=2, random_state=RANDOM_STATE, n_jobs=-1)
+        return RandomForestRegressor(n_estimators=150, max_depth=val, min_samples_leaf=2, random_state=RANDOM_STATE)
     if param_name == "SVR_C":
         return Pipeline([("scaler", StandardScaler()), ("m", SVR(kernel="linear", C=val, epsilon=0.1))])
     return None
@@ -440,5 +492,7 @@ def evaluate_time_windows(cleaned_datasets, feature_list):
                 "baseline_rank_mae": mean_base_rmae,
                 "wilcoxon_p_value": w_p,
             })
+
+        print(f"  Completed window: {cfg['name']}", flush=True)
 
     return pd.DataFrame(records)

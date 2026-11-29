@@ -1,11 +1,11 @@
 season,tmID,predicted_rank,actual_rank,rank_discrepancy_spots,miss_direction,sports_analytics_explanation
+2008,BOS,24,2,22,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
 2009,PHO,26,4,22,Overperformed vs Prediction,Tip-off of franchise turnaround under Dave Tippett & Bryzgalov Vezina season.
-2001,NYI,30,8,21,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
-2008,BOS,23,2,21,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
 2003,SJS,24,3,20,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
+2001,NYI,29,8,20,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
 2006,PIT,29,9,20,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
 2007,PHI,30,10,19,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
-2005,BOS,7,25,18,Underperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
+2005,BOS,6,25,19,Underperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
 2000,FLO,9,26,17,Underperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
 2008,DAL,5,22,17,Underperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
-2007,MTL,20,3,17,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
+2009,CAR,7,24,17,Underperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
