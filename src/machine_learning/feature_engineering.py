@@ -1,276 +1,184 @@
-from __future__ import annotations
-
-from typing import Dict, List
-
+import itertools
 import numpy as np
 import pandas as pd
 
 
 TARGET_COLUMN = "target_PtsPct"
+ID_COLUMNS = ["tmID", "franchID", "year"]
 
-ID_COLUMNS = ["tmID", "year"]
-
-LAST_SEASON_FEATURES = ["PtsPct_Lag1"]
-TWO_SEASON_FEATURES = ["PtsPct_2Y_Avg"]
-
-EXTENDED_FEATURES = [
-    "PtsPct_2Y_Avg",
-    "PtsPct_Trend",
+CANDIDATE_FEATURES = [
+    "Pyth_PtsPct_Lag1",
+    "SpecialTeams_Index_Lag1",
+    "GA_PerGame_Lag1",
+    "PDO_Lag1",
+    "Team_SV_Pct_Lag1",
+    "PIM_PerGame_Lag1",
+    "Top3_Pts_Lag1",
     "GoalDiffPerGame_Lag1",
-    "GoalsAgainstPerGame_Lag1",
-    "PenaltyMinutesPerGame_Lag1",
+    "Made_Playoffs_Lag1"
 ]
 
-FEATURE_SETS: Dict[str, List[str]] = {
-    "LastSeason": LAST_SEASON_FEATURES.copy(),
-    "TwoSeasonAverage": TWO_SEASON_FEATURES.copy(),
-    "Extended": EXTENDED_FEATURES.copy(),
-}
 
-_REQUIRED_COLUMNS = ["year", "tmID", "G", "Pts"]
-_OPTIONAL_NUMERIC_COLUMNS = ["GF", "GA", "PIM"]
+def add_team_formulas(teams):
+    teams["PtsPct"] = teams["Pts"] / (2.0 * teams["G"])
+
+    # k = 2.15 is a standard hockey Pythagorean exponent
+    gf = np.maximum(teams["GF"], 1.0)
+    ga = np.maximum(teams["GA"], 1.0)
+    teams["Pyth_PtsPct"] = (gf ** 2.15) / ((gf ** 2.15) + (ga ** 2.15))
+    teams["Pyth_Luck"] = teams["PtsPct"] - teams["Pyth_PtsPct"]
+    teams["GoalRatio"] = gf / (gf + ga)
+
+    teams["GoalDiffPerGame"] = (teams["GF"] - teams["GA"]) / teams["G"]
+    teams["GA_PerGame"] = teams["GA"] / teams["G"]
+    teams["GF_PerGame"] = teams["GF"] / teams["G"]
+    teams["PIM_PerGame"] = teams["PIM"] / teams["G"]
+
+    pp_pct = np.where(teams["PPC"] > 0, teams["PPG"] / teams["PPC"], np.nan)
+    pk_pct = np.where(teams["PKC"] > 0, 1.0 - (teams["PKG"] / teams["PKC"]), np.nan)
+    teams["SpecialTeams_Index"] = pp_pct + pk_pct
+
+    if "playoff" in teams.columns:
+        teams["Made_Playoffs"] = teams["playoff"].notna().astype(float)
+    else:
+        teams["Made_Playoffs"] = 0.0
+
+    return teams
 
 
-def _numeric_column(df: pd.DataFrame, column: str) -> pd.Series:
-    """Return a numeric column, or an all-NaN series if it is unavailable."""
-    if column not in df.columns:
-        return pd.Series(np.nan, index=df.index, dtype="float64")
-    return pd.to_numeric(df[column], errors="coerce").astype("float64")
+def add_goalie_features(teams, goalies):
+    if goalies is None or "SA" not in goalies.columns or "GA" not in goalies.columns:
+        teams["Team_SV_Pct"] = np.nan
+        return teams
+
+    g_nhl = goalies.copy()
+    g_nhl["SA"] = pd.to_numeric(g_nhl["SA"], errors="coerce")
+    g_nhl["GA"] = pd.to_numeric(g_nhl["GA"], errors="coerce")
+
+    tm_g = g_nhl.groupby(["year", "tmID"])[["GA", "SA"]].sum().reset_index()
+    tm_g["Team_SV_Pct"] = (tm_g["SA"] - tm_g["GA"]) / tm_g["SA"].replace(0, np.nan)
+
+    return teams.merge(tm_g[["year", "tmID", "Team_SV_Pct"]], on=["year", "tmID"], how="left")
 
 
-def _prepare_team_seasons(teams_df: pd.DataFrame) -> pd.DataFrame:
-    """Validate and calculate season-level metrics from the cleaned Teams table."""
-    if not isinstance(teams_df, pd.DataFrame):
-        raise TypeError("teams_df must be a pandas DataFrame.")
+def add_scoring_features(teams, scoring):
+    if scoring is None or "SOG" not in scoring.columns or "Pts" not in scoring.columns:
+        teams["Top3_Pts"] = np.nan
+        teams["Team_SOG"] = np.nan
+    else:
+        sc_nhl = scoring.copy()
+        for col in ["Pts", "SOG", "GP"]:
+            sc_nhl[col] = pd.to_numeric(sc_nhl[col], errors="coerce")
 
-    missing = [column for column in _REQUIRED_COLUMNS if column not in teams_df.columns]
-    if missing:
-        raise ValueError(
-            "The Teams DataFrame is missing required columns: " + ", ".join(missing)
+        top3 = (
+            sc_nhl.sort_values(["year", "tmID", "Pts"], ascending=[True, True, False])
+            .groupby(["year", "tmID"])
+            .head(3)
+            .groupby(["year", "tmID"])["Pts"]
+            .sum()
+            .reset_index()
+            .rename(columns={"Pts": "Top3_Pts"})
         )
-
-    df = teams_df.copy()
-
-    df["tmID"] = df["tmID"].astype("string").str.strip()
-    df["year"] = pd.to_numeric(df["year"], errors="coerce")
-    df["G"] = pd.to_numeric(df["G"], errors="coerce")
-    df["Pts"] = pd.to_numeric(df["Pts"], errors="coerce")
-
-    non_integer_years = df["year"].notna() & (df["year"] % 1 != 0)
-    if non_integer_years.any():
-        examples = df.loc[non_integer_years, "year"].head(5).tolist()
-        raise ValueError(f"'year' contains non-integer values, for example: {examples}")
-
-    df = df.dropna(subset=["year", "tmID", "G", "Pts"]).copy()
-    df = df[df["tmID"].ne("") & df["G"].gt(0)].copy()
-    df["year"] = df["year"].astype("int64")
-
-    for column in _OPTIONAL_NUMERIC_COLUMNS:
-        df[column] = _numeric_column(df, column)
-
-    duplicate_mask = df.duplicated(subset=["tmID", "year"], keep=False)
-    if duplicate_mask.any():
-        examples = (
-            df.loc[duplicate_mask, ["tmID", "year"]]
-            .drop_duplicates()
-            .head(10)
-            .to_dict("records")
+        tm_sog = (
+            sc_nhl.groupby(["year", "tmID"])["SOG"]
+            .sum()
+            .reset_index()
+            .rename(columns={"SOG": "Team_SOG"})
         )
-        raise ValueError(
-            "Teams contains more than one record for a team-season. "
-            f"Resolve these duplicates before feature engineering. Examples: {examples}"
-        )
+        teams = teams.merge(top3[["year", "tmID", "Top3_Pts"]], on=["year", "tmID"], how="left")
+        teams = teams.merge(tm_sog[["year", "tmID", "Team_SOG"]], on=["year", "tmID"], how="left")
 
-    df["PtsPct"] = df["Pts"] / (2.0 * df["G"])
-
-    df["GoalDiffPerGame"] = (df["GF"] - df["GA"]) / df["G"]
-    df["GoalsAgainstPerGame"] = df["GA"] / df["G"]
-    df["PenaltyMinutesPerGame"] = df["PIM"] / df["G"]
-
-    invalid_pct = df["PtsPct"].notna() & ~df["PtsPct"].between(0, 1)
-    if invalid_pct.any():
-        examples = df.loc[invalid_pct, ["tmID", "year", "Pts", "G", "PtsPct"]].head(5)
-        raise ValueError(
-            "Calculated PtsPct falls outside [0, 1]. Check Pts and G. "
-            f"Examples: {examples.to_dict('records')}"
-        )
-
-    return df[
-        [
-            "tmID",
-            "year",
-            "PtsPct",
-            "GoalDiffPerGame",
-            "GoalsAgainstPerGame",
-            "PenaltyMinutesPerGame",
-        ]
-    ].sort_values(["tmID", "year"]).reset_index(drop=True)
+    teams["Shooting_Pct"] = teams["GF"] / teams["Team_SOG"].replace(0, np.nan)
+    teams["PDO"] = teams["Shooting_Pct"] + teams["Team_SV_Pct"]
+    return teams
 
 
-def build_ranking_dataset(
-    teams_df: pd.DataFrame,
-    start_year: int = 1995,
-    require_two_seasons: bool = False,
-    verbose: bool = True,
-) -> pd.DataFrame:
-    """Build a leakage-safe, supervised dataset for next-season prediction.
+def add_franchise_lags(teams):
+    # Grouping by franchID keeps continuity across team relocations and the 2004 lockout
+    teams = teams.sort_values(["franchID", "year"]).reset_index(drop=True)
 
-    Each output row describes a team in target season ``year``. For that row:
+    cols_to_lag1 = [
+        "PtsPct", "Pyth_PtsPct", "Pyth_Luck", "GoalRatio",
+        "GoalDiffPerGame", "GA_PerGame", "GF_PerGame", "PIM_PerGame",
+        "SpecialTeams_Index", "Team_SV_Pct", "Shooting_Pct", "PDO",
+        "Top3_Pts", "Made_Playoffs",
+    ]
+    for col in cols_to_lag1:
+        teams[f"{col}_Lag1"] = teams.groupby("franchID")[col].shift(1)
 
-    * ``PtsPct_Lag1`` and the three per-game statistics come from year - 1.
-    * ``PtsPct_Lag2`` comes from year - 2.
-    * ``PtsPct_2Y_Avg`` is the unweighted average of the previous two seasons.
-    * ``PtsPct_Trend`` is previous season minus the season before it.
-    * ``target_PtsPct`` is the actual points percentage in the target season.
+    teams["PtsPct_Lag2"] = teams.groupby("franchID")["PtsPct"].shift(2)
+    teams["PtsPct_Lag3"] = teams.groupby("franchID")["PtsPct"].shift(3)
+    teams["PtsPct_Trend"] = teams["PtsPct_Lag1"] - teams["PtsPct_Lag2"]
 
-    Exact year joins are used: a team's record from two seasons ago is not
-    treated as its record from last season when an intervening season is absent.
-
-    Parameters
-    ----------
-    teams_df:
-        Cleaned ``Teams`` DataFrame (for example, ``cleaned_datasets["Teams"]``).
-    start_year:
-        First target season to include. The default follows the notebook's
-        decision to focus the modelling period on 1995 onwards. Historical
-        seasons before this year are still used to build lagged features.
-    require_two_seasons:
-        If True, retain only rows with points-percentage history for both
-        preceding seasons (useful for a strict complete-history experiment).
-        If False (default), retain all target team-seasons and leave unavailable
-        historical features as NaN. This avoids silently excluding expansion or
-        renamed teams; the training pipeline must impute using training-fold
-        statistics only.
-    verbose:
-        Print a short summary of rows retained and excluded.
-
-    Returns
-    -------
-    pandas.DataFrame
-        A DataFrame sorted by target ``year`` and ``tmID``. It contains the ID
-        columns, engineered features, and ``target_PtsPct``. The original
-        ``rank`` column is deliberately not used.
-    """
-    if not isinstance(start_year, (int, np.integer)):
-        raise TypeError("start_year must be an integer.")
-
-    season_metrics = _prepare_team_seasons(teams_df)
-
-    target = season_metrics[["tmID", "year", "PtsPct"]].rename(
-        columns={"PtsPct": TARGET_COLUMN}
+    lag2_filled = teams["PtsPct_Lag2"].fillna(teams["PtsPct_Lag1"])
+    lag3_filled = teams["PtsPct_Lag3"].fillna(lag2_filled)
+    teams["PtsPct_Weighted3Y"] = (
+        0.6 * teams["PtsPct_Lag1"]
+        + 0.3 * lag2_filled
+        + 0.1 * lag3_filled
     )
-    target = target[target["year"] >= int(start_year)].copy()
+    return teams
 
-    lag1 = season_metrics[
-        [
-            "tmID",
-            "year",
-            "PtsPct",
-            "GoalDiffPerGame",
-            "GoalsAgainstPerGame",
-            "PenaltyMinutesPerGame",
-        ]
-    ].copy()
-    lag1["year"] = lag1["year"] + 1
-    lag1 = lag1.rename(
-        columns={
-            "PtsPct": "PtsPct_Lag1",
-            "GoalDiffPerGame": "GoalDiffPerGame_Lag1",
-            "GoalsAgainstPerGame": "GoalsAgainstPerGame_Lag1",
-            "PenaltyMinutesPerGame": "PenaltyMinutesPerGame_Lag1",
-        }
-    )
 
-    lag2 = season_metrics[["tmID", "year", "PtsPct"]].copy()
-    lag2["year"] = lag2["year"] + 2
-    lag2 = lag2.rename(columns={"PtsPct": "PtsPct_Lag2"})
+def build_ranking_dataset(data, start_year=1995, verbose=True):
+    if isinstance(data, pd.DataFrame):
+        teams = data.copy()
+        goalies = None
+        scoring = None
+    elif isinstance(data, dict):
+        teams = data["Teams"].copy()
+        goalies = data.get("Goalies")
+        scoring = data.get("Scoring")
+    else:
+        raise TypeError("data must be a DataFrame or a dict containing 'Teams'.")
 
-    result = target.merge(
-        lag1,
-        on=["tmID", "year"],
-        how="left",
-        validate="one_to_one",
-    ).merge(
-        lag2,
-        on=["tmID", "year"],
-        how="left",
-        validate="one_to_one",
-    )
+    numeric_cols = [
+        "year", "G", "W", "L", "T", "OTL", "Pts", "GF", "GA", "PIM",
+        "PPG", "PPC", "PKG", "PKC", "SoW",
+    ]
+    for col in numeric_cols:
+        if col in teams.columns:
+            teams[col] = pd.to_numeric(teams[col], errors="coerce")
 
-    # In 2005, the 2004 season is absent (NHL lockout). For derived features,
-    # use the last available season instead of leaving every team with the
-    # same all-NaN inputs. Keep PtsPct_Lag1 itself missing to preserve the
-    # exact-year feature semantics.
-    lag1_fallback = result["PtsPct_Lag1"].fillna(result["PtsPct_Lag2"])
-    result["PtsPct_2Y_Avg"] = (
-        lag1_fallback + result["PtsPct_Lag2"]
-    ) / 2.0
-    result["PtsPct_Trend"] = lag1_fallback - result["PtsPct_Lag2"]
+    teams = teams.dropna(subset=["year", "tmID", "G", "Pts"]).copy()
+    teams = teams[teams["G"] > 0].copy()
 
-    rows_before_history_filter = len(result)
-    incomplete_history = result[["PtsPct_Lag1", "PtsPct_Lag2"]].isna().any(axis=1)
-    incomplete_history_count = int(incomplete_history.sum())
-    if require_two_seasons:
-        result = result.loc[~incomplete_history].copy()
+    if "franchID" not in teams.columns or teams["franchID"].isna().all():
+        teams["franchID"] = teams["tmID"]
+    else:
+        teams["franchID"] = teams["franchID"].fillna(teams["tmID"])
 
+    teams = add_team_formulas(teams)
+    teams = add_goalie_features(teams, goalies)
+    teams = add_scoring_features(teams, scoring)
+    teams = add_franchise_lags(teams)
+
+    teams[TARGET_COLUMN] = teams["PtsPct"]
+    teams["target_Points"] = teams["Pts"]
+
+    result = teams[teams["year"] >= int(start_year)].copy()
     result = result.sort_values(["year", "tmID"]).reset_index(drop=True)
 
-    output_columns = [
-        "tmID",
-        "year",
-        "target_PtsPct",
-        "PtsPct_Lag1",
-        "PtsPct_Lag2",
-        "PtsPct_2Y_Avg",
-        "PtsPct_Trend",
-        "GoalDiffPerGame_Lag1",
-        "GoalsAgainstPerGame_Lag1",
-        "PenaltyMinutesPerGame_Lag1",
-    ]
-    result = result[output_columns]
-
     if verbose:
-        excluded = rows_before_history_filter - len(result)
-        if result.empty:
-            print(
-                "Feature engineering produced 0 rows. Check that Teams contains "
-                "at least two historical seasons before start_year."
-            )
-        else:
-            print("=== Feature Engineering Summary ===")
-            print(f"Target seasons: {result['year'].min()}–{result['year'].max()}")
-            print(f"Team-season examples created: {len(result):,}")
-            if require_two_seasons:
-                print(f"Rows excluded for missing two-season history: {excluded:,}")
-            else:
-                print(f"Rows with incomplete two-season history (kept): {incomplete_history_count:,}")
-                print("Note: impute missing features inside each training fold, not before walk-forward validation.")
-            print(f"Teams represented: {result['tmID'].nunique():,}")
-            missing_optional = [
-                feature
-                for feature in [
-                    "GoalDiffPerGame_Lag1",
-                    "GoalsAgainstPerGame_Lag1",
-                    "PenaltyMinutesPerGame_Lag1",
-                ]
-                if result[feature].isna().all()
-            ]
-            if missing_optional:
-                print(
-                    "Warning: no values available for optional feature(s): "
-                    + ", ".join(missing_optional)
-                )
+        print("=== Feature Engineering Summary ===")
+        print(f"Target seasons: {result['year'].min()}-{result['year'].max()}")
+        print(f"Team-season examples: {len(result):,}")
+        print(f"Teams represented: {result['tmID'].nunique():,}")
 
     return result
 
 
-def get_feature_sets() -> Dict[str, List[str]]:
-    """Return a fresh copy of the predefined feature configurations."""
-    return {name: columns.copy() for name, columns in FEATURE_SETS.items()}
+def get_all_feature_combinations():
+    combinations = {}
+    combo_id = 0
 
+    for k in range(len(CANDIDATE_FEATURES) + 1):
+        for subset in itertools.combinations(CANDIDATE_FEATURES, k):
+            feature_list = ["PtsPct_Lag1"]
+            for feat in subset:
+                feature_list.append(feat)
+            name = f"Combo_{combo_id:02d} ({len(feature_list)} feats)"
+            combinations[name] = feature_list
+            combo_id += 1
 
-if __name__ == "__main__":
-    print(
-        "Import build_ranking_dataset from feature_engineering.py and pass "
-        "cleaned_datasets['Teams']."
-    )
+    return combinations

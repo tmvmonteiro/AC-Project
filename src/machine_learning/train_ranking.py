@@ -1,435 +1,444 @@
-from __future__ import annotations
-
-from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Union
-import warnings
-
+import time
 import numpy as np
 import pandas as pd
+from scipy import stats
 from sklearn.base import clone
-from sklearn.ensemble import (
-    GradientBoostingRegressor,
-    RandomForestRegressor,
-    VotingRegressor,
-)
+from sklearn.cross_decomposition import PLSRegression
+from sklearn.decomposition import PCA
+from sklearn.ensemble import (GradientBoostingRegressor, RandomForestRegressor, StackingRegressor, VotingRegressor)
 from sklearn.impute import SimpleImputer
-from sklearn.linear_model import LinearRegression
-from sklearn.pipeline import Pipeline
-from sklearn.dummy import DummyRegressor
+from sklearn.linear_model import ElasticNetCV, LassoCV, LinearRegression, Ridge, RidgeCV
 from sklearn.metrics import mean_absolute_error, mean_squared_error
+from sklearn.neighbors import KNeighborsRegressor
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import SplineTransformer, StandardScaler
+from sklearn.svm import SVR
 
-from feature_engineering import (
-    TARGET_COLUMN,
-    build_ranking_dataset,
-    get_feature_sets,
-)
+from feature_engineering import (TARGET_COLUMN, build_ranking_dataset, get_all_feature_combinations)
 
-
-DEFAULT_START_YEAR = 1995
-DEFAULT_WINDOW_SIZE = 9
+DEFAULT_WINDOW_SIZE = 7
 RANDOM_STATE = 42
 
-def _make_estimators() -> Dict[str, Any]:
-    """Create fresh estimator instances for a single training fold."""
-    random_forest = RandomForestRegressor(
-        n_estimators=300,
-        min_samples_leaf=2,
-        random_state=RANDOM_STATE,
-        n_jobs=-1,
-    )
-    gradient_boosting = GradientBoostingRegressor(
-        n_estimators=100,
-        learning_rate=0.05,
-        max_depth=2,
-        loss="squared_error",
-        random_state=RANDOM_STATE,
-    )
-    linear_regression = LinearRegression()
 
-    ensemble = VotingRegressor(
-        estimators=[
-            ("random_forest", clone(random_forest)),
-            ("gradient_boosting", clone(gradient_boosting)),
-            ("linear_regression", clone(linear_regression)),
-        ],
-        weights=None,
-    )
+def get_model_suite():
+    linear = Pipeline([("scaler", StandardScaler()), ("m", LinearRegression())])
+    ridge = Pipeline([("scaler", StandardScaler()), ("m", RidgeCV(alphas=np.logspace(-2, 3, 20)))])
+    lasso = Pipeline([("scaler", StandardScaler()), ("m", LassoCV(cv=3, random_state=RANDOM_STATE, max_iter=2000))])
+    elastic_net = Pipeline([("scaler", StandardScaler()), ("m", ElasticNetCV(cv=3, random_state=RANDOM_STATE, max_iter=2000))])
+    pcr = Pipeline([("scaler", StandardScaler()), ("pca", PCA(n_components=3, random_state=RANDOM_STATE)), ("m", LinearRegression())])
+    pls = Pipeline([("scaler", StandardScaler()), ("m", PLSRegression(n_components=3))])
+    mars = Pipeline([("scaler", StandardScaler()), ("splines", SplineTransformer(n_knots=3, degree=1, knots="quantile", include_bias=False)), ("m", RidgeCV(alphas=np.logspace(-2, 3, 20)))])
+    knn = Pipeline([("scaler", StandardScaler()), ("m", KNeighborsRegressor(n_neighbors=7, weights="distance"))])
+    svr = Pipeline([("scaler", StandardScaler()), ("m", SVR(kernel="linear", C=0.1, epsilon=0.1))])
+    rf = RandomForestRegressor(n_estimators=200, min_samples_leaf=3, random_state=RANDOM_STATE, n_jobs=-1)
+    gb = GradientBoostingRegressor(n_estimators=60, learning_rate=0.04, max_depth=2, loss="squared_error", random_state=RANDOM_STATE)
+    voting = VotingRegressor(estimators=[("rf", clone(rf)), ("svr", clone(svr)), ("ridge", clone(ridge))], weights=[0.5, 0.25, 0.25])
+    stacking = StackingRegressor(estimators=[("mars", clone(mars)), ("pcr", clone(pcr)), ("svr", clone(svr)), ("rf", clone(rf))], final_estimator=RidgeCV(alphas=np.logspace(-2, 3, 20)), cv=3,)
 
     return {
-        "MeanBaseline": DummyRegressor(strategy="mean"),
-        "LinearRegression": linear_regression,
-        "RandomForest": random_forest,
-        "GradientBoosting": gradient_boosting,
-        "Ensemble": ensemble,
+        "PLSRegression": pls,
+        "RidgeCV": ridge,
+        "StackingEnsemble": stacking,
+        "SVR (Linear)": svr,
+        "VotingEnsemble": voting,
+        "LinearRegression": linear,
+        "ElasticNetCV": elastic_net,
+        "MARS (Splines+Ridge)": mars,
+        "PCR (PCA+OLS)": pcr,
+        "LassoCV": lasso,
+        "RandomForest": rf,
+        "GradientBoosting": gb,
+        "KNN (k=7)": knn
     }
 
 
-def _make_pipeline(estimator: Any) -> Pipeline:
-    """Fit imputation only on the training fold, then fit the estimator."""
-    return Pipeline(
-        steps=[
-            ("imputer", SimpleImputer(strategy="median")),
-            ("model", estimator),
-        ]
-    )
+def make_pipeline(model):
+    return Pipeline([("imputer", SimpleImputer(strategy="median")), ("model", model)])
 
-def _prepare_ranking_data(
-    data: Union[pd.DataFrame, Mapping[str, pd.DataFrame]],
-    start_year: int,
-    target_col: str,
-) -> pd.DataFrame:
-    """Accept either an engineered DataFrame or cleaned datasets dictionary."""
-    if isinstance(data, pd.DataFrame):
-        ranking_data = data.copy()
-    elif isinstance(data, Mapping):
-        if "Teams" not in data:
-            raise KeyError(
-                "The datasets dictionary must contain a 'Teams' DataFrame. "
-                "Pass cleaned_datasets or an engineered ranking DataFrame."
-            )
-        ranking_data = build_ranking_dataset(
-            data["Teams"], start_year=start_year, verbose=False
-        )
+
+def compute_metrics(actual, predicted, team_ids):
+    # .ravel() flattens 2D output arrays returned by models like PLSRegression
+    actual_arr = np.asarray(actual, dtype=float).ravel()
+    pred_arr = np.asarray(predicted, dtype=float).ravel()
+
+    act_ranks = pd.Series(actual_arr).rank(ascending=False, method="average").to_numpy()
+    pred_ranks = pd.Series(pred_arr).rank(ascending=False, method="average").to_numpy()
+
+    if len(act_ranks) < 2 or pd.Series(pred_ranks).nunique() < 2:
+        spearman = float("nan")
     else:
-        raise TypeError(
-            "data must be an engineered pandas DataFrame or a dictionary "
-            "containing the cleaned 'Teams' DataFrame."
-        )
+        spearman = float(pd.Series(act_ranks).corr(pd.Series(pred_ranks), method="pearson"))
 
-    if target_col == "rank":
-        raise ValueError(
-            "Do not use Teams.rank as the target: it is a divisional rank. "
-            f"Use '{TARGET_COLUMN}' (points percentage) instead."
-        )
+    rank_mae = float(np.mean(np.abs(act_ranks - pred_ranks)))
+    mae = float(mean_absolute_error(actual_arr, pred_arr))
+    mse = float(mean_squared_error(actual_arr, pred_arr))
+    rmse = float(np.sqrt(mse))
 
-    required = {"year", "tmID", target_col}
-    missing = sorted(required.difference(ranking_data.columns))
-    if missing:
-        raise ValueError(
-            "The ranking dataset is missing required column(s): " + ", ".join(missing)
-        )
-
-    ranking_data = ranking_data.copy()
-    ranking_data["year"] = pd.to_numeric(ranking_data["year"], errors="coerce")
-    ranking_data[target_col] = pd.to_numeric(
-        ranking_data[target_col], errors="coerce"
-    )
-    ranking_data = ranking_data.dropna(subset=["year", "tmID", target_col]).copy()
-
-    non_integer_year = ranking_data["year"] % 1 != 0
-    if non_integer_year.any():
-        raise ValueError("The 'year' column must contain integer season identifiers.")
-
-    ranking_data["year"] = ranking_data["year"].astype(int)
-    ranking_data = ranking_data[ranking_data["year"] >= int(start_year)].copy()
-    ranking_data["tmID"] = ranking_data["tmID"].astype(str).str.strip()
-    ranking_data = ranking_data[ranking_data["tmID"].ne("")].copy()
-
-    if target_col == TARGET_COLUMN:
-        invalid_target = ~ranking_data[target_col].between(0.0, 1.0)
-        if invalid_target.any():
-            examples = ranking_data.loc[invalid_target, ["tmID", "year", target_col]].head(5)
-            raise ValueError(
-                f"'{target_col}' must be between 0 and 1. Check the target calculation. "
-                f"Examples: {examples.to_dict('records')}"
-            )
-
-    duplicated = ranking_data.duplicated(["tmID", "year"], keep=False)
-    if duplicated.any():
-        examples = ranking_data.loc[duplicated, ["tmID", "year"]].head(8)
-        raise ValueError(
-            "The ranking dataset has duplicate team-season rows. Examples: "
-            f"{examples.to_dict('records')}"
-        )
-
-    if ranking_data.empty:
-        raise ValueError("No usable team-season rows remain after input validation.")
-
-    return ranking_data.sort_values(["year", "tmID"]).reset_index(drop=True)
-
-
-def _spearman_correlation(actual: Sequence[float], predicted: Sequence[float]) -> float:
-    """Calculate within-season Spearman correlation, safely handling ties."""
-    actual_series = pd.Series(np.asarray(actual, dtype=float))
-    predicted_series = pd.Series(np.asarray(predicted, dtype=float))
-    if len(actual_series) < 2:
-        return float("nan")
-
-    actual_ranks = actual_series.rank(method="average")
-    predicted_ranks = predicted_series.rank(method="average")
-    if actual_ranks.nunique() < 2 or predicted_ranks.nunique() < 2:
-        return float("nan")
-    return float(actual_ranks.corr(predicted_ranks, method="pearson"))
-
-
-def _rank_mae(actual: Sequence[float], predicted: Sequence[float]) -> float:
-    """Mean absolute error between actual and predicted league positions."""
-    actual_ranks = pd.Series(np.asarray(actual, dtype=float)).rank(
-        ascending=False, method="average"
-    )
-    predicted_ranks = pd.Series(np.asarray(predicted, dtype=float)).rank(
-        ascending=False, method="average"
-    )
-    return float(np.mean(np.abs(actual_ranks.to_numpy() - predicted_ranks.to_numpy())))
-
-
-def _calculate_metrics(
-    actual: Sequence[float],
-    predicted: Sequence[float],
-    team_ids: Sequence[str],
-    train_size: int,
-    features_used: Optional[Sequence[str]] = None,
-) -> Dict[str, Any]:
-    """Return regression and ranking metrics plus the values needed downstream."""
-    actual_array = np.asarray(actual, dtype=float)
-    predicted_array = np.asarray(predicted, dtype=float)
+    mean_y = float(np.mean(actual_arr))
+    if mean_y != 0:
+        cv_pct = float((rmse / mean_y) * 100.0)
+    else:
+        cv_pct = float("nan")
 
     return {
-        "mse": float(mean_squared_error(actual_array, predicted_array)),
-        "mae": float(mean_absolute_error(actual_array, predicted_array)),
-        "spearman": _spearman_correlation(actual_array, predicted_array),
-        "rank_mae": _rank_mae(actual_array, predicted_array),
-        "predictions": predicted_array,
-        "actuals": actual_array,
-        "team_ids": np.asarray(team_ids, dtype=str),
-        "n_train": int(train_size),
-        "n_test": int(len(actual_array)),
-        "features_used": list(features_used or []),
+        "spearman": spearman,
+        "rank_mae": rank_mae,
+        "mae": mae,
+        "mse": mse,
+        "rmse": rmse,
+        "cv_pct": cv_pct,
+        "actuals": actual_arr,
+        "predictions": pred_arr,
+        "actual_ranks": act_ranks,
+        "predicted_ranks": pred_ranks,
+        "team_ids": np.asarray(team_ids, dtype=str)
     }
 
-def _baseline_predictions(
-    train_data: pd.DataFrame,
-    test_data: pd.DataFrame,
-    target_col: str,
-) -> Dict[str, np.ndarray]:
-    """Generate last-season and two-season baselines without future information.
 
-    For teams with no usable history, the fallback is the mean target observed
-    in the training period. The two-season baseline falls back to last season
-    first, then to the training mean.
-    """
-    training_mean = float(train_data[target_col].mean())
+def evaluate_feature_combinations_grid(ranking_data, window_size=DEFAULT_WINDOW_SIZE, model_name="RidgeCV"):
+    combinations = get_all_feature_combinations()
+    years = sorted(ranking_data["year"].unique())
+    test_years = years[window_size:]
 
-    if "PtsPct_Lag1" in test_data.columns:
-        last_season = pd.to_numeric(
-            test_data["PtsPct_Lag1"], errors="coerce"
-        ).fillna(training_mean)
-    else:
-        last_season = pd.Series(training_mean, index=test_data.index, dtype=float)
+    base_estimator = get_model_suite()[model_name]
+    rows = []
 
-    if "PtsPct_2Y_Avg" in test_data.columns:
-        two_season = pd.to_numeric(
-            test_data["PtsPct_2Y_Avg"], errors="coerce"
+    for combo_name, feature_list in combinations.items():
+        spearmans = []
+        rank_maes = []
+        maes = []
+
+        for ty in test_years:
+            train_df = ranking_data[ranking_data["year"] < ty]
+            test_df = ranking_data[ranking_data["year"] == ty]
+
+            pipe = make_pipeline(clone(base_estimator))
+            pipe.fit(train_df[feature_list], train_df[TARGET_COLUMN])
+            preds = pipe.predict(test_df[feature_list])
+
+            m = compute_metrics(test_df[TARGET_COLUMN], preds, test_df["tmID"])
+            spearmans.append(m["spearman"])
+            rank_maes.append(m["rank_mae"])
+            maes.append(m["mae"])
+
+        rows.append({
+            "combination": combo_name,
+            "n_features": len(feature_list),
+            "features": ", ".join(feature_list),
+            "mean_spearman": float(np.mean(spearmans)),
+            "mean_rank_mae": float(np.mean(rank_maes)),
+            "mean_mae": float(np.mean(maes))
+        })
+
+    result_df = pd.DataFrame(rows).sort_values("mean_spearman", ascending=False).reset_index(drop=True)
+    return result_df
+
+
+def append_fold_records(by_season_records, detailed_records, season, alg_name, detailed_name, m_train, m_test, fit_ms, predict_ms):
+    by_season_records.append({
+        "season": season,
+        "algorithm": alg_name,
+        "train_spearman": m_train["spearman"],
+        "spearman": m_test["spearman"],
+        "test_spearman": m_test["spearman"],
+        "overfit_gap_spearman": m_train["spearman"] - m_test["spearman"],
+        "train_rank_mae": m_train["rank_mae"],
+        "rank_mae": m_test["rank_mae"],
+        "test_rank_mae": m_test["rank_mae"],
+        "mae": m_test["mae"],
+        "rmse": m_test["rmse"],
+        "cv_pct": m_test["cv_pct"],
+        "fit_time_ms": fit_ms,
+        "predict_time_ms": predict_ms
+    })
+
+    for i in range(len(m_test["team_ids"])):
+        detailed_records.append({
+            "year": season,
+            "tmID": m_test["team_ids"][i],
+            "algorithm": detailed_name,
+            "actual_PtsPct": m_test["actuals"][i],
+            "predicted_PtsPct": m_test["predictions"][i],
+            "actual_rank": m_test["actual_ranks"][i],
+            "predicted_rank": m_test["predicted_ranks"][i]
+        })
+
+
+def walk_forward_algorithm_benchmark(ranking_data, feature_list, window_size=DEFAULT_WINDOW_SIZE):
+    years = sorted(ranking_data["year"].unique())
+    test_years = years[window_size:]
+    models = get_model_suite()
+
+    detailed_records = []
+    by_season_records = []
+
+    for ty in test_years:
+        train_df = ranking_data[ranking_data["year"] < ty]
+        test_df = ranking_data[ranking_data["year"] == ty]
+
+        y_train = train_df[TARGET_COLUMN].to_numpy()
+        y_test = test_df[TARGET_COLUMN].to_numpy()
+        team_ids_train = train_df["tmID"].to_numpy()
+        team_ids_test = test_df["tmID"].to_numpy()
+
+        b_train_preds = train_df["PtsPct_Lag1"].fillna(train_df[TARGET_COLUMN].mean()).to_numpy()
+        b_test_preds = test_df["PtsPct_Lag1"].fillna(train_df[TARGET_COLUMN].mean()).to_numpy()
+        b_m_train = compute_metrics(y_train, b_train_preds, team_ids_train)
+        b_m_test = compute_metrics(y_test, b_test_preds, team_ids_test)
+
+        append_fold_records(
+            by_season_records,
+            detailed_records,
+            ty,
+            "LastSeasonBaseline (Reference)",
+            "LastSeasonBaseline",
+            b_m_train,
+            b_m_test,
+            0.0,
+            0.0
         )
-    else:
-        two_season = pd.Series(np.nan, index=test_data.index, dtype=float)
 
-    two_season = two_season.fillna(last_season).fillna(training_mean)
+        for m_name, estimator in models.items():
+            pipe = make_pipeline(clone(estimator))
 
+            t0 = time.perf_counter()
+            pipe.fit(train_df[feature_list], train_df[TARGET_COLUMN])
+            fit_ms = (time.perf_counter() - t0) * 1000.0
+
+            t2 = time.perf_counter()
+            preds = pipe.predict(test_df[feature_list])
+            predict_ms = (time.perf_counter() - t2) * 1000.0
+
+            train_preds = pipe.predict(train_df[feature_list])
+            m_train = compute_metrics(y_train, train_preds, team_ids_train)
+            m_test = compute_metrics(y_test, preds, team_ids_test)
+
+            append_fold_records(
+                by_season_records,
+                detailed_records,
+                ty,
+                m_name,
+                m_name,
+                m_train,
+                m_test,
+                fit_ms,
+                predict_ms,
+            )
+
+    season_df = pd.DataFrame(by_season_records)
+    pred_df = pd.DataFrame(detailed_records)
+
+    grouped = season_df.groupby("algorithm").agg(
+        mean_spearman=("spearman", "mean"),
+        mean_train_spearman=("train_spearman", "mean"),
+        overfit_gap_spearman=("overfit_gap_spearman", "mean"),
+        mean_rank_mae=("rank_mae", "mean"),
+        mean_train_rank_mae=("train_rank_mae", "mean"),
+        mean_mae=("mae", "mean"),
+        mean_rmse=("rmse", "mean"),
+        mean_cv_pct=("cv_pct", "mean"),
+        mean_fit_time_ms=("fit_time_ms", "mean"),
+        mean_predict_time_ms=("predict_time_ms", "mean")
+    ).reset_index()
+
+    base_row = grouped[grouped["algorithm"] == "LastSeasonBaseline (Reference)"]
+    baseline_spearman = base_row["mean_spearman"].values[0]
+    baseline_rmae = base_row["mean_rank_mae"].values[0]
+
+    grouped["spearman_gain_vs_baseline"] = grouped["mean_spearman"] - baseline_spearman
+    grouped["rank_mae_improvement"] = baseline_rmae - grouped["mean_rank_mae"]
+
+    summary_df = grouped.sort_values("mean_spearman", ascending=False).reset_index(drop=True)
     return {
-        "LastSeasonBaseline": last_season.to_numpy(dtype=float),
-        "TwoSeasonAverageBaseline": two_season.to_numpy(dtype=float),
+        "summary": summary_df,
+        "season_by_season": season_df,
+        "predictions": pred_df,
     }
 
-def walk_forward_train_test(
-    datasets: Union[pd.DataFrame, Mapping[str, pd.DataFrame]],
-    target_col: str = TARGET_COLUMN,
-    window_size: int = DEFAULT_WINDOW_SIZE,
-    window_type: str = "expanding",
-    start_year: int = DEFAULT_START_YEAR,
-    feature_sets: Optional[Mapping[str, Sequence[str]]] = None,
-    verbose: bool = True,
-) -> Dict[int, Dict[str, Dict[str, Dict[str, Any]]]]:
-    """Run one-season-ahead walk-forward validation.
 
-    Parameters
-    ----------
-    datasets:
-        Either the engineered output of ``build_ranking_dataset`` or the
-        cleaned datasets dictionary containing ``datasets['Teams']``.
-    target_col:
-        Must be ``target_PtsPct`` (or the target name used in a custom
-        engineered DataFrame). ``rank`` is explicitly rejected.
-    window_size:
-        Number of prior target seasons required before the first test season.
-        For a sliding window, it is also the number of seasons retained for
-        every subsequent training fold. Default: 9.
-    window_type:
-        ``'expanding'`` uses all prior seasons after the initial window;
-        ``'sliding'`` keeps only the latest ``window_size`` seasons.
-    start_year:
-        Used only when a cleaned datasets dictionary is passed. Historical
-        seasons before this year remain available as lagged feature sources.
-    feature_sets:
-        Optional mapping of feature-set names to column names. By default,
-        uses the three configurations in ``feature_engineering.py``.
-    verbose:
-        Print fold-level progress and metrics.
-
-    Returns
-    -------
-    dict
-        ``results[test_year][feature_set][model_name]`` contains ``mse``,
-        ``mae``, ``spearman``, ``rank_mae``, predictions, actuals, team IDs,
-        and fold metadata. This structure is compatible with the summary
-        function in ``test_ranking.py`` which reads ``mse`` and ``mae``.
-    """
-    if not isinstance(window_size, int) or window_size < 2:
-        raise ValueError("window_size must be an integer of at least 2 seasons.")
-    if window_type not in {"expanding", "sliding"}:
-        raise ValueError("window_type must be either 'expanding' or 'sliding'.")
-
-    ranking_data = _prepare_ranking_data(datasets, start_year, target_col)
-
-    if feature_sets is None:
-        feature_sets = get_feature_sets()
-    else:
-        feature_sets = {name: list(columns) for name, columns in feature_sets.items()}
-
-    if not feature_sets:
-        raise ValueError("At least one feature set must be provided.")
-
-    validated_feature_sets: Dict[str, List[str]] = {}
-    for set_name, columns in feature_sets.items():
-        available = [column for column in columns if column in ranking_data.columns]
-        if not available:
-            warnings.warn(
-                f"Feature set '{set_name}' has no available columns and will be skipped.",
-                RuntimeWarning,
-            )
-            continue
-        validated_feature_sets[set_name] = available
-
-    if not validated_feature_sets:
-        raise ValueError("None of the requested feature sets has usable columns.")
-
-    years = sorted(ranking_data["year"].unique().tolist())
-    if len(years) <= window_size:
-        raise ValueError(
-            f"Only {len(years)} target seasons are available, but at least "
-            f"{window_size + 1} are required for a {window_size}-season initial "
-            "training window and one test season. Check start_year and the data."
-        )
-
-    if verbose:
-        print("=== Walk-Forward Training & Testing ===")
-        print(f"Target: {target_col}")
-        print(f"Seasons: {years[0]}–{years[-1]}")
-        print(f"Validation: {window_type} window ({window_size} initial training seasons)")
-        print(f"Feature sets: {', '.join(validated_feature_sets)}")
-
-    all_results: Dict[int, Dict[str, Dict[str, Dict[str, Any]]]] = {}
-
-    for year_index in range(window_size, len(years)):
-        test_year = years[year_index]
-
-        if window_type == "expanding":
-            train_years = years[:year_index]
-        else:
-            train_years = years[year_index - window_size : year_index]
-
-        train_data = ranking_data[ranking_data["year"].isin(train_years)].copy()
-        test_data = ranking_data[ranking_data["year"].eq(test_year)].copy()
-
-        train_data = train_data.dropna(subset=[target_col])
-        test_data = test_data.dropna(subset=[target_col])
-        if train_data.empty or test_data.empty:
-            if verbose:
-                print(f"Skipping {test_year}: empty training or test fold.")
-            continue
-
-        y_train = train_data[target_col].astype(float)
-        y_test = test_data[target_col].astype(float)
-        team_ids = test_data["tmID"].astype(str).to_numpy()
-
-        if verbose:
-            print(
-                f"\n--- Train: {train_years[0]}–{train_years[-1]} "
-                f"({len(train_data)} team-seasons) | "
-                f"Test: {test_year} ({len(test_data)} teams) ---"
-            )
-
-        all_results[test_year] = {}
-
-        baseline_predictions = _baseline_predictions(train_data, test_data, target_col)
-
-        for feature_set_name, requested_features in validated_feature_sets.items():
-            fold_results: Dict[str, Dict[str, Any]] = {}
-
-            usable_features = []
-            for column in requested_features:
-                train_values = pd.to_numeric(train_data[column], errors="coerce")
-                if train_values.notna().any():
-                    usable_features.append(column)
+def build_tuned_estimator(param_name, val, n_features):
+    if param_name == "MARS_knots":
+        return Pipeline([
+            ("scaler", StandardScaler()),
+            ("splines", SplineTransformer(n_knots=val, degree=1, knots="quantile", include_bias=False)),
+            ("m", RidgeCV(alphas=np.logspace(-2, 3, 20))),
+        ])
+    if param_name == "PLS_components":
+        return Pipeline([("scaler", StandardScaler()), ("m", PLSRegression(n_components=min(val, n_features)))])
+    if param_name == "Ridge_alpha":
+        return Pipeline([("scaler", StandardScaler()), ("m", Ridge(alpha=val))])
+    if param_name == "KNN_neighbors":
+        return Pipeline([("scaler", StandardScaler()), ("m", KNeighborsRegressor(n_neighbors=val, weights="distance"))])
+    if param_name == "RandomForest_max_depth":
+        return RandomForestRegressor(n_estimators=150, max_depth=val, min_samples_leaf=2, random_state=RANDOM_STATE, n_jobs=-1)
+    if param_name == "SVR_C":
+        return Pipeline([("scaler", StandardScaler()), ("m", SVR(kernel="linear", C=val, epsilon=0.1))])
+    return None
 
 
-            for baseline_name, predictions in baseline_predictions.items():
-                fold_results[baseline_name] = _calculate_metrics(
-                    y_test,
-                    predictions,
-                    team_ids,
-                    train_size=len(train_data),
-                    features_used=[],
-                )
+def evaluate_hyperparameter_sensitivity(ranking_data, feature_list, window_size=DEFAULT_WINDOW_SIZE):
+    years = sorted(ranking_data["year"].unique())
+    test_years = years[window_size:]
 
-            if usable_features:
-                X_train = train_data[usable_features].apply(
-                    pd.to_numeric, errors="coerce"
-                )
-                X_test = test_data[usable_features].apply(
-                    pd.to_numeric, errors="coerce"
-                )
+    tuning_grids = {
+        "MARS_knots": [2, 3, 4, 5, 6],
+        "PLS_components": [1, 2, 3, 4, 5, 6, 7],
+        "Ridge_alpha": [0.01, 0.1, 1.0, 10.0, 50.0, 100.0, 500.0, 1000.0],
+        "KNN_neighbors": [3, 5, 7, 9, 12, 15, 21],
+        "RandomForest_max_depth": [2, 3, 4, 6, 8, None],
+        "SVR_C": [0.05, 0.1, 0.25, 0.5, 1.0, 2.0, 5.0]
+    }
 
-                for model_name, estimator in _make_estimators().items():
-                    pipeline = _make_pipeline(estimator)
-                    try:
-                        pipeline.fit(X_train, y_train)
-                        predictions = pipeline.predict(X_test)
-                    except Exception as exc:
-                        raise RuntimeError(
-                            f"Model '{model_name}' failed for feature set "
-                            f"'{feature_set_name}' in test season {test_year}: {exc}"
-                        ) from exc
+    records = []
+    req_cols = list(feature_list) + [TARGET_COLUMN]
 
-                    fold_results[model_name] = _calculate_metrics(
-                        y_test,
-                        predictions,
-                        team_ids,
-                        train_size=len(train_data),
-                        features_used=usable_features,
-                    )
-            else:
-                warnings.warn(
-                    f"No feature has observed training values for '{feature_set_name}' "
-                    f"before {test_year}; model estimates were skipped. Baselines remain available.",
-                    RuntimeWarning,
-                )
+    for param_name, values in tuning_grids.items():
+        for val in values:
+            test_spears = []
+            train_spears = []
+            test_rmaes = []
 
-            all_results[test_year][feature_set_name] = fold_results
+            for ty in test_years:
+                tr = ranking_data[ranking_data["year"] < ty].dropna(subset=req_cols)
+                te = ranking_data[ranking_data["year"] == ty].dropna(subset=req_cols)
 
-            if verbose:
-                print(f"\nFeatures: {feature_set_name} {usable_features}")
-                for model_name, metrics in fold_results.items():
-                    spearman = metrics["spearman"]
-                    spearman_text = f"{spearman:.3f}" if np.isfinite(spearman) else "n/a"
-                    print(
-                        f"{model_name:<27} "
-                        f"MSE: {metrics['mse']:.5f} | "
-                        f"MAE: {metrics['mae']:.5f} | "
-                        f"Spearman: {spearman_text} | "
-                        f"Rank MAE: {metrics['rank_mae']:.2f}"
-                    )
+                model = build_tuned_estimator(param_name, val, len(feature_list))
+                if model is None:
+                    continue
 
-    if not all_results:
-        raise RuntimeError(
-            "Walk-forward validation produced no results. Check the number of "
-            "available seasons and the selected window size."
-        )
+                model.fit(tr[feature_list], tr[TARGET_COLUMN])
+                tr_preds = model.predict(tr[feature_list])
+                te_preds = model.predict(te[feature_list])
 
-    return all_results
+                m_tr = compute_metrics(tr[TARGET_COLUMN], tr_preds, tr["tmID"])
+                m_te = compute_metrics(te[TARGET_COLUMN], te_preds, te["tmID"])
+
+                train_spears.append(m_tr["spearman"])
+                test_spears.append(m_te["spearman"])
+                test_rmaes.append(m_te["rank_mae"])
+
+            records.append({
+                "model_parameter": param_name,
+                "param_value": str(val),
+                "mean_train_spearman": float(np.mean(train_spears)),
+                "mean_test_spearman": float(np.mean(test_spears)),
+                "overfit_gap": float(np.mean(train_spears) - np.mean(test_spears)),
+                "mean_test_rank_mae": float(np.mean(test_rmaes))
+            })
+
+    return pd.DataFrame(records)
 
 
-if __name__ == "__main__":
-    print(
-        "This module is designed to be imported by main.py. Build the cleaned "
-        "Teams table, then call walk_forward_train_test(...)."
-    )
+def get_time_window_configs():
+    return [
+        {"name": "Exp 1995+ (2002-09)", "start_year": 1995, "rolling_window": None, "min_test_year": 2002},
+        {"name": "Exp 1990+ (2002-09)", "start_year": 1990, "rolling_window": None, "min_test_year": 2002},
+        {"name": "Exp 1983+ (2002-09)", "start_year": 1983, "rolling_window": None, "min_test_year": 2002},
+        {"name": "Exp 1975+ (2002-09)", "start_year": 1975, "rolling_window": None, "min_test_year": 2002},
+        {"name": "Roll 7y (2002-09)", "start_year": 1983, "rolling_window": 7, "min_test_year": 2002},
+        {"name": "Roll 10y (2002-09)", "start_year": 1983, "rolling_window": 10, "min_test_year": 2002},
+        {"name": "Roll 15y (2002-09)", "start_year": 1983, "rolling_window": 15, "min_test_year": 2002},
+        {"name": "Exp 1983+ W15 (1998-09)", "start_year": 1983, "rolling_window": None, "min_test_year": 1998},
+        {"name": "Exp 1983+ W7 (1990-09)", "start_year": 1983, "rolling_window": None, "min_test_year": 1990},
+    ]
+
+
+def _slice_window_train(ranking_data, test_year, rolling_window):
+    tr_df = ranking_data[ranking_data["year"] < test_year]
+    if rolling_window is not None:
+        recent_years = sorted(tr_df["year"].unique())[-rolling_window:]
+        tr_df = tr_df[tr_df["year"].isin(recent_years)]
+    return tr_df
+
+
+def safe_wilcoxon(diff_values):
+    if len(diff_values) < 5:
+        return np.nan
+    try:
+        _, p_val = stats.wilcoxon(diff_values, alternative="greater")
+    except Exception:
+        return np.nan
+    if np.isfinite(p_val):
+        return float(p_val)
+    return np.nan
+
+
+def evaluate_time_windows(cleaned_datasets, feature_list):
+    configs = get_time_window_configs()
+    model_suite = get_model_suite()
+    model_names = [
+        "VotingEnsemble",
+        "StackingEnsemble",
+        "MARS (Splines+Ridge)",
+        "RidgeCV",
+        "PLSRegression",
+        "SVR (Linear)",
+        "RandomForest",
+    ]
+
+    records = []
+    for cfg in configs:
+        ranking_data = build_ranking_dataset(cleaned_datasets, start_year=cfg["start_year"], verbose=False)
+        all_years = sorted(ranking_data["year"].unique())
+
+        test_years = []
+        for yr in all_years:
+            if yr >= cfg["min_test_year"]:
+                test_years.append(yr)
+
+        test_period = f"{int(min(test_years))}-{int(max(test_years))}"
+        train_row_counts = []
+        base_spears = []
+        base_rmaes = []
+
+        for ty in test_years:
+            tr_df = _slice_window_train(ranking_data, ty, cfg["rolling_window"])
+            te_df = ranking_data[ranking_data["year"] == ty]
+            train_row_counts.append(len(tr_df))
+
+            base_preds = te_df["PtsPct_Lag1"].fillna(tr_df[TARGET_COLUMN].mean()).to_numpy()
+            bm = compute_metrics(te_df[TARGET_COLUMN].to_numpy(), base_preds, te_df["tmID"].to_numpy())
+            base_spears.append(bm["spearman"])
+            base_rmaes.append(bm["rank_mae"])
+
+        mean_train_rows = float(np.mean(train_row_counts))
+        mean_base_sp = float(np.mean(base_spears))
+        mean_base_rmae = float(np.mean(base_rmaes))
+
+        for m_name in model_names:
+            estimator = model_suite[m_name]
+            alg_spears = []
+            alg_rmaes = []
+
+            for ty in test_years:
+                tr_df = _slice_window_train(ranking_data, ty, cfg["rolling_window"])
+                te_df = ranking_data[ranking_data["year"] == ty]
+
+                pipe = make_pipeline(clone(estimator))
+                pipe.fit(tr_df[feature_list], tr_df[TARGET_COLUMN])
+                preds = pipe.predict(te_df[feature_list])
+
+                m_te = compute_metrics(te_df[TARGET_COLUMN].to_numpy(), preds, te_df["tmID"].to_numpy())
+                alg_spears.append(m_te["spearman"])
+                alg_rmaes.append(m_te["rank_mae"])
+
+            diff_sp = np.asarray(alg_spears) - np.asarray(base_spears)
+            w_p = safe_wilcoxon(diff_sp)
+
+            records.append({
+                "setup": cfg["name"],
+                "start_year": cfg["start_year"],
+                "rolling_window": str(cfg["rolling_window"]),
+                "test_period": test_period,
+                "n_test_seasons": len(test_years),
+                "mean_train_rows": mean_train_rows,
+                "algorithm": m_name,
+                "mean_spearman": float(np.mean(alg_spears)),
+                "baseline_spearman": mean_base_sp,
+                "spearman_gain": float(np.mean(alg_spears) - mean_base_sp),
+                "mean_rank_mae": float(np.mean(alg_rmaes)),
+                "baseline_rank_mae": mean_base_rmae,
+                "wilcoxon_p_value": w_p,
+            })
+
+    return pd.DataFrame(records)

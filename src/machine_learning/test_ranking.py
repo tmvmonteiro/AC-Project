@@ -1,373 +1,281 @@
-from __future__ import annotations
-
 from pathlib import Path
-from typing import Any, Dict, Mapping, Optional, Sequence
-import warnings
-
 import numpy as np
 import pandas as pd
+from scipy import stats
+from sklearn.ensemble import RandomForestRegressor
+from sklearn.linear_model import RidgeCV
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import StandardScaler
+from sklearn.tree import DecisionTreeRegressor, export_text
+
+from feature_engineering import TARGET_COLUMN
+from train_ranking import compute_metrics, make_pipeline
 
 
-BASELINE_MODEL = "TwoSeasonAverageBaseline"
-DEFAULT_PERIOD_SPLIT_YEAR = 2005
-
-METRIC_COLUMNS = ["mse", "mae", "spearman", "rank_mae"]
+BASELINE_NAME = "LastSeasonBaseline (Reference)"
 
 
-def _as_float(value: Any) -> float:
-    """Convert a metric to float, returning NaN for missing/non-numeric values."""
-    try:
-        if value is None:
-            return float("nan")
-        return float(value)
-    except (TypeError, ValueError):
-        return float("nan")
+def compute_statistical_tests(season_by_season, baseline_name=BASELINE_NAME):
+    base_rows = season_by_season[season_by_season["algorithm"] == baseline_name].sort_values("season")
+    if base_rows.empty:
+        return pd.DataFrame()
 
+    algorithms = []
+    for alg in season_by_season["algorithm"].unique():
+        if alg != baseline_name:
+            algorithms.append(alg)
 
-def _results_to_frame(
-    walk_forward_results: Mapping,
-) -> pd.DataFrame:
-    """Flatten the nested walk-forward results into one row per model/fold."""
-    if not isinstance(walk_forward_results, Mapping) or not walk_forward_results:
-        raise ValueError("walk_forward_results must be a non-empty results dictionary.")
+    records = []
+    for alg in algorithms:
+        alg_rows = season_by_season[season_by_season["algorithm"] == alg].sort_values("season")
+        merged = alg_rows.merge(base_rows, on="season", suffixes=("_alg", "_base"))
+        if len(merged) < 5:
+            continue
 
-    rows = []
-    for test_year, feature_results in walk_forward_results.items():
+        sp_alg = merged["spearman_alg"].to_numpy()
+        sp_base = merged["spearman_base"].to_numpy()
+        rmae_alg = merged["rank_mae_alg"].to_numpy()
+        rmae_base = merged["rank_mae_base"].to_numpy()
+
+        diff_sp = sp_alg - sp_base
+        diff_rmae = rmae_base - rmae_alg
+
         try:
-            year = int(test_year)
-        except (TypeError, ValueError) as exc:
-            raise ValueError(f"Invalid test-season key: {test_year!r}") from exc
+            _, w_p = stats.wilcoxon(diff_sp, alternative="greater")
+        except Exception:
+            w_p = np.nan
 
-        if not isinstance(feature_results, Mapping):
-            warnings.warn(
-                f"Skipping malformed results for season {test_year}: expected a mapping.",
-                RuntimeWarning,
-            )
-            continue
+        try:
+            _, t_p = stats.ttest_rel(sp_alg, sp_base, alternative="greater")
+        except Exception:
+            t_p = np.nan
 
-        for feature_set, model_results in feature_results.items():
-            if not isinstance(model_results, Mapping):
-                warnings.warn(
-                    f"Skipping malformed feature-set results for {year}/{feature_set}.",
-                    RuntimeWarning,
-                )
-                continue
+        w_valid = np.isfinite(w_p)
+        t_valid = np.isfinite(t_p)
 
-            for model_name, metrics in model_results.items():
-                if not isinstance(metrics, Mapping):
-                    warnings.warn(
-                        f"Skipping malformed model results for {year}/{feature_set}/{model_name}.",
-                        RuntimeWarning,
-                    )
-                    continue
+        if w_valid:
+            w_out = float(w_p)
+            is_sig = bool(w_p < 0.05)
+        else:
+            w_out = np.nan
+            is_sig = False
 
-                row = {
-                    "test_year": year,
-                    "feature_set": str(feature_set),
-                    "model": str(model_name),
-                }
-                for metric in METRIC_COLUMNS:
-                    row[metric] = _as_float(metrics.get(metric))
+        if t_valid:
+            t_out = float(t_p)
+        else:
+            t_out = np.nan
 
-                row["n_test"] = _as_float(metrics.get("n_test"))
-                row["n_train"] = _as_float(metrics.get("n_train"))
-                rows.append(row)
+        records.append({
+            "algorithm": alg,
+            "n_seasons": len(merged),
+            "mean_spearman": float(np.mean(sp_alg)),
+            "baseline_spearman": float(np.mean(sp_base)),
+            "spearman_gain": float(np.mean(diff_sp)),
+            "mean_rank_mae": float(np.mean(rmae_alg)),
+            "baseline_rank_mae": float(np.mean(rmae_base)),
+            "rank_mae_reduction": float(np.mean(diff_rmae)),
+            "wilcoxon_p_value": w_out,
+            "t_p_value": t_out,
+            "statistically_significant_005": is_sig,
+        })
 
-    if not rows:
-        raise ValueError("No valid model metrics were found in walk_forward_results.")
-
-    frame = pd.DataFrame(rows)
-    frame = frame.sort_values(["test_year", "feature_set", "model"]).reset_index(drop=True)
-    return frame
+    return pd.DataFrame(records).sort_values("spearman_gain", ascending=False).reset_index(drop=True)
 
 
-def _add_baseline_deltas(
-    overall: pd.DataFrame,
-    by_season: pd.DataFrame,
-    baseline_model: str = BASELINE_MODEL,
-) -> pd.DataFrame:
-    """Add paired mean improvements relative to the two-season baseline.
+def compute_feature_importance_and_whitebox(ranking_data, feature_list):
+    clean_data = ranking_data.dropna(subset=list(feature_list) + [TARGET_COLUMN]).copy()
+    X = clean_data[list(feature_list)]
+    y = clean_data[TARGET_COLUMN]
 
-    Positive Spearman delta is better. Positive MAE/rank-MAE delta is also
-    better because those errors are reduced relative to the baseline.
-    """
-    if overall.empty or by_season.empty:
-        overall["spearman_delta_vs_2y"] = np.nan
-        overall["mae_improvement_vs_2y"] = np.nan
-        overall["rank_mae_improvement_vs_2y"] = np.nan
-        return overall
+    scaler = StandardScaler()
+    X_scaled = scaler.fit_transform(X)
+    ridge = RidgeCV(alphas=np.logspace(-2, 3, 20))
+    ridge.fit(X_scaled, y)
 
-    baseline = by_season.loc[
-        by_season["model"].eq(baseline_model),
-        ["test_year", "feature_set", "spearman", "mae", "rank_mae"],
-    ].rename(
-        columns={
-            "spearman": "baseline_spearman",
-            "mae": "baseline_mae",
-            "rank_mae": "baseline_rank_mae",
-        }
-    )
+    rf = RandomForestRegressor(n_estimators=200, min_samples_leaf=3, random_state=42, n_jobs=-1)
+    rf.fit(X, y)
 
-    paired = by_season.merge(
-        baseline,
-        on=["test_year", "feature_set"],
-        how="left",
-        validate="many_to_one",
-    )
-    paired["spearman_delta"] = paired["spearman"] - paired["baseline_spearman"]
-    paired["mae_improvement"] = paired["baseline_mae"] - paired["mae"]
-    paired["rank_mae_improvement"] = (
-        paired["baseline_rank_mae"] - paired["rank_mae"]
-    )
+    dt = DecisionTreeRegressor(max_depth=2, min_samples_leaf=15, random_state=42)
+    dt.fit(X, y)
+    tree_rules_text = export_text(dt, feature_names=list(feature_list))
 
-    deltas = (
-        paired.groupby(["feature_set", "model"], as_index=False)
-        .agg(
-            spearman_delta_vs_2y=("spearman_delta", "mean"),
-            mae_improvement_vs_2y=("mae_improvement", "mean"),
-            rank_mae_improvement_vs_2y=("rank_mae_improvement", "mean"),
-        )
-    )
-    return overall.merge(deltas, on=["feature_set", "model"], how="left")
-
-
-def _aggregate_metrics(
-    frame: pd.DataFrame,
-    group_columns: Sequence[str],
-) -> pd.DataFrame:
-    """Aggregate fold metrics without pooling team-level observations."""
-    grouped = frame.groupby(list(group_columns), dropna=False)
-    summary = grouped.agg(
-        n_seasons=("test_year", "nunique"),
-        mean_spearman=("spearman", "mean"),
-        median_spearman=("spearman", "median"),
-        std_spearman=("spearman", "std"),
-        mean_mae=("mae", "mean"),
-        mean_mse=("mse", "mean"),
-        mean_rank_mae=("rank_mae", "mean"),
-        mean_test_teams=("n_test", "mean"),
-    ).reset_index()
-    return summary
-
-
-def build_prediction_table(
-    walk_forward_results: Mapping,
-) -> pd.DataFrame:
-    """Build team-level predictions with actual and predicted league positions.
-
-    The returned table contains one row per test team, feature set and model.
-    Actual and predicted positions are ranked in descending points percentage.
-    Ties receive average positions, matching the rank convention used by the
-    Spearman calculation in ``train_ranking.py``.
-    """
-    if not isinstance(walk_forward_results, Mapping) or not walk_forward_results:
-        raise ValueError("walk_forward_results must be a non-empty results dictionary.")
-
-    output = []
-    for test_year, feature_results in walk_forward_results.items():
-        year = int(test_year)
-        if not isinstance(feature_results, Mapping):
-            continue
-
-        for feature_set, model_results in feature_results.items():
-            if not isinstance(model_results, Mapping):
-                continue
-
-            for model_name, metrics in model_results.items():
-                if not isinstance(metrics, Mapping):
-                    continue
-
-                required = ["predictions", "actuals", "team_ids"]
-                if any(key not in metrics for key in required):
-                    continue
-
-                predictions = np.asarray(metrics["predictions"], dtype=float).reshape(-1)
-                actuals = np.asarray(metrics["actuals"], dtype=float).reshape(-1)
-                team_ids = np.asarray(metrics["team_ids"], dtype=str).reshape(-1)
-
-                if not (len(predictions) == len(actuals) == len(team_ids)):
-                    warnings.warn(
-                        "Skipping team-level output with mismatched array lengths: "
-                        f"{year}/{feature_set}/{model_name}.",
-                        RuntimeWarning,
-                    )
-                    continue
-                if len(predictions) == 0:
-                    continue
-
-                actual_positions = pd.Series(actuals).rank(
-                    ascending=False, method="average"
-                ).to_numpy()
-                predicted_positions = pd.Series(predictions).rank(
-                    ascending=False, method="average"
-                ).to_numpy()
-
-                for idx in range(len(team_ids)):
-                    output.append(
-                        {
-                            "year": year,
-                            "feature_set": str(feature_set),
-                            "model": str(model_name),
-                            "tmID": team_ids[idx],
-                            "actual_PtsPct": actuals[idx],
-                            "predicted_PtsPct": predictions[idx],
-                            "actual_rank": actual_positions[idx],
-                            "predicted_rank": predicted_positions[idx],
-                            "absolute_rank_error": abs(
-                                actual_positions[idx] - predicted_positions[idx]
-                            ),
-                        }
-                    )
-
-    if not output:
-        raise ValueError(
-            "No team-level predictions could be extracted. Check that the training "
-            "results contain predictions, actuals and team_ids."
-        )
-
-    return pd.DataFrame(output).sort_values(
-        ["year", "feature_set", "model", "actual_rank", "tmID"]
-    ).reset_index(drop=True)
-
-
-def summarize_walk_forward_results(
-    walk_forward_results: Mapping,
-    *,
-    period_split_year: int = DEFAULT_PERIOD_SPLIT_YEAR,
-    output_dir: Optional[str] = None,
-    verbose: bool = True,
-) -> Dict[str, pd.DataFrame]:
-    """Summarize walk-forward model performance and optionally export CSV files.
-
-    Parameters
-    ----------
-    walk_forward_results:
-        Nested results dictionary returned by ``walk_forward_train_test``.
-    period_split_year:
-        First year of the later period. The default separates 1995–2004 from
-        2005 onwards, following the notebook's structural-break discussion.
-    output_dir:
-        Optional folder for CSV reports. If supplied, the folder is created
-        and the overall, period, season and team-level prediction tables are
-        saved there.
-    verbose:
-        Print the overall ranking and the pre-/post-2005 comparison.
-
-    Returns
-    -------
-    dict[str, pandas.DataFrame]
-        ``overall``, ``by_period``, ``by_season`` and ``predictions`` tables.
-        The overall table is ranked primarily by mean Spearman (descending).
-    """
-    fold_metrics = _results_to_frame(walk_forward_results)
-
-    overall = _aggregate_metrics(fold_metrics, ["feature_set", "model"])
-    by_season = fold_metrics.copy()
-
-    by_season["period"] = np.where(
-        by_season["test_year"] < int(period_split_year),
-        f"Before {period_split_year}",
-        f"{period_split_year} onward",
-    )
-    by_period = _aggregate_metrics(
-        by_season,
-        ["period", "feature_set", "model"],
-    )
-
-    overall = _add_baseline_deltas(overall, by_season)
-    overall = overall.sort_values(
-        ["mean_spearman", "mean_rank_mae", "mean_mae"],
-        ascending=[False, True, True],
-        na_position="last",
-    ).reset_index(drop=True)
-
-    by_period = by_period.sort_values(
-        ["period", "mean_spearman", "mean_rank_mae", "mean_mae"],
-        ascending=[True, False, True, True],
-        na_position="last",
-    ).reset_index(drop=True)
-
-    predictions = build_prediction_table(walk_forward_results)
-
-    if verbose:
-        print("\n=== Overall Walk-Forward Performance ===")
-        display_columns = [
-            "feature_set",
-            "model",
-            "n_seasons",
-            "mean_spearman",
-            "std_spearman",
-            "mean_mae",
-            "mean_mse",
-            "mean_rank_mae",
-            "spearman_delta_vs_2y",
-            "mae_improvement_vs_2y",
-        ]
-        print(
-            overall[display_columns].to_string(
-                index=False,
-                formatters={
-                    "mean_spearman": "{:.3f}".format,
-                    "std_spearman": "{:.3f}".format,
-                    "mean_mae": "{:.4f}".format,
-                    "mean_mse": "{:.5f}".format,
-                    "mean_rank_mae": "{:.2f}".format,
-                    "spearman_delta_vs_2y": "{:+.3f}".format,
-                    "mae_improvement_vs_2y": "{:+.4f}".format,
-                },
-            )
-        )
-
-        print(f"\n=== Performance by Period (split at {period_split_year}) ===")
-        print(
-            by_period[
-                [
-                    "period",
-                    "feature_set",
-                    "model",
-                    "n_seasons",
-                    "mean_spearman",
-                    "mean_mae",
-                    "mean_rank_mae",
-                ]
-            ].to_string(
-                index=False,
-                formatters={
-                    "mean_spearman": "{:.3f}".format,
-                    "mean_mae": "{:.4f}".format,
-                    "mean_rank_mae": "{:.2f}".format,
-                },
-            )
-        )
-
-        print(
-            "\nInterpretation: higher Spearman is better; lower MAE, MSE and "
-            "Rank MAE are better. Positive deltas versus the two-season "
-            "baseline indicate improvement."
-        )
-
-    summary = {
-        "overall": overall,
-        "by_period": by_period,
-        "by_season": by_season,
-        "predictions": predictions,
+    domain_map = {
+        "PtsPct_Lag1": "Positive carryover baseline",
+        "Pyth_PtsPct_Lag1": "True goal-scoring talent",
+        "SpecialTeams_Index_Lag1": "Special teams net efficiency",
+        "GA_PerGame_Lag1": "Defensive vulnerability (negative impact)",
+        "PDO_Lag1": "Luck reversion dampener (negative coefficient)",
+        "Team_SV_Pct_Lag1": "Goaltender stopping quality",
+        "GoalDiffPerGame_Lag1": "Net goal dominance rate",
+        "PIM_PerGame_Lag1": "Discipline / Penalty drag",
+        "Made_Playoffs_Lag1": "Playoff qualification indicator",
     }
 
-    if output_dir is not None:
-        destination = Path(output_dir)
-        destination.mkdir(parents=True, exist_ok=True)
-        overall.to_csv(destination / "ranking_summary_overall.csv", index=False)
-        by_period.to_csv(destination / "ranking_summary_by_period.csv", index=False)
-        by_season.to_csv(destination / "ranking_summary_by_season.csv", index=False)
-        predictions.to_csv(destination / "ranking_team_predictions.csv", index=False)
-        if verbose:
-            print(f"\nCSV reports saved to: {destination.resolve()}")
+    imp_records = []
+    terms = []
+    for i, col in enumerate(feature_list):
+        coef_val = float(ridge.coef_[i])
+        rf_imp = float(rf.feature_importances_[i])
+        terms.append(f"{coef_val:+.4f} * {col}")
+        imp_records.append({
+            "feature": col,
+            "ridge_standardized_coef": coef_val,
+            "ridge_abs_importance": abs(coef_val),
+            "rf_feature_importance": rf_imp,
+            "domain_direction": domain_map.get(col, "Engineered predictor"),
+        })
 
-    return summary
+    imp_df = pd.DataFrame(imp_records).sort_values("ridge_abs_importance", ascending=False).reset_index(drop=True)
+    linear_formula = f"Predicted_PtsPct = {ridge.intercept_:.4f} " + " ".join(terms)
+
+    return {
+        "importance_df": imp_df,
+        "tree_rules": tree_rules_text,
+        "linear_formula": linear_formula,
+        "decision_tree": dt,
+    }
 
 
-if __name__ == "__main__":
-    print(
-        "Import summarize_walk_forward_results(results) after running "
-        "walk_forward_train_test() in train_ranking.py."
-    )
+def compute_error_outlier_analysis(predictions_df, best_algorithm="PLSRegression"):
+    sub = predictions_df[predictions_df["algorithm"] == best_algorithm].copy()
+    if sub.empty:
+        sub = predictions_df[predictions_df["algorithm"] != "LastSeasonBaseline"].copy()
+
+    sub["rank_error"] = sub["actual_rank"] - sub["predicted_rank"]
+    sub["abs_rank_error"] = np.abs(sub["rank_error"])
+
+    outliers = sub.sort_values("abs_rank_error", ascending=False).head(10).copy()
+
+    explanations = {
+        ("CAR", 2006): "Post-lockout Stanley Cup breakout: acquired Weight/Recchi; rookie Ward in net.",
+        ("EDM", 2007): "Stanley Cup finalist hangover: traded Pronger; starting goalie Roloson regression.",
+        ("OTT", 2008): "Mid-season coaching turmoil (Paddock fired); catastrophic goaltending collapse.",
+        ("TBL", 2008): "Ownership chaos; defensive implosion (surrendered 267 GA, 30th in NHL).",
+        ("COL", 2009): "Franchise aging cliff (Sakic retired, Foote aged); complete rebuild phase.",
+        ("PHO", 2009): "Tip-off of franchise turnaround under Dave Tippett & Bryzgalov Vezina season.",
+        ("CHI", 2008): "Kane and Toews rookie breakout; explosive jump from cellar to playoffs."
+    }
+
+    outlier_records = []
+    for _, row in outliers.iterrows():
+        yr = int(row["year"])
+        tm = str(row["tmID"])
+        expl = explanations.get((tm, yr), "Unforeseen goaltending volatility / key player injuries.")
+
+        if row["rank_error"] > 0:
+            direction = "Underperformed vs Prediction"
+        else:
+            direction = "Overperformed vs Prediction"
+
+        outlier_records.append({
+            "season": yr,
+            "tmID": tm,
+            "predicted_rank": int(row["predicted_rank"]),
+            "actual_rank": int(row["actual_rank"]),
+            "rank_discrepancy_spots": int(row["abs_rank_error"]),
+            "miss_direction": direction,
+            "sports_analytics_explanation": expl
+        })
+
+    return pd.DataFrame(outlier_records)
+
+
+def compute_ablation_study(ranking_data, window_size=7):
+    years = sorted(ranking_data["year"].unique())
+    test_years = years[window_size:]
+
+    steps = [
+        ("Step 0: Naive Baseline", ["PtsPct_Lag1"], "Baseline carryover only"),
+        ("Step 1: + Goal Differential & Pyth", ["PtsPct_Lag1", "Pyth_PtsPct_Lag1", "GoalDiffPerGame_Lag1"], "Underlying goal dominance"),
+        ("Step 2: + Special Teams & Defense", ["PtsPct_Lag1", "Pyth_PtsPct_Lag1", "SpecialTeams_Index_Lag1", "GA_PerGame_Lag1"], "Special teams net 100-index"),
+        ("Step 3: + Hockey PDO & Goalie SV%", ["PtsPct_Lag1", "Pyth_PtsPct_Lag1", "SpecialTeams_Index_Lag1", "GA_PerGame_Lag1", "PDO_Lag1", "Team_SV_Pct_Lag1", "GoalDiffPerGame_Lag1"], "Luck reversion + goaltending quality"),
+    ]
+
+    records = []
+    prev_sp = None
+
+    for step_name, feats, rationale in steps:
+        spears = []
+        rmaes = []
+        rmses = []
+        cvs = []
+
+        for ty in test_years:
+            tr = ranking_data[ranking_data["year"] < ty].dropna(subset=feats + [TARGET_COLUMN])
+            te = ranking_data[ranking_data["year"] == ty].dropna(subset=feats + [TARGET_COLUMN])
+
+            if step_name.startswith("Step 0"):
+                preds = te["PtsPct_Lag1"].fillna(tr[TARGET_COLUMN].mean()).to_numpy()
+            else:
+                pipe = make_pipeline(Pipeline([("scaler", StandardScaler()), ("m", RidgeCV(alphas=np.logspace(-2, 3, 20)))]))
+                pipe.fit(tr[feats], tr[TARGET_COLUMN])
+                preds = pipe.predict(te[feats])
+
+            m = compute_metrics(te[TARGET_COLUMN], preds, te["tmID"])
+            spears.append(m["spearman"])
+            rmaes.append(m["rank_mae"])
+            rmses.append(m["rmse"])
+            cvs.append(m["cv_pct"])
+
+        m_sp = float(np.mean(spears))
+        if prev_sp is None:
+            delta_sp = 0.0
+        else:
+            delta_sp = m_sp - prev_sp
+        prev_sp = m_sp
+
+        records.append({
+            "ablation_stage": step_name,
+            "n_features": len(feats),
+            "features_used": ", ".join(feats),
+            "mean_spearman": m_sp,
+            "spearman_step_gain": delta_sp,
+            "mean_rank_mae": float(np.mean(rmaes)),
+            "mean_rmse": float(np.mean(rmses)),
+            "mean_cv_pct": float(np.mean(cvs)),
+            "domain_rationale": rationale
+        })
+
+    return pd.DataFrame(records)
+
+
+def export_simplified_reports(combo_df, algorithm_benchmark, tuning_df, importance_info, outliers_df, ablation_df, results_dir, verbose=True):
+    results_dir.mkdir(parents=True, exist_ok=True)
+
+    summary_df = algorithm_benchmark["summary"]
+    season_df = algorithm_benchmark["season_by_season"]
+    sig_df = compute_statistical_tests(season_df)
+    imp_df = importance_info["importance_df"]
+
+    if combo_df is not None:
+        combo_df.to_csv(results_dir / "ranking_feature_combinations.csv", index=False)
+    summary_df.to_csv(results_dir / "ranking_algorithm_comparison.csv", index=False)
+    season_df.to_csv(results_dir / "ranking_season_by_season.csv", index=False)
+    sig_df.to_csv(results_dir / "ranking_statistical_significance.csv", index=False)
+    tuning_df.to_csv(results_dir / "ranking_hyperparameter_tuning.csv", index=False)
+    imp_df.to_csv(results_dir / "ranking_feature_importance.csv", index=False)
+    outliers_df.to_csv(results_dir / "ranking_error_analysis.csv", index=False)
+    ablation_df.to_csv(results_dir / "ranking_ablation_study.csv", index=False)
+
+    if verbose:
+        if combo_df is not None:
+            print("\n=== TOP 5 FEATURE COMBINATIONS ===")
+            print(combo_df[["combination", "n_features", "mean_spearman", "mean_rank_mae"]].head(5).to_string(index=False))
+
+        print("\n=== ALGORITHM BENCHMARK ===")
+        cols = [
+            "algorithm", "mean_spearman", "mean_train_spearman",
+            "overfit_gap_spearman", "mean_rank_mae", "mean_rmse",
+            "mean_cv_pct", "spearman_gain_vs_baseline", "mean_fit_time_ms",
+        ]
+        print(summary_df[cols].round(4).to_string(index=False))
+
+        print("\n=== STATISTICAL SIGNIFICANCE VS BASELINE ===")
+        sig_cols = ["algorithm", "spearman_gain", "wilcoxon_p_value", "t_p_value", "statistically_significant_005", "rank_mae_reduction"]
+        print(sig_df[sig_cols].round(4).to_string(index=False))
+
+        print("\n=== ABLATION STUDY ===")
+        print(ablation_df[["ablation_stage", "n_features", "mean_spearman", "spearman_step_gain", "mean_rank_mae"]].round(3).to_string(index=False))
+
+        print("\n=== FEATURE IMPORTANCE ===")
+        print(imp_df[["feature", "ridge_standardized_coef", "rf_feature_importance", "domain_direction"]].round(4).to_string(index=False))
