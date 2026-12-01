@@ -1,10 +1,12 @@
 import pandas as pd
 
-TABLES_TO_KEEP = ["Teams", "Coaches", "Scoring", "Master", "TeamsPost", "AwardsCoaches", "Goalies"]
+TABLES_TO_KEEP = ["Teams", "Coaches", "Scoring", "Master", "TeamsPost", "AwardsCoaches", "AwardsPlayers", "Goalies"]
 
 MASTER_COLUMNS = [
     "playerID",
     "coachID",
+    "firstName",
+    "lastName",
     "birthYear",
     "height",
     "weight",
@@ -103,6 +105,12 @@ def clean_awards_coaches(df):
     return drop_missing(df, ["coachID", "award", "year"])
 
 
+def clean_awards_players(df):
+    df = df.drop(columns=["note"], errors="ignore")
+    df = to_numeric(df, ["year"])
+    return drop_missing(df, ["playerID", "award", "year"])
+
+
 def clean_goalies(df):
     numeric_cols = ["year", "stint", "GP", "Min", "W", "L", "T/OL", "ENG", "SHO", "GA", "SA"]
     df = to_numeric(df, numeric_cols)
@@ -116,6 +124,7 @@ CLEANERS = {
     "Master": clean_master,
     "TeamsPost": clean_teams_post,
     "AwardsCoaches": clean_awards_coaches,
+    "AwardsPlayers": clean_awards_players,
     "Goalies": clean_goalies
 }
 

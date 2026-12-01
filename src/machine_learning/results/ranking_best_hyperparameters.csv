@@ -1,9 +1,0 @@
-algorithm,cv_spearman,best_params_json,tuning_window,search_time_s
-VotingEnsemble,0.518121633427967,"{""weights"": [0.4, 0.3, 0.3]}",1983-1997,4.462254517000019
-PCR (PCA+OLS),0.5095177068745042,"{""pca__n_components"": 4}",1983-1997,0.22912783299989314
-RandomForest,0.506266643580848,"{""max_depth"": 3, ""min_samples_leaf"": 2}",1983-1997,7.617332832000102
-MARS (Splines+Ridge),0.5062413938181036,"{""splines__n_knots"": 3}",1983-1997,0.2684941049999452
-PLSRegression,0.5044490572727494,"{""m__n_components"": 4}",1983-1997,10.313147840000056
-SVR (Linear),0.4991942100547062,"{""m__C"": 0.05, ""m__epsilon"": 0.01}",1983-1997,0.7419257609999477
-GradientBoosting,0.48320257137999595,"{""learning_rate"": 0.02, ""max_depth"": 2, ""n_estimators"": 40}",1983-1997,2.506407893999949
-KNN,0.4726734832441791,"{""m__n_neighbors"": 25, ""m__weights"": ""distance""}",1983-1997,0.4069826100001137
