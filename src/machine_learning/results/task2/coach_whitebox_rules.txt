@@ -1,0 +1,12 @@
+=== WHITE-BOX LOGISTIC REGRESSION (LOG-ODDS) ===
+LogOdds(InSeasonChange) = -0.0047 -0.0890 * z(GoalDiffPerGame_Lag1) +0.0602 * z(PtsPct_Lag1) -0.1712 * z(PtsPct_Trend) +0.1372 * z(GA_PerGame_Lag1) +0.1202 * z(Made_Playoffs_Lag1)
+
+=== WHITE-BOX DECISION TREE RULES (DEPTH=3, BALANCED, PRUNED ccp_alpha=0.01) ===
+|--- GA_PerGame_Lag1 <= 2.93
+|   |--- PtsPct_Lag1 <= 0.59
+|   |   |--- class: 0
+|   |--- PtsPct_Lag1 >  0.59
+|   |   |--- class: 1
+|--- GA_PerGame_Lag1 >  2.93
+|   |--- class: 1
+

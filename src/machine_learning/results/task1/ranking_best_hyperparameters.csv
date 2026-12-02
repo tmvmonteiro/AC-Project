@@ -1,0 +1,5 @@
+algorithm,cv_rmse,best_params_json,tuning_window,search_time_s
+GradientBoosting,0.08510889515222399,"{""max_depth"": 3, ""n_estimators"": 80}",1983-2008,1.8512850289989728
+RandomForest,0.08551714516405044,"{""max_depth"": 3}",1983-2008,3.044239398999707
+KNN,0.08795728099040552,"{""m__n_neighbors"": 15}",1983-2008,0.18896740599848272
+DecisionTree,0.08866647490599172,"{""max_depth"": 3, ""min_samples_leaf"": 5}",1983-2008,0.16575161399850913

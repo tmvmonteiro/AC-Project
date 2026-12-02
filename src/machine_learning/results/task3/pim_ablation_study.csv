@@ -1,0 +1,5 @@
+ablation_stage,n_features,mean_mae,mae_step_reduction,mean_rmse,mean_spearman,mean_mae_vet,mean_mae_rookie,domain_rationale
+Step 0: Avg 2-Yr Heuristic + Pos Fallback,0,20.325088107778548,0.0,29.356394820476666,0.5996169584757819,19.9583490110988,31.77750135563328,Simple 2-year average with positional fallback
+Step 1: Physical & Position ML (GB),11,23.810496492132316,-3.485408384353768,33.38302125880927,0.495219164869277,25.653850815298483,24.967583043988952,"Size, age, handedness & macro climate"
+Step 2: + Player PIM & GP Lag History,26,17.52127650422498,6.289219987907337,25.506888189588143,0.7384317591138881,18.93421750523005,17.32157183368916,Multi-season rate & volume persistence
+"Step 3: + Scoring Role, Team & Awards",37,17.43921715268772,0.08205935153725719,25.389624433508956,0.7410143286858313,18.823708391475176,17.356528453912837,"Offense/role trade-off, team discipline & Lady Byng"

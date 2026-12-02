@@ -1,0 +1,5 @@
+algorithm,cv_mae,best_params_json,tuning_window,search_time_s
+RandomForest,17.532363212488878,"{""m__max_depth"": 8}",1995-2008,7.644078162000369
+GradientBoosting,17.805391167168192,"{""m__max_depth"": 4}",1995-2008,25.711840514999494
+KNN,17.822717556960658,"{""m__n_neighbors"": 41}",1995-2008,1.6459648780000862
+DecisionTree,18.411802861305038,"{""m__max_depth"": 7, ""m__min_samples_leaf"": 40}",1995-2008,2.0041723719987203

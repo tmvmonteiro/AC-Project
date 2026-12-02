@@ -1,0 +1,8 @@
+features,n_features,val_pr_auc,val_roc_auc,combined_score
+"GoalDiffPerGame_Lag1, PtsPct_Lag1, PtsPct_Trend, GA_PerGame_Lag1, Made_Playoffs_Lag1",5,0.19928729657154798,0.5500730994152048,0.3396016177090107
+"Post_G_Lag1, GoalDiffPerGame_Lag1, PtsPct_Lag1, PtsPct_Trend, GA_PerGame_Lag1",5,0.18833069450982914,0.5515350877192983,0.3336124517936168
+"Post_G_Lag1, GoalDiffPerGame_Lag1, PtsPct_Lag1, PtsPct_Trend, Made_Playoffs_Lag1",5,0.1779078282615474,0.546235380116959,0.3252388490037121
+"Post_G_Lag1, GoalDiffPerGame_Lag1, PtsPct_Trend, GA_PerGame_Lag1, Made_Playoffs_Lag1",5,0.17212498785249813,0.5402046783625731,0.31935686405652813
+"Post_G_Lag1, GoalDiffPerGame_Lag1, PtsPct_Lag1, PtsPct_Trend, GA_PerGame_Lag1, Made_Playoffs_Lag1",6,0.17348191236038132,0.5361842105263158,0.31856283162675514
+"Post_G_Lag1, PtsPct_Lag1, PtsPct_Trend, GA_PerGame_Lag1, Made_Playoffs_Lag1",5,0.16903526557001478,0.5334429824561404,0.314798352324465
+"Post_G_Lag1, GoalDiffPerGame_Lag1, PtsPct_Lag1, GA_PerGame_Lag1, Made_Playoffs_Lag1",5,0.1767977102224377,0.5052997076023392,0.30819850917439834

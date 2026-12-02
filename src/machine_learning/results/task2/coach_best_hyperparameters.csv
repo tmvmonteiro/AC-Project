@@ -1,0 +1,5 @@
+algorithm,cv_pr_auc,best_params_json,tuning_window,search_time_s
+LogisticRegression,0.5968954899715634,"{""C"": 0.05}",1983-2008,0.3100311319994944
+KNN,0.5935416456392321,"{""n_neighbors"": 15, ""weights"": ""uniform""}",1983-2008,0.2518417840001348
+DecisionTree,0.5384751787509192,"{""max_depth"": 4, ""min_samples_leaf"": 10}",1983-2008,0.21091953100039973
+GradientBoosting,0.5029807554067606,"{""learning_rate"": 0.03, ""max_depth"": 2, ""n_estimators"": 70}",1983-2008,2.574033379998582
