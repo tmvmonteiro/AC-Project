@@ -1,11 +1,11 @@
 year,tmID,actual_change,predicted_prob,abs_error,PtsPct_Lag1,GoalDiffPerGame_Lag1,outcome_type,sports_analytics_explanation
-2000,FLO,1,0.07196174398541229,0.9280382560145877,0.5975609756097561,0.4268292682926829,False Negative (Missed Surprise Firing),Surprise contention collapse: strong prior year raised championship expectations.
+2000,FLO,1,0.07196174398541229,0.9280382560145877,0.5975609756097561,0.4268292682926829,False Negative (Missed Surprise Firing),Surprise contention collapse: strong prior year raised expectations.
 2000,NAS,0,0.7474079292113089,0.7474079292113089,0.4268292682926829,-0.5,False Positive (Hot Seat Survived),Fast early-season rebound saved coach from pre-season hot seat.
 2002,DET,0,0.6870935428533758,0.6870935428533758,0.7073170731707317,0.7804878048780488,False Positive (Hot Seat Survived),Hot-seat coach stabilized early results above firing threshold.
 2005,WAS,0,0.6776817931754873,0.6776817931754873,0.3597560975609756,-0.8170731707317073,False Positive (Hot Seat Survived),Fast early-season rebound saved coach from pre-season hot seat.
 2005,CHI,0,0.6675530509685924,0.6675530509685924,0.3597560975609756,-0.8658536585365854,False Positive (Hot Seat Survived),Rebuild / tanking patience: front office tolerated weak roster performance.
 2001,TOR,0,0.6587128443876258,0.6587128443876258,0.5487804878048781,0.3048780487804878,False Positive (Hot Seat Survived),Fast early-season rebound saved coach from pre-season hot seat.
 2002,MTL,1,0.34169689256518293,0.6583031074348171,0.5304878048780488,-0.024390243902439025,False Negative (Missed Surprise Firing),In-season injury shock or locker-room rift triggered unexpected mid-year change.
-2001,OTT,1,0.344320335704374,0.655679664295626,0.6646341463414634,0.8414634146341463,False Negative (Missed Surprise Firing),Surprise contention collapse: strong prior year raised championship expectations.
+2001,OTT,1,0.344320335704374,0.655679664295626,0.6646341463414634,0.8414634146341463,False Negative (Missed Surprise Firing),Surprise contention collapse: strong prior year raised expectations.
 2002,PHO,0,0.6518432944818442,0.6518432944818442,0.5792682926829268,0.21951219512195122,False Positive (Hot Seat Survived),Hot-seat coach stabilized early results above firing threshold.
 2005,FLO,0,0.6496678311294302,0.6496678311294302,0.4573170731707317,-0.4024390243902439,False Positive (Hot Seat Survived),Fast early-season rebound saved coach from pre-season hot seat.

@@ -1,7 +1,4 @@
-=== WHITE-BOX RIDGE REGRESSION (STANDARDIZED MAJOR TERMS) ===
-Predicted_PIM = 38.69 -6.56 * z(is_goalie) -2.67 * z(age) -8.91 * z(height) +14.62 * z(weight) -7.40 * z(bmi) -6.68 * z(Pos_Prev_Mean) +2.63 * z(League_Prev_PIM_PG) +6.46 * z(has_history) +159.60 * z(PIM_Lag1) -146.35 * z(PIM_Avg2) -53.33 * z(PIM_Trend) +3.71 * z(pim_pg_Lag1) +2.23 * z(PIM_PG_W3) -1.99 * z(PIM_PG_Trend) -2.25 * z(GP_Avg2) +2.08 * z(PostPIM_Lag1) +19.93 * z(Rate3_x_GP2)
-
-=== WHITE-BOX SHALLOW DECISION TREE RULES (DEPTH=3, MIN_LEAF=120) ===
+=== WHITE-BOX DECISION TREE RULES (PLAYER PIM, Depth=3) ===
 |--- PIM_Weighted3Y <= 59.15
 |   |--- PIM_Weighted3Y <= 31.95
 |   |   |--- Pos_Prev_Mean <= 18.58
@@ -25,3 +22,17 @@ Predicted_PIM = 38.69 -6.56 * z(is_goalie) -2.67 * z(age) -8.91 * z(height) +14.
 |   |   |--- PIM_Weighted3Y >  160.70
 |   |   |   |--- value: [165.81]
 
+=== WHITE-BOX RIDGE LINEAR EQUATION (Top 12 Standardized) ===
+Intercept (Mean Player PIM): +38.69
+  PIM_Lag1                 : +159.602
+  PIM_Avg2                 : -146.355
+  PIM_Trend                : -53.326
+  Rate3_x_GP2              : +19.933
+  weight                   : +14.620
+  height                   : -8.910
+  bmi                      : -7.395
+  Pos_Prev_Mean            : -6.677
+  is_goalie                : -6.557
+  has_history              : +6.455
+  pim_pg_Lag1              : +3.711
+  age                      : -2.670

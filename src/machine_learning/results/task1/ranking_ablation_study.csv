@@ -1,5 +1,5 @@
 ablation_stage,n_features,features_used,mean_spearman,spearman_step_gain,mean_rank_mae,mean_rmse,mean_cv_pct,domain_rationale
-Step 0: Naive Baseline,1,PtsPct_Lag1,0.562487384685803,0.0,5.991427091427091,0.08377302690153278,15.494827409506108,Baseline carryover only
-Step 1: + Goal Differential & Pyth,3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GoalDiffPerGame_Lag1",0.5847091460834831,0.022221761397680173,5.7749417249417245,0.0759516965587602,14.051454644070875,Underlying goal dominance
-Step 2: + Special Teams & Defense,4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1",0.5871461575354769,0.00243701145199382,5.831657231657231,0.07428979812143811,13.745374671838238,Special teams net 100-index
-Step 3: + Hockey PDO & Goalie SV%,7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.6042768024643417,0.017130644928864736,5.686130536130536,0.07388328178686324,13.664839560291238,Luck reversion + goaltending quality
+Step 0: Baseline (PtsPct_Lag1 only),1,PtsPct_Lag1,0.5556814801137615,0.0,6.146272246272247,0.07681186821943148,14.276595088082995,Naive carryover from T-1 standing
+Step 1: + Goal Differential & Defense,3,"PtsPct_Lag1, GoalDiffPerGame_Lag1, GA_PerGame_Lag1",0.5795642160345533,0.02388273592079182,5.973448773448774,0.07678960319462919,14.273058392458909,Separates scoring talent from OT/SO luck
+Step 2: + Special Teams & Pythagorean Talent,5,"PtsPct_Lag1, GoalDiffPerGame_Lag1, GA_PerGame_Lag1, SpecialTeams_Index_Lag1, Pyth_PtsPct_Lag1",0.5819771216237126,0.0024129055891592976,5.961087061087062,0.07718096306422602,14.342685120533979,Adds PP%/PK% efficiency and goal-ratio skill
+Step 3: + PDO Regression Dampener,6,"PtsPct_Lag1, GoalDiffPerGame_Lag1, GA_PerGame_Lag1, SpecialTeams_Index_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1",0.5970366261022436,0.015059504478530994,5.834680134680135,0.07615506123842943,14.146855237998636,Accounts for unsustainable SH%+SV% luck

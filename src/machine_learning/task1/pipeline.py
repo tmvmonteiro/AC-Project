@@ -1,148 +1,111 @@
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import RidgeCV
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import StandardScaler
 
-from task1.features import TARGET_COLUMN, build_ranking_dataset
-from task1.train import (
-    evaluate_feature_combinations_grid,
-    evaluate_hyperparameter_sensitivity,
-    evaluate_time_windows,
-    get_model_suite,
-    make_pipeline,
-    walk_forward_algorithm_benchmark,
-)
+from task1.features import CANDIDATE_FEATURES, TARGET_COLUMN, build_ranking_dataset
 from task1.test import (
     compute_ablation_study,
     compute_error_outlier_analysis,
     compute_feature_importance_and_whitebox,
-    export_simplified_reports,
+    compute_statistical_tests,
+    export_reports,
+)
+from task1.train import (
+    DEFAULT_WINDOW_SIZE,
+    evaluate_feature_combinations_grid,
+    evaluate_hyperparameter_sensitivity,
+    evaluate_time_windows,
+    get_model_suite,
+    walk_forward_algorithm_benchmark,
 )
 
-
 DEFAULT_START_YEAR = 1983
-DEFAULT_WINDOW_SIZE = 15
 
 
-def build_2010_input_row(row):
-    made_playoffs = float(pd.notna(row.get("playoff")))
-    lag1_pts = row["target_PtsPct"]
-    pyth_lag1 = row.get("Pyth_PtsPct", row.get("Pyth_PtsPct_Lag1"))
-
-    row_dict = {
-        "year": 2010,
-        "tmID": row["tmID"],
-        "franchID": row["franchID"],
-        "PtsPct_Lag1": lag1_pts,
-        "Pyth_PtsPct_Lag1": pyth_lag1,
-        "SpecialTeams_Index_Lag1": row.get("SpecialTeams_Index", row.get("SpecialTeams_Index_Lag1")),
-        "GoalDiffPerGame_Lag1": row.get("GoalDiffPerGame", row.get("GoalDiffPerGame_Lag1")),
-        "GA_PerGame_Lag1": row.get("GA_PerGame", row.get("GA_PerGame_Lag1")),
-        "PIM_PerGame_Lag1": row.get("PIM_PerGame", row.get("PIM_PerGame_Lag1")),
-        "PDO_Lag1": row.get("PDO", row.get("PDO_Lag1")),
-        "Team_SV_Pct_Lag1": row.get("Team_SV_Pct", row.get("Team_SV_Pct_Lag1")),
-        "Top3_Pts_Lag1": row.get("Top3_Pts", row.get("Top3_Pts_Lag1")),
-        "Made_Playoffs_Lag1": made_playoffs,
-        "PtsPct_Lag2": row.get("PtsPct_Lag1", lag1_pts),
-        "PtsPct_Weighted3Y": row.get("PtsPct_Weighted3Y", lag1_pts),
-    }
-    row_dict["PtsPct_Trend"] = row_dict["PtsPct_Lag1"] - row_dict["PtsPct_Lag2"]
-    row_dict["Pyth_Luck_Lag1"] = row_dict["PtsPct_Lag1"] - row_dict["Pyth_PtsPct_Lag1"]
-    return row_dict
-
-
-def generate_2010_predictions(ranking_data, best_features, results_dir, model_name="PLSRegression"):
+def generate_2010_predictions(ranking_data, best_features, results_dir, model_name="RidgeCV"):
     train_df = ranking_data[ranking_data["year"] <= 2009].copy()
-    X_train = train_df[best_features].apply(pd.to_numeric, errors="coerce")
-    y_train = train_df[TARGET_COLUMN].astype(float)
+    suite = get_model_suite()
+    estimator, _ = suite.get(model_name, suite["RidgeCV"])
 
-    models = get_model_suite()
-    chosen_estimator = models.get(model_name, models["RidgeCV"])
-    model = make_pipeline(chosen_estimator)
-    model.fit(X_train, y_train)
+    pipe = Pipeline([
+        ("imp", SimpleImputer(strategy="median")),
+        ("sc", StandardScaler()),
+        ("m", estimator),
+    ])
+    pipe.fit(train_df[best_features], train_df[TARGET_COLUMN].to_numpy())
 
     teams_2009 = train_df[train_df["year"] == 2009].copy()
-    rows_2010 = []
-    for _, row in teams_2009.iterrows():
-        rows_2010.append(build_2010_input_row(row))
+    df_2010 = pd.DataFrame({
+        "tmID": teams_2009["tmID"].values,
+        "franchID": teams_2009["franchID"].values,
+        "PtsPct_Lag1": teams_2009["PtsPct"].values,
+        "Pyth_PtsPct_Lag1": teams_2009["Pyth_PtsPct"].values,
+        "SpecialTeams_Index_Lag1": teams_2009["SpecialTeams_Index"].values,
+        "GA_PerGame_Lag1": teams_2009["GA_PerGame"].values,
+        "PDO_Lag1": teams_2009["PDO"].values,
+        "Team_SV_Pct_Lag1": teams_2009["Team_SV_Pct"].values,
+        "PIM_PerGame_Lag1": teams_2009["PIM_PerGame"].values,
+        "Top3_Pts_Lag1": teams_2009["Top3_Pts"].values,
+        "GoalDiffPerGame_Lag1": teams_2009["GoalDiffPerGame"].values,
+        "Made_Playoffs_Lag1": teams_2009["Made_Playoffs"].values,
+    })
 
-    df_2010 = pd.DataFrame(rows_2010)
-    X_2010 = df_2010[best_features].apply(pd.to_numeric, errors="coerce")
-
-    df_2010["predicted_PtsPct"] = np.asarray(model.predict(X_2010), dtype=float).ravel()
+    df_2010["predicted_PtsPct"] = np.clip(pipe.predict(df_2010[best_features]), 0.15, 0.85)
     df_2010["predicted_Points"] = np.round(df_2010["predicted_PtsPct"] * 164).astype(int)
-    df_2010["predicted_rank"] = df_2010["predicted_PtsPct"].rank(ascending=False, method="min").astype(int)
+    df_2010 = df_2010.sort_values("predicted_PtsPct", ascending=False).reset_index(drop=True)
+    df_2010["predicted_rank"] = np.arange(1, len(df_2010) + 1)
 
-    df_2010 = df_2010.sort_values("predicted_rank").reset_index(drop=True)
     out_cols = ["predicted_rank", "tmID", "franchID", "predicted_Points", "predicted_PtsPct"]
-    out_file = results_dir / "predictions_2010_ranking.csv"
-    df_2010[out_cols].to_csv(out_file, index=False)
+    Path(results_dir).mkdir(parents=True, exist_ok=True)
+    df_2010[out_cols].to_csv(Path(results_dir) / "predictions_2010_ranking.csv", index=False)
     return df_2010
 
 
-def pick_best_model_name(summary_df):
-    for _, row in summary_df.iterrows():
-        name = str(row["algorithm"])
-        if "Baseline" not in name:
-            return name
-    return "RidgeCV"
-
-
-def extract_best_features(combo_df):
-    sorted_df = combo_df.sort_values("mean_spearman", ascending=False).reset_index(drop=True)
-    best_features = []
-    for feat in str(sorted_df.iloc[0]["features"]).split(","):
-        best_features.append(feat.strip())
-    return best_features
-
-
-def run_time_windows_mode(cleaned, best_features, results_dir):
+def run_task1(cleaned_datasets, results_dir, run_best=False, run_windows=False):
+    results_dir = Path(results_dir)
     results_dir.mkdir(parents=True, exist_ok=True)
-    print(f"Running time-window sweep on features: {best_features}")
-    win_df = evaluate_time_windows(cleaned, best_features)
 
-    out_path = results_dir / "ranking_time_windows.csv"
-    win_df.to_csv(out_path, index=False)
+    print("=" * 65)
+    print("TASK 1 (a): TEAM REGULAR SEASON RANKING PREDICTOR")
+    print("=" * 65)
 
-    best_per_setup = win_df.sort_values("mean_spearman", ascending=False).groupby("setup", sort=False).first().reset_index()
-    cols = ["setup", "test_period", "n_test_seasons", "mean_train_rows", "algorithm", "mean_spearman", "baseline_spearman", "spearman_gain", "mean_rank_mae", "wilcoxon_p_value"]
-    print("\n=== BEST MODEL PER TIME-WINDOW SETUP ===")
-    print(best_per_setup[cols].round(4).to_string(index=False))
-    print(f"\nSaved full matrix to: {out_path}")
-    return 0
-
-
-def run_task1(cleaned, results_dir, run_best=False, run_windows=False):
-    print("Starting Task 1: NHL Standings Prediction Pipeline")
-    ranking_data = build_ranking_dataset(cleaned, start_year=DEFAULT_START_YEAR, verbose=True)
-
-    combo_csv = results_dir / "ranking_feature_combinations.csv"
-    if (run_best or run_windows) and combo_csv.exists():
-        print(f"Reading optimal features from {combo_csv}")
-        saved_combos = pd.read_csv(combo_csv)
-        best_features = extract_best_features(saved_combos)
-        combo_df = None
-    else:
-        if run_best or run_windows:
-            print(f"{combo_csv} not found, running full feature search first.")
-        combo_df = evaluate_feature_combinations_grid(ranking_data, window_size=DEFAULT_WINDOW_SIZE)
-        best_features = extract_best_features(combo_df)
+    ranking_data = build_ranking_dataset(cleaned_datasets, start_year=DEFAULT_START_YEAR)
+    combo_df, best_features = evaluate_feature_combinations_grid(ranking_data, window_size=DEFAULT_WINDOW_SIZE)
 
     if run_windows:
-        return run_time_windows_mode(cleaned, best_features, results_dir)
+        win_df = evaluate_time_windows(cleaned_datasets, best_features)
+        win_df.to_csv(results_dir / "ranking_time_windows.csv", index=False)
+        print(win_df.head(10).to_string(index=False))
+        return 0
 
-    print(f"\nBest feature set ({len(best_features)}): {best_features}")
+    if run_best:
+        df_2010 = generate_2010_predictions(ranking_data, best_features, results_dir, model_name="RidgeCV")
+        print(df_2010[["predicted_rank", "tmID", "predicted_Points", "predicted_PtsPct"]].head(10).to_string(index=False))
+        return 0
 
-    algo_results = walk_forward_algorithm_benchmark(ranking_data, feature_list=best_features, window_size=DEFAULT_WINDOW_SIZE)
-    best_model_name = pick_best_model_name(algo_results["summary"])
-    print(f"Top walk-forward model: {best_model_name}")
+    bench_results = walk_forward_algorithm_benchmark(ranking_data, best_features, window_size=DEFAULT_WINDOW_SIZE)
+    tuning_df = evaluate_hyperparameter_sensitivity(ranking_data, best_features, window_size=DEFAULT_WINDOW_SIZE)
+    sig_df = compute_statistical_tests(bench_results["season_by_season"])
+    imp_df, rules_txt = compute_feature_importance_and_whitebox(ranking_data, best_features)
 
-    tuning_df = evaluate_hyperparameter_sensitivity(ranking_data, feature_list=best_features, window_size=DEFAULT_WINDOW_SIZE)
-    importance_info = compute_feature_importance_and_whitebox(ranking_data, feature_list=best_features)
-    outliers_df = compute_error_outlier_analysis(algo_results["predictions"], best_algorithm=best_model_name)
+    best_alg = bench_results["summary"].iloc[0]["algorithm"]
+    if best_alg.startswith("LastSeasonBaseline"):
+        best_alg = "RidgeCV"
+    outliers_df = compute_error_outlier_analysis(bench_results["predictions"], best_algorithm=best_alg)
     ablation_df = compute_ablation_study(ranking_data, window_size=DEFAULT_WINDOW_SIZE)
+    win_df = evaluate_time_windows(cleaned_datasets, best_features)
+    win_df.to_csv(results_dir / "ranking_time_windows.csv", index=False)
 
-    export_simplified_reports(combo_df, algo_results, tuning_df, importance_info, outliers_df, ablation_df, results_dir, verbose=True)
+    export_reports(combo_df, bench_results, tuning_df, sig_df, imp_df, rules_txt, outliers_df, ablation_df, results_dir)
+    df_2010 = generate_2010_predictions(ranking_data, best_features, results_dir, model_name=best_alg)
 
-    preds_2010 = generate_2010_predictions(ranking_data, best_features, results_dir, model_name=best_model_name)
-    print("\n=== TOP 10 PREDICTED 2010 NHL STANDINGS ===")
-    print(preds_2010[["predicted_rank", "tmID", "franchID", "predicted_Points", "predicted_PtsPct"]].head(10).to_string(index=False))
+    print("\n--- Walk-Forward Benchmark Summary ---")
+    print(bench_results["summary"][["algorithm", "mean_spearman", "overfit_gap_spearman", "mean_rank_mae", "spearman_gain_vs_baseline"]].to_string(index=False))
+    print("\n--- Top 5 Projected 2010 Teams ---")
+    print(df_2010[["predicted_rank", "tmID", "predicted_Points", "predicted_PtsPct"]].head(5).to_string(index=False))
     return 0

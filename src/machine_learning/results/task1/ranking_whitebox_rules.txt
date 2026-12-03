@@ -1,15 +1,21 @@
-=== WHITE-BOX LINEAR MODEL EQUATION ===
-Predicted_PtsPct = 0.5213 +0.0401 * PtsPct_Lag1 +0.0146 * Pyth_PtsPct_Lag1 -0.0140 * GA_PerGame_Lag1 -0.0190 * PDO_Lag1 +0.0072 * Top3_Pts_Lag1 +0.0176 * GoalDiffPerGame_Lag1 -0.0116 * Made_Playoffs_Lag1
+=== WHITE-BOX DECISION TREE RULES (Depth=2) ===
+|--- PtsPct_Lag1 <= 0.5247
+|   |--- GoalDiffPerGame_Lag1 <= -0.9012
+|   |   |--- value: [0.3860]
+|   |--- GoalDiffPerGame_Lag1 >  -0.9012
+|   |   |--- value: [0.4852]
+|--- PtsPct_Lag1 >  0.5247
+|   |--- PtsPct_Lag1 <= 0.6311
+|   |   |--- value: [0.5516]
+|   |--- PtsPct_Lag1 >  0.6311
+|   |   |--- value: [0.6186]
 
-=== WHITE-BOX SHALLOW DECISION TREE RULES (DEPTH=2) ===
-|--- PtsPct_Lag1 <= 0.50
-|   |--- PtsPct_Lag1 <= 0.31
-|   |   |--- value: [0.33]
-|   |--- PtsPct_Lag1 >  0.31
-|   |   |--- value: [0.47]
-|--- PtsPct_Lag1 >  0.50
-|   |--- PtsPct_Lag1 <= 0.63
-|   |   |--- value: [0.54]
-|   |--- PtsPct_Lag1 >  0.63
-|   |   |--- value: [0.61]
-
+=== WHITE-BOX RIDGE LINEAR EQUATION (Standardized) ===
+Intercept (League Mean PtsPct): 0.5189
+  PtsPct_Lag1              : +0.03985
+  PDO_Lag1                 : -0.01857
+  Pyth_PtsPct_Lag1         : +0.01754
+  GoalDiffPerGame_Lag1     : +0.01688
+  Made_Playoffs_Lag1       : -0.01493
+  GA_PerGame_Lag1          : -0.01287
+  Top3_Pts_Lag1            : +0.00707

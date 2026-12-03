@@ -1,513 +1,513 @@
 combination,n_features,features,mean_spearman,mean_rank_mae,mean_mae
-Combo_426 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.6060602575682726,5.8538720538720534,0.05985341898241245
-Combo_334 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.6022327523337695,5.863492063492064,0.05758116272819806
-Combo_475 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.6012665532954172,5.897643097643098,0.05983190288010675
-Combo_445 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.6012586753173317,5.857239057239057,0.05760912767834285
-Combo_335 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.6008824499032491,5.899230399230399,0.059974339717847776
-Combo_443 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.6007836083074409,5.893746993746993,0.060217585424681606
-Combo_390 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.6002757509172567,5.922077922077921,0.05909490551792858
-Combo_230 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.6002149983145336,5.898124098124099,0.05998718415966539
-Combo_391 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.6000933598035525,5.884030784030784,0.06015103633946581
-Combo_154 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5999969603791707,5.782395382395382,0.06092383442267939
-Combo_471 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.599481247140007,5.872342472342472,0.06052306910581318
-Combo_351 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5991413093243161,5.921019721019721,0.06018211517529985
-Combo_506 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5988291993966193,5.891582491582492,0.05961087524275461
-Combo_223 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5985863824577553,5.76142376142376,0.06093511971567363
-Combo_210 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5985815360433077,5.941654641654642,0.0602961411880623
-Combo_98 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5984335225367935,5.811688311688311,0.06069476898951445
-Combo_370 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5983508077556443,5.900336700336701,0.05961849887167258
-Combo_293 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5983049183551935,5.771188071188072,0.061151970755978155
-Combo_229 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5982772458997195,5.854208754208753,0.05763572121764159
-Combo_189 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5981889631124936,5.8216690716690715,0.060612898769471776
-Combo_384 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5980495837527985,5.795189995189995,0.06109723536695424
-Combo_435 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5980114215754303,5.9086580086580085,0.06028376001939437
-Combo_497 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5979488770990453,5.912121212121212,0.05981234440940935
-Combo_463 (7 feats),7,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5977900400576789,5.873063973063973,0.05949927709640646
-Combo_296 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5977793532916822,5.798556998556999,0.060511582245182514
-Combo_333 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5977506354423366,5.8157768157768155,0.0601866031010182
-Combo_299 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5977464100654436,5.930735930735931,0.05919000446841589
-Combo_505 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5977301252833032,5.9166907166907174,0.060136585402055305
-Combo_228 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5975279671076459,5.812554112554112,0.060211351155123154
-Combo_467 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5975196665679974,5.765007215007215,0.060683477737872166
-Combo_432 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5974677552863978,5.820634920634921,0.06047606379377546
-Combo_423 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5972957640238806,5.813564213564214,0.0599954699395298
-Combo_490 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5972953716449971,5.913900913900914,0.06018788091206948
-Combo_328 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5972620915426762,5.806301106301107,0.06085791663472217
-Combo_484 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5971156535592981,5.934006734006735,0.06020784805359102
-Combo_300 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5971061654234804,5.905435305435305,0.06019940103419991
-Combo_504 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5966875558298407,5.844588744588744,0.060304756504490735
-Combo_462 (7 feats),7,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5965588270558586,5.918855218855219,0.0598909647036261
-Combo_368 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5965110144018717,5.857142857142858,0.057668154242888986
-Combo_456 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5964786101056638,5.94016354016354,0.06004710692223252
-Combo_259 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5964452592353875,5.813347763347763,0.060828920405553925
-Combo_420 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5963684689982163,5.852958152958153,0.06075771295554833
-Combo_406 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5963357777125534,5.943963443963444,0.05960746270487574
-Combo_298 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5962727571646962,5.846897546897546,0.060565249547790856
-Combo_473 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5962406345046719,5.926214526214526,0.05893727465049714
-Combo_447 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5962096676802454,5.921981721981722,0.05955234267055296
-Combo_446 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5962033974052308,5.8999037999038,0.059873499375448856
-Combo_203 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.596184754026388,5.864093314093314,0.06081021839468557
-Combo_379 (6 feats),6,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5961449245194337,5.9215488215488215,0.06010933226208947
-Combo_487 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5959506343363384,5.823665223665224,0.06022651204701994
-Combo_331 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.595921300055361,5.820658970658971,0.06031749332315248
-Combo_469 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5957370204133642,5.826791726791726,0.06069286174313056
-Combo_273 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5957202494316468,5.877657527657529,0.06102473273689564
-Combo_314 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5956663968108648,5.868783068783069,0.06097875318456634
-Combo_508 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5956157478256303,5.880471380471381,0.059962208473097925
-Combo_246 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.595577016433278,5.948196248196248,0.06025072111436464
-Combo_362 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5954580204659499,5.791390091390092,0.06059226131670799
-Combo_474 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5954048157492213,5.8841269841269845,0.060027702162287026
-Combo_295 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5953970056872234,5.8699855699855705,0.05942385344173726
-Combo_389 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5953728082084341,5.857527657527657,0.06049304818972863
-Combo_366 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5953602305254786,5.9307840307840305,0.06027766314591932
-Combo_112 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5952187292197175,5.87094757094757,0.06093593117270828
-Combo_491 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5951410569349772,5.895622895622895,0.05968950815849157
-Combo_483 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5951076112134779,5.864021164021164,0.060227961160804096
-Combo_493 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5950989015194552,5.894757094757096,0.06005263397596457
-Combo_501 (8 feats),8,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.595086550910455,5.878451178451178,0.05969258339332153
-Combo_424 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5949950468590315,5.938335738335739,0.05900187404935334
-Combo_387 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5949789211285764,5.8167147667147665,0.06045010608263876
-Combo_470 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5949652524749651,5.939009139009139,0.059444120963596754
-Combo_418 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5948906582938038,5.793410293410293,0.060748064120379947
-Combo_498 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.594863973939819,5.909187109187109,0.0594316168173156
-Combo_367 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5948114868087901,5.810870610870611,0.059721878973620954
-Combo_153 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5947232344031692,5.881866281866281,0.05982705129879542
-Combo_315 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5946947756093129,5.963684463684464,0.05970574491956065
-Combo_459 (7 feats),7,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5945666897344419,5.7992784992785,0.06006350745814948
-Combo_292 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5945531237339206,5.861423761423762,0.06020418078462039
-Combo_53 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1",0.594475590200872,5.853823953823954,0.06013245768953153
-Combo_441 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5944627709738147,5.826118326118325,0.06041769207056979
-Combo_168 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5943895628528786,5.850408850408851,0.06113751170414869
-Combo_256 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.5943265350033381,5.84025974025974,0.060509060364504104
-Combo_405 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5943158851614452,5.905339105339106,0.060923044199241376
-Combo_364 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5942734443547036,5.826118326118327,0.06056067622347801
-Combo_280 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5941631715800466,5.953920153920154,0.06050977866235205
-Combo_472 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5941585368571248,5.8477633477633475,0.059951467507276535
-Combo_411 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5941124606022385,5.967340067340067,0.060797277994409156
-Combo_355 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5940906035256259,5.96002886002886,0.0606334744026304
-Combo_496 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5938538740710796,5.881962481962481,0.06012351897038337
-Combo_258 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5938364022711341,5.888263588263587,0.05971781697763952
-Combo_422 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5937730751984298,5.913708513708514,0.06058039852929976
-Combo_226 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5937493716884369,5.8342472342472345,0.06034598984996697
-Combo_417 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5935366472415998,5.861423761423762,0.05978131644186208
-Combo_119 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5935258789484054,5.977344877344877,0.06032441955914363
-Combo_382 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5935055260199553,5.8398268398268405,0.06024509556959727
-Combo_444 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5934434245377471,5.834391534391534,0.05974049778157138
-Combo_225 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5934424710648881,5.821596921596922,0.058108954240388776
-Combo_481 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5932985724073595,5.862914862914863,0.06031821895162561
-Combo_175 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5932564219404746,5.975132275132274,0.060554819387206534
-Combo_62 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5932254468585504,5.857936507936508,0.061887687850060734
-Combo_167 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5931287120467676,5.884800384800385,0.060375584193405614
-Combo_272 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5930799631015886,5.902741702741702,0.060300095063548255
-Combo_130 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1",0.5930761367766944,5.877633477633477,0.06007063969118253
-Combo_442 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5930700995300485,5.915584415584416,0.0585381052934869
-Combo_260 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5930167185111369,5.955218855218856,0.05947188546997407
-Combo_495 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5929440590696181,5.902164502164502,0.05847687884171981
-Combo_244 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5929084166316273,5.873833573833574,0.06078722454002552
-Combo_407 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5928820077697154,5.9424723424723425,0.06038873435625472
-Combo_421 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5928646524662228,5.96998556998557,0.059505588205142734
-Combo_511 (10 feats),10,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.592861868577015,5.909716209716211,0.05986020556059246
-Combo_349 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5927764859229486,5.885714285714286,0.06056650991990327
-Combo_173 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5927759629573993,5.879557479557479,0.06208304249203485
-Combo_388 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5927571828123512,5.9344877344877345,0.05947582667144087
-Combo_489 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5927274442918924,5.884223184223185,0.06036167460845674
-Combo_510 (9 feats),9,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5926818886250002,5.885618085618085,0.059610351842204555
-Combo_466 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5926339028851838,5.87094757094757,0.059708974586115765
-Combo_453 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5926323388370645,5.854737854737855,0.060132280867467934
-Combo_386 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5925742477391606,5.897450697450696,0.05931489397398759
-Combo_171 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.592535484893603,5.801587301587302,0.06082132832975546
-Combo_509 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5924266858818386,5.912554112554113,0.05990089945112622
-Combo_500 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.592401882205687,5.921981721981723,0.05981542501052757
-Combo_347 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5923343194910498,5.850865800865801,0.06045710856867892
-Combo_257 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5923225154615115,5.866426166426166,0.0598429416236131
-Combo_279 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5923116546665486,5.986387686387687,0.060185749384784264
-Combo_317 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5922183020152073,5.81996151996152,0.06104231555266268
-Combo_403 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5921743249802663,5.832323232323232,0.060686221503065886
-Combo_365 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5921324393661601,5.933333333333334,0.05860095792846476
-Combo_425 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5921038538994358,5.906445406445406,0.06007169187118302
-Combo_330 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5920040685422379,5.849735449735449,0.05810131138784689
-Combo_312 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5919973821729262,5.83929773929774,0.06077838454965274
-Combo_34 (3 feats),3,"PtsPct_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5919724104757178,5.878354978354978,0.061686515597323056
-Combo_63 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5919530676931554,6.000432900432901,0.0598940748006563
-Combo_383 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.591929445721676,5.883742183742183,0.06013086261557563
-Combo_455 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5918815162283997,5.923472823472824,0.06008174567546047
-Combo_494 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5917284392525857,5.8319384319384335,0.05997793664144082
-Combo_291 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5916965122589134,5.867532467532468,0.060307815059965346
-Combo_276 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5916909781583607,5.837253487253488,0.06075522004240881
-Combo_354 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.591621991286882,5.934920634920635,0.05990008109869405
-Combo_439 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5916010565774006,5.825589225589226,0.060516067123368815
-Combo_155 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5915780892001336,5.961712361712361,0.05953340524811237
-Combo_316 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5915681102971126,5.943578643578644,0.060454201461846664
-Combo_502 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5915656909460831,5.8601250601250605,0.06019845998722076
-Combo_408 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5915240763604476,5.837806637806637,0.060924654018491925
-Combo_151 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.5914880072038039,5.868205868205868,0.06060772680047974
-Combo_206 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5912430368751171,5.853992303992303,0.06058603586180173
-Combo_385 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5912375376670189,5.952861952861952,0.059842519548097405
-Combo_194 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5910702547924737,5.92977392977393,0.059246035415118345
-Combo_402 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5910518819080967,5.889947089947089,0.059823196422102695
-Combo_410 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5910385096867987,5.917027417027418,0.06008236633051727
-Combo_320 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5909817455653269,5.975324675324675,0.06085568869604552
-Combo_188 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5907736420434254,5.877441077441078,0.05814157404661036
-Combo_97 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5907695658219277,5.851899951899952,0.05814986405799003
-Combo_140 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5907240118710639,5.991582491582491,0.05982411458014869
-Combo_503 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5906608054618553,5.935978835978836,0.05928202533601496
-Combo_278 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5906239238396277,5.893241943241943,0.06194945756330543
-Combo_304 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5904965808415054,5.882299182299182,0.06164182264112357
-Combo_480 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5904824501826842,5.866137566137566,0.06075465192859579
-Combo_138 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5902755782054995,5.881770081770082,0.061458240556905915
-Combo_169 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5902464050935817,5.97037037037037,0.05985116309099304
-Combo_376 (6 feats),6,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5902351776671458,5.875517075517076,0.06021225843587894
-Combo_352 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5902077016161894,5.866762866762866,0.0607545207288021
-Combo_250 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5901733904132105,6.0003367003367,0.06066685573598641
-Combo_235 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5900816100020903,5.982683982683983,0.05922262647298714
-Combo_319 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.590045193503416,5.9003848003848,0.0601214499362753
-Combo_468 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5900342538461695,5.908417508417508,0.059775695955940636
-Combo_294 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5900304535707164,5.965416065416065,0.05990671758495041
-Combo_485 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.589973021450949,5.934680134680135,0.060241979549662886
-Combo_83 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5898455401532843,5.915608465608465,0.06162993078551273
-Combo_139 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5898397627033972,5.901467051467051,0.06183628440920126
-Combo_419 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5897938158443613,5.944781144781145,0.059839751619603955
-Combo_369 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5897724933889665,5.943241943241943,0.05991009208157958
-Combo_262 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5896779663599369,5.90952380952381,0.060963626924702634
-Combo_75 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1",0.5895526540616648,5.861231361231361,0.05993327720796056
-Combo_448 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5895479659644057,5.866666666666666,0.060944367258803984
-Combo_340 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5895353010712099,5.961038961038961,0.059183064727588136
-Combo_61 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5894086438268162,5.902982202982202,0.061527077265704416
-Combo_404 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5893310478958296,5.953102453102454,0.059725311457632796
-Combo_158 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5892582965847258,5.831842231842232,0.0618188866956203
-Combo_488 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5892314955138276,5.97950937950938,0.059333503960314275
-Combo_311 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5892220726129249,5.907696007696007,0.05988867538635032
-Combo_338 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5891924494513562,5.921693121693122,0.05928581522613446
-Combo_482 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5891654240559703,5.961327561327562,0.05944815101475993
-Combo_12 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1",0.5891476443056379,5.917460317460317,0.061324953716083305
-Combo_47 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1",0.5891449556384148,5.923088023088024,0.06123989880095507
-Combo_433 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5890599175215802,5.988600288600289,0.05949174194845299
-Combo_337 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5890446659795193,5.872198172198171,0.06126673988827657
-Combo_242 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5890243913891804,5.883405483405483,0.06054300870313858
-Combo_174 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5890237799003768,6.013660413660412,0.06024021891734796
-Combo_193 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5888885625266358,5.881625781625782,0.0616244642279987
-Combo_152 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5888464380542354,5.9043290043290035,0.05989204036851278
-Combo_460 (7 feats),7,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5888377343991151,5.938528138528138,0.05854850669154385
-Combo_117 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5887780052863472,5.901106301106301,0.06192180373697887
-Combo_476 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5887626171044353,5.8722943722943715,0.06118171213491199
-Combo_232 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5887053462791354,5.862674362674363,0.06129516952020024
-Combo_277 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5886574709421523,5.9708513708513715,0.059547576889622804
-Combo_271 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5886406102510073,5.9062530062530065,0.06017212934349072
-Combo_436 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5886154955854104,5.943674843674843,0.06029537001039349
-Combo_378 (6 feats),6,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5885004506379097,5.942809042809042,0.06014307395132799
-Combo_449 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.588495148032608,5.966666666666668,0.05909871667025548
-Combo_274 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5884536015957367,5.98056758056758,0.059782535770646586
-Combo_102 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5883316271162756,5.86907166907167,0.06168031901739075
-Combo_54 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1",0.5883188359513343,5.878162578162579,0.061221193648214815
-Combo_339 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.588274907624371,5.912121212121212,0.06142329970198735
-Combo_434 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5882003748195505,5.925060125060125,0.06029393201669395
-Combo_136 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.588166812270516,5.936556036556038,0.06052328170415207
-Combo_409 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5881603620481699,5.953294853294853,0.059708187615517015
-Combo_341 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5880378977958235,5.95012025012025,0.06093585152408892
-Combo_451 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5880146988546933,5.946849446849447,0.06074799903040504
-Combo_59 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.5880092409993245,5.918133718133718,0.06058177828450179
-Combo_249 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5879936542481589,5.967243867243867,0.05993494950778017
-Combo_374 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5879407555114681,5.994276094276094,0.06080235824668971
-Combo_457 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5879331725262328,5.936026936026935,0.06013195572444419
-Combo_261 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5878461316882982,5.874218374218375,0.0608204851594443
-Combo_302 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5878179621776529,5.85012025012025,0.06147080956491098
-Combo_264 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5877697527166503,5.955940355940355,0.060602866601205486
-Combo_208 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5877242333428089,5.930735930735931,0.06179263299234928
-Combo_350 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.587693784339613,5.999422799422799,0.058650795916321156
-Combo_461 (7 feats),7,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5875543205993528,5.93001443001443,0.06016096825086232
-Combo_465 (7 feats),7,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5875269895053049,5.928715728715729,0.05991607122695346
-Combo_329 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5874420278302853,5.962289562289562,0.05896242374760565
-Combo_247 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5874375376288229,5.8957190957190955,0.06082312044713476
-Combo_60 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5874262325998025,5.886147186147185,0.060323797676443004
-Combo_371 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5873968876890548,5.878354978354978,0.06099438081740947
-Combo_297 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5873929446076828,5.997065897065897,0.05951807900238821
-Combo_131 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1",0.5873677565646178,5.893746993746993,0.06118668059663015
-Combo_263 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5872867268527838,5.869071669071669,0.06181864072357362
-Combo_170 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5872749084077843,5.8895141895141885,0.06048636853405775
-Combo_327 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.587239933394661,5.873977873977873,0.05909944149640232
-Combo_234 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5872274543160972,5.8995670995671,0.061440511287607434
-Combo_395 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5871970663720125,5.919095719095719,0.06157281026973076
-Combo_275 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5870949420066668,5.898605098605099,0.060441418944703444
-Combo_166 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.587092583679712,5.934632034632035,0.06022372369320806
-Combo_222 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5868428648057621,5.88003848003848,0.05914947747522012
-Combo_115 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5867955968869232,5.888119288119287,0.06062639624153066
-Combo_157 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5866245552810013,5.9210197210197215,0.06103422726883783
-Combo_396 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5866204978443516,5.987782587782587,0.06046604444238151
-Combo_332 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5863630849290918,6.005483405483406,0.05818205196679474
-Combo_427 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5863348349454335,5.891149591149591,0.0612229114397909
-Combo_236 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5863267056545728,5.963107263107264,0.06098131028199071
-Combo_190 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5862974394802124,6.004136604136605,0.0580563408265552
-Combo_440 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5862869631531246,5.970514670514671,0.05903670630487624
-Combo_318 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5861899143799224,5.984030784030785,0.0597674523853956
-Combo_499 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.586120437742563,5.932708032708033,0.060617233529178915
-Combo_313 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5860460862205671,5.9966329966329965,0.059772599646182784
-Combo_450 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5860380937543099,5.941125541125541,0.06087020092791146
-Combo_137 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5860181228333285,5.909283309283308,0.060277422427496806
-Combo_301 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5860118280342282,5.9173160173160175,0.06058696799135837
-Combo_192 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5860075142149628,5.901683501683502,0.05984379039010779
-Combo_361 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.585958234958357,5.879605579605578,0.058911521810038364
-Combo_393 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5859552662389513,5.863107263107263,0.061460783948510594
-Combo_172 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5858795142335379,5.9966329966329965,0.059596251072420815
-Combo_478 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5858462500025697,5.935305435305435,0.06104113031080776
-Combo_156 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5856456612027897,5.904761904761906,0.060874871225136025
-Combo_372 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5854626226861787,6.003463203463204,0.05914315425766303
-Combo_392 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5854496237287953,5.924675324675325,0.06050648855759328
-Combo_394 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5852478561970809,5.958633958633959,0.060475490631011986
-Combo_429 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5850272076134284,5.920394420394421,0.06108253421919681
-Combo_306 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5849844264583367,5.9596921596921595,0.061231973896373026
-Combo_397 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5849577687904888,5.9510341510341505,0.0612053545996769
-Combo_133 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1",0.5849403090522846,5.918903318903319,0.06086600166369977
-Combo_305 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.58493579392938,5.988888888888888,0.06048214078526217
-Combo_430 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5847552416007055,5.979605579605579,0.06103800402869788
-Combo_326 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.58470148231127,5.909042809042808,0.05945366165181842
-Combo_380 (6 feats),6,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5846686550000328,5.983501683501683,0.06015959046227828
-Combo_101 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.584629578216908,5.91943241943242,0.0598944237087309
-Combo_479 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5845476406378517,5.9953823953823955,0.06100340370331845
-Combo_398 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5844854600866667,5.8987974987974985,0.061198092409229105
-Combo_26 (3 feats),3,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1",0.5844290151513629,5.885473785473786,0.05993267873850283
-Combo_269 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5841641538632675,5.935594035594036,0.06021294500047851
-Combo_401 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5841433323910791,5.935834535834537,0.06097222717966746
-Combo_202 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5839820911565741,5.98013468013468,0.05906202348037859
-Combo_477 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5839323333834169,5.963540163540163,0.060232338208174835
-Combo_399 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.583873804017633,5.942328042328043,0.060034872609291925
-Combo_507 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5837390856152224,5.978595478595479,0.06082084279619806
-Combo_159 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5837233800610113,6.001394901394902,0.06065760078277443
-Combo_209 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5836785114377953,6.0169312169312175,0.058919634008478224
-Combo_191 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.583469195467241,5.884800384800386,0.05979583130441661
-Combo_464 (7 feats),7,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5831932801206587,5.967340067340069,0.060708501235373274
-Combo_268 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5831584345630898,5.9351611351611355,0.061534892973612546
-Combo_57 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5831393510378561,5.918374218374217,0.06158301951804567
-Combo_310 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5831123437637323,5.94107744107744,0.06102308502780531
-Combo_134 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5830477464954174,5.925060125060125,0.06160238330823376
-Combo_363 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5830373060423631,5.967051467051467,0.05911304471189349
-Combo_132 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1",0.5830370151983317,5.924963924963925,0.060539400216160937
-Combo_103 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5830094349805456,5.975228475228476,0.05926033592194926
-Combo_266 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5830014141612087,5.92000962000962,0.06117942327138753
-Combo_373 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5829877236940505,5.947859547859548,0.060902536842982365
-Combo_84 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5828913024626273,5.998075998075998,0.05861407853240459
-Combo_492 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5826698102753082,5.982299182299181,0.06084228936186858
-Combo_186 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.5826350749837464,5.9235209235209245,0.059510305963777814
-Combo_431 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5826328012595732,5.896007696007695,0.06078542645156392
-Combo_161 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5824849277643573,5.900962000962,0.06132529422162007
-Combo_454 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5824425078862103,6.014911014911015,0.0585812926802537
-Combo_307 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5823912329289126,5.886483886483886,0.06130693268125571
-Combo_100 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5822474048226511,5.89086099086099,0.05982862509694216
-Combo_308 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5821227322462218,5.92977392977393,0.060075053984083596
-Combo_270 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5819528124478808,5.95940355940356,0.06094747837150904
-Combo_198 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5819512100229818,5.961087061087062,0.06136746115864697
-Combo_11 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1",0.581568686691513,5.939682539682539,0.06092618446319169
-Combo_231 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5815130649934177,5.944107744107743,0.05959243689003269
-Combo_56 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1",0.581458166685074,5.935401635401636,0.06092745913446658
-Combo_164 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5811578576599854,5.949062049062049,0.06027494499432226
-Combo_204 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5810641987557146,6.016498316498315,0.058790040629949684
-Combo_224 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.580969955465569,5.995189995189995,0.05903142911507675
-Combo_336 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.580940246185804,5.944107744107743,0.05951150015234421
-Combo_233 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5809159753107829,5.979605579605579,0.059326043415690706
-Combo_196 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5807764100071255,5.952236652236652,0.061052841673005245
-Combo_303 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.580722504477678,5.961471861471861,0.06053405218195367
-Combo_400 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.580676601584985,5.957046657046657,0.06083306996822186
-Combo_452 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5806548554372601,5.953775853775853,0.06063176721439583
-Combo_95 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.5806089099042837,5.923953823953823,0.0595697585165091
-Combo_486 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5805774710316254,5.933429533429532,0.06199378666093325
-Combo_342 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5805493459399674,5.946608946608947,0.06095179976569813
-Combo_428 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5801313376622482,5.993843193843193,0.06028554189015063
-Combo_160 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5799257692193018,5.913756613756613,0.06048873627418271
-Combo_46 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1",0.5799101948356162,5.964790764790764,0.0608502740136693
-Combo_200 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5798965807613641,5.986002886002885,0.06090219479119368
-Combo_267 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5797914910425388,5.971284271284272,0.060222619717145084
-Combo_240 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5797168095606884,5.98023088023088,0.060898816279776245
-Combo_105 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5796128341251436,5.9799422799422794,0.061125195910138055
-Combo_438 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5796024607559999,5.940644540644541,0.058869096152101445
-Combo_74 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1",0.5795785690341757,6.020538720538721,0.05861002511249549
-Combo_345 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5793263867972678,5.984078884078884,0.06084337072414925
-Combo_187 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5792911600660958,6.027946127946128,0.05867845422104476
-Combo_29 (3 feats),3,"PtsPct_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1",0.579260807567933,5.971091871091872,0.061436138994302184
-Combo_265 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5792477237204111,5.949206349206349,0.06044428589785304
-Combo_99 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5791762512844874,6.036796536796536,0.05816426172400386
-Combo_344 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5790431370085473,5.9799422799422794,0.06087082730192588
-Combo_135 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Made_Playoffs_Lag1",0.5790383498580236,5.983405483405485,0.060317078760778846
-Combo_165 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5789600331882769,5.948388648388649,0.06097920035227989
-Combo_323 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.578914576593741,5.9486291486291485,0.061957052509086966
-Combo_55 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1",0.5787604928148506,5.962000962000962,0.06061316970241512
-Combo_289 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5787544088634058,5.972198172198173,0.06118926252923027
-Combo_282 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5785226815103224,5.934632034632035,0.0622288705645728
-Combo_227 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5784771386349127,6.05026455026455,0.05829810157227464
-Combo_414 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5784693627609258,5.955507455507456,0.06191551668996143
-Combo_412 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.578272568481993,5.941558441558442,0.062296584897635676
-Combo_78 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5782378761417248,5.976046176046176,0.061406024589011406
-Combo_321 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5781896185963467,5.929004329004329,0.062304086824923256
-Combo_237 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.578185957279369,5.9535834535834535,0.06099732771778155
-Combo_287 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.578079532735241,5.932130832130833,0.06189841408073372
-Combo_221 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5779110822720285,5.943241943241943,0.05956819954077466
-Combo_146 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.577739977942256,5.928427128427129,0.06175026699847533
-Combo_177 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5776248539795392,5.941125541125541,0.06223513257025987
-Combo_107 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5775662186111836,5.978258778258778,0.06142382015487704
-Combo_284 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5774582253193274,5.945646945646945,0.06314001874237768
-Combo_163 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5773818964438896,5.950793650793651,0.061779195379092156
-Combo_309 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5773225243803007,5.957720057720058,0.06086511814366347
-Combo_69 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5773017734433608,5.931697931697932,0.06181258616675538
-Combo_416 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5772819759882003,5.987782587782587,0.061276445358515265
-Combo_283 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5771117682462426,6.023039923039923,0.061160654494132265
-Combo_109 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5767395929911086,6.015488215488215,0.06096262368222662
-Combo_77 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1",0.5766261659314333,5.9941798941798945,0.059762446004810996
-Combo_415 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5766108212408094,5.966089466089466,0.06249566175500461
-Combo_16 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GoalDiffPerGame_Lag1",0.5765770490659997,5.9221741221741215,0.06300137412775847
-Combo_458 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5765503012979047,5.995719095719096,0.06183529395653661
-Combo_179 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5764798679529367,5.966041366041366,0.06318244770580829
-Combo_195 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5763659235635371,5.994179894179894,0.05960369037036712
-Combo_147 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5762998235648866,6.0076479076479075,0.060506343815862354
-Combo_01 (2 feats),2,"PtsPct_Lag1, Pyth_PtsPct_Lag1",0.5761785676494054,5.967821067821069,0.06232140405585875
-Combo_288 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5761571728813533,6.0089947089947096,0.0605828365852572
-Combo_184 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5760498951475477,5.985425685425685,0.06121955790874638
-Combo_148 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5759744778366218,5.972390572390572,0.06294550932026922
-Combo_71 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5759410063525903,5.954016354016354,0.06298780119718848
-Combo_149 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5759133243702323,6.0083213083213085,0.06106503133726388
-Combo_324 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5759105882125664,5.987349687349688,0.06253525156417793
-Combo_281 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5758270521601085,5.995767195767195,0.061541850893860064
-Combo_80 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.5757463677960591,6.0286195286195285,0.059283441751983364
-Combo_285 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5756300576732877,6.005291005291005,0.06169627932292832
-Combo_353 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5755586257549886,6.087974987974988,0.05873104726319238
-Combo_82 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5755350351013322,6.025589225589226,0.05989350987074105
-Combo_58 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Made_Playoffs_Lag1",0.5754807231226754,6.015488215488215,0.06034014263150917
-Combo_182 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5754724860899725,5.950312650312651,0.06193222514370231
-Combo_199 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5753337069560357,5.992592592592593,0.05916389738011682
-Combo_73 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5752762371015554,5.993843193843194,0.06180883372247619
-Combo_142 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5750970475436373,5.987012987012988,0.06242859400952383
-Combo_141 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5750922598413047,5.989369889369889,0.06149170078710539
-Combo_92 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5750114840324568,5.982972582972582,0.06263799585700515
-Combo_17 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Made_Playoffs_Lag1",0.574997037428031,6.024579124579125,0.06107273154514579
-Combo_162 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5749770055569186,6.002934102934103,0.06028794941649435
-Combo_50 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1",0.5749200649229309,5.986002886002887,0.06223371508763096
-Combo_143 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5746432464826108,5.948677248677249,0.06312173632593597
-Combo_25 (3 feats),3,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1",0.574633681082924,6.056902356902357,0.058647210082811506
-Combo_381 (6 feats),6,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5745686068067267,6.016450216450218,0.06187395908545121
-Combo_111 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5745320151133545,6.049831649831649,0.059107012186748055
-Combo_145 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5745097811813519,5.983645983645984,0.06121459314878206
-Combo_67 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5744771008979789,6.029966329966329,0.06170545086789721
-Combo_49 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1",0.5744367467204158,5.9799422799422794,0.06112201853630394
-Combo_346 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.574430201535021,6.026262626262627,0.058866519022317855
-Combo_245 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5743436709853535,6.081240981240981,0.058646013722470275
-Combo_413 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5742991236532627,6.007888407888408,0.061221076489868013
-Combo_325 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.574281824266792,6.0070707070707074,0.06135756770536907
-Combo_207 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5742739973474088,6.078210678210677,0.058580779104611874
-Combo_125 (4 feats),4,"PtsPct_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5741404780639944,6.0347282347282345,0.062312665835194576
-Combo_10 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1",0.5741320323100176,5.973881673881673,0.062263003108358424
-Combo_251 (5 feats),5,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5740413434461282,6.001731601731601,0.06215462471632456
-Combo_239 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5739739349552718,6.028282828282829,0.06087479757896654
-Combo_375 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.573955337562071,6.001443001443001,0.0606631539666735
-Combo_96 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5738616704143127,6.064309764309764,0.058723518476589125
-Combo_356 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5738352019316254,6.01058201058201,0.06214189249347763
-Combo_144 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5737708247903014,6.041654641654642,0.06164973950783136
-Combo_66 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5737258045789985,5.963011063011063,0.06310767643076907
-Combo_214 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5735738386746728,5.998027898027897,0.06299902699502294
-Combo_38 (3 feats),3,"PtsPct_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5735581267690691,6.004761904761906,0.062947689924135
-Combo_437 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.57351349392722,5.997450697450697,0.06204104471782617
-Combo_150 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5734103561575261,6.026503126503127,0.06178521406791831
-Combo_348 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5733749898452506,6.073160173160173,0.05879863515990933
-Combo_359 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5733484438195948,6.027368927368927,0.06232715256572505
-Combo_13 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1",0.5732618581994502,5.999134199134199,0.0624122676375694
-Combo_181 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5732388013579027,6.005531505531505,0.062472124346842246
-Combo_123 (4 feats),4,"PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5732129905292391,5.992640692640692,0.06302453539723225
-Combo_52 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Made_Playoffs_Lag1",0.5732096051029086,6.01976911976912,0.061035983886446314
-Combo_290 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.573191029536729,6.0120250120250125,0.06180835398709736
-Combo_219 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.573128269486156,6.0132756132756136,0.06116147433089361
-Combo_70 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5731167935603976,6.024146224146224,0.06052946972167608
-Combo_254 (5 feats),5,"PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5730643287226846,6.043819143819144,0.06237415308531175
-Combo_176 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5729700474842313,6.006204906204906,0.06158144627673614
-Combo_68 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5729367117103152,5.999230399230399,0.06132114023773308
-Combo_51 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GoalDiffPerGame_Lag1",0.5729066778205361,5.976575276575276,0.06288406411498015
-Combo_19 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1",0.5728102257934246,6.040067340067339,0.059607419159857115
-Combo_118 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5726609706758308,6.083597883597884,0.05901630826582118
-Combo_23 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GoalDiffPerGame_Lag1",0.5726401085865285,5.992496392496392,0.06270761795831635
-Combo_286 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5726248512895631,6.021500721500721,0.06243707636037508
-Combo_14 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1",0.5725384227704873,6.010918710918711,0.06115033089658581
-Combo_360 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5724868551631515,6.014381914381914,0.061275286215887535
-Combo_65 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5724847818201736,6.005868205868206,0.06246186117298718
-Combo_217 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5724088880483756,5.98903318903319,0.06170242946240245
-Combo_180 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5723857254545414,6.0390572390572395,0.061751067202754986
-Combo_28 (3 feats),3,"PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1",0.5722750632635911,6.017989417989418,0.059776598460370284
-Combo_185 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5721538975738191,6.037373737373739,0.06183478099324944
-Combo_43 (3 feats),3,"PtsPct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5721324314053987,6.0120250120250125,0.06262940350044596
-Combo_343 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5720736575251082,6.023905723905724,0.05914757095622002
-Combo_87 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5720327866820586,6.009716209716209,0.06294017997189295
-Combo_15 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Top3_Pts_Lag1",0.5720083869882582,6.005964405964406,0.06227826484031955
-Combo_201 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5717875208472551,6.0586820586820584,0.059207842883054626
-Combo_64 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5717733617776425,6.02034632034632,0.06154129179201688
-Combo_178 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5717635518516844,6.052525252525253,0.06121477237104123
-Combo_48 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1",0.5717497150393721,6.01058201058201,0.06236272205148619
-Combo_358 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5716623995718695,6.034487734487735,0.06174770345446627
-Combo_08 (2 feats),2,"PtsPct_Lag1, GoalDiffPerGame_Lag1",0.5715995116271972,6.004858104858105,0.06271949086886232
-Combo_108 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5715726687216605,6.0323232323232325,0.05917253765045635
-Combo_126 (4 feats),4,"PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.571424445685592,6.004858104858105,0.06174282449816771
-Combo_31 (3 feats),3,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.571369685147783,6.046127946127945,0.059312587680839905
-Combo_94 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5712939823996291,6.058730158730158,0.06156253940603296
-Combo_90 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.571069888930208,6.001154401154401,0.061592160120119116
-Combo_183 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5709451844469489,6.043867243867243,0.06066011616797977
-Combo_79 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Made_Playoffs_Lag1",0.5708361065770148,6.07094757094757,0.059125957316401266
-Combo_72 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5707570099874989,6.059018759018761,0.061105334709782876
-Combo_377 (6 feats),6,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.570681070950665,6.091005291005291,0.058648404046802764
-Combo_205 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5701522462836937,6.068686868686869,0.05936089548491675
-Combo_45 (3 feats),3,"PtsPct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.570102776814415,6.067003367003367,0.06157723200736282
-Combo_212 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5699238912845318,6.022703222703223,0.06208273484337082
-Combo_41 (3 feats),3,"PtsPct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5697954739403427,6.0132756132756136,0.06163990956156883
-Combo_322 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5697482625688672,6.054882154882154,0.06128366079907289
-Combo_220 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.569656359124311,6.044684944684945,0.06159250637979007
-Combo_18 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1",0.5696552661683999,6.060509860509861,0.05968653286576809
-Combo_197 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5693601157586327,6.065127465127466,0.05921789474151866
-Combo_253 (5 feats),5,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5693206924459312,6.0354016354016355,0.06177677731485527
-Combo_238 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5691863496917327,6.056806156806157,0.05917445743248142
-Combo_121 (4 feats),4,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5690406310253183,6.044155844155845,0.06207615533880748
-Combo_104 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5688968596083953,6.033044733044733,0.05960716594080883
-Combo_129 (4 feats),4,"PtsPct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5688938471904206,6.068109668109668,0.06169837724741618
-Combo_255 (5 feats),5,"PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5686158927558689,6.054208754208755,0.06131982444313127
-Combo_30 (3 feats),3,"PtsPct_Lag1, GA_PerGame_Lag1, Made_Playoffs_Lag1",0.5685835805335195,6.089129389129389,0.059129533553959786
-Combo_35 (3 feats),3,"PtsPct_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5684822122888016,6.0920153920153925,0.05870449834159731
-Combo_128 (4 feats),4,"PtsPct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5684548465258582,6.052525252525253,0.061202553022152356
-Combo_216 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5682678846485113,6.071524771524772,0.062275613580450945
-Combo_81 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5682467775089364,6.083164983164983,0.05918902620295661
-Combo_106 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5678478912277142,6.08071188071188,0.05925165075719916
-Combo_113 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.567440350769376,6.092688792688793,0.05885163833881682
-Combo_76 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1",0.5673505113931232,6.054449254449254,0.05968442203642528
-Combo_241 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5672884446333858,6.071717171717172,0.05891132004523433
-Combo_248 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5672719391802759,6.139490139490139,0.0588578823059329
-Combo_110 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5668766708001853,6.07037037037037,0.05924344467951643
-Combo_116 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5658065192132438,6.129725829725829,0.05872318128176049
-Combo_27 (3 feats),3,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1",0.5651916082160651,6.081289081289082,0.05968677648418614
-Combo_33 (3 feats),3,"PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5649011671439047,6.076430976430978,0.059951112911566455
-Combo_243 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5647297145531396,6.114911014911015,0.05891997779509739
-Combo_03 (2 feats),2,"PtsPct_Lag1, GA_PerGame_Lag1",0.5647295452465382,6.093410293410293,0.05970559420769695
-Combo_114 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5627248851396555,6.111111111111112,0.059411158820541925
-Combo_91 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5618448125255622,6.083742183742185,0.0596124388459141
-Combo_04 (2 feats),2,"PtsPct_Lag1, PDO_Lag1",0.5613484607525259,6.1121212121212105,0.05965973654145007
-Combo_24 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Made_Playoffs_Lag1",0.5611822759795366,6.119769119769121,0.05986840309355097
-Combo_218 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5606093040789769,6.092833092833093,0.05969169052184628
-Combo_32 (3 feats),3,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5602999579216581,6.125589225589226,0.05925703566036719
-Combo_213 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5602685384339001,6.1030303030303035,0.06009874132214083
-Combo_22 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1",0.5595542060110102,6.107311207311207,0.06091322046753988
-Combo_21 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1",0.5591448523299712,6.086099086099086,0.06019352044614042
-Combo_89 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5588927721477778,6.083068783068783,0.06025865200872544
-Combo_42 (3 feats),3,"PtsPct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5585410656355344,6.1504088504088505,0.0596473720306717
-Combo_211 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5584485346103131,6.073544973544973,0.06061985503697161
-Combo_93 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5584114303338756,6.153872053872053,0.0599843451896495
-Combo_357 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5579804782824906,6.130303030303031,0.06016119971820139
-Combo_88 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5578197520298858,6.159932659932661,0.06044101756742584
-Combo_86 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5575630269672728,6.106878306878306,0.061233694187441644
-Combo_85 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.55753764642394,6.0735449735449745,0.06054123015465918
-Combo_09 (2 feats),2,"PtsPct_Lag1, Made_Playoffs_Lag1",0.5574300374091422,6.162193362193361,0.059843208790118466
-Combo_40 (3 feats),3,"PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5572737107839534,6.097787397787397,0.06027498083373666
-Combo_06 (2 feats),2,"PtsPct_Lag1, PIM_PerGame_Lag1",0.5569982483284499,6.109908609908609,0.06019888707642569
-Combo_127 (4 feats),4,"PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5565250183634641,6.175517075517075,0.059737000426567134
-Combo_07 (2 feats),2,"PtsPct_Lag1, Top3_Pts_Lag1",0.5562398948605206,6.106878306878307,0.06090849517844971
-Combo_44 (3 feats),3,"PtsPct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5558508024262863,6.187205387205387,0.059966227657040044
-Combo_00 (1 feats),1,PtsPct_Lag1,0.5556814801137615,6.115632515632515,0.06093687807876607
-Combo_124 (4 feats),4,"PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5554593265397831,6.1811447811447815,0.060435475598336626
-Combo_215 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5553603391692594,6.165993265993266,0.060468732503495944
-Combo_39 (3 feats),3,"PtsPct_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.555317292162965,6.181144781144781,0.06042513762778939
-Combo_37 (3 feats),3,"PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5547067085028187,6.112938912938913,0.061216355779324806
-Combo_20 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1",0.5544212925063787,6.137181337181338,0.06119170617925574
-Combo_02 (2 feats),2,"PtsPct_Lag1, SpecialTeams_Index_Lag1",0.5543488396062483,6.136940836940837,0.06093245279448936
-Combo_36 (3 feats),3,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5540380612897645,6.115969215969216,0.06056564455495022
-Combo_05 (2 feats),2,"PtsPct_Lag1, Team_SV_Pct_Lag1",0.5539158430841498,6.137181337181337,0.06118901720905746
-Combo_120 (4 feats),4,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5532272601775173,6.10990860990861,0.06063232537069884
-Combo_122 (4 feats),4,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5531458743779449,6.156902356902356,0.0601332092689176
-Combo_252 (5 feats),5,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.550229258527807,6.1993265993266,0.0601859241732067
+Combo_426 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.6030194349360415,5.9148148148148145,0.0598378471834855
+Combo_505 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.6027634976752395,5.885618085618086,0.060099691732856654
+Combo_335 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.6019758182338693,5.914141414141414,0.05999348081185547
+Combo_351 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.601918090539706,5.913949013949013,0.06022304309017645
+Combo_370 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.6010205805066647,5.896200096200096,0.05956468521713348
+Combo_445 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.6007284621858306,5.881481481481483,0.05763757874867619
+Combo_154 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.6005429280782397,5.797210197210197,0.06084903873073821
+Combo_230 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.6004876253272702,5.9067821067821065,0.06005659449367227
+Combo_435 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.6002185006853551,5.914381914381915,0.060357504219982955
+Combo_475 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.6002100769504385,5.94059644059644,0.059794568140287004
+Combo_384 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.6000600953105667,5.8035113035113035,0.06114044243505525
+Combo_334 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5998653834476261,5.894035594035594,0.05758886903038451
+Combo_443 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5994924833830123,5.908561808561808,0.06026949510206348
+Combo_490 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.598978509218641,5.928956228956229,0.06021322196987684
+Combo_424 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5989381992598332,5.916354016354017,0.059029379075242534
+Combo_98 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5988388185602809,5.81000481000481,0.06068690335089349
+Combo_420 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5987843785259438,5.858682058682058,0.060835349834646564
+Combo_497 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5987756089400045,5.915247715247715,0.0598621640927667
+Combo_228 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5987430279245292,5.821645021645022,0.060241425880755366
+Combo_210 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.598612707328406,5.932563732563732,0.06034662000230913
+Combo_391 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5984136975851251,5.927417027417028,0.06019909485879162
+Combo_298 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5983751492508961,5.87012987012987,0.06057117567989305
+Combo_447 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5982126059913161,5.908754208754209,0.05951775554750334
+Combo_463 (7 feats),7,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5981676486427008,5.884078884078885,0.059440814539047565
+Combo_389 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5980703077254758,5.871909571909572,0.060432773120290474
+Combo_223 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5980054587572154,5.7918229918229915,0.060910322241487874
+Combo_405 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5978732300129536,5.884030784030784,0.060879362354109935
+Combo_366 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5975946716356241,5.926310726310726,0.06034987106059471
+Combo_293 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5975638958036879,5.804617604617605,0.06120193877940458
+Combo_491 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5975261568545277,5.904040404040404,0.05962673854235489
+Combo_432 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5975008164742937,5.836219336219336,0.0603819503306879
+Combo_469 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.597500580386834,5.854160654160654,0.060771107353994464
+Combo_390 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5974458215644473,5.970658970658971,0.059088763688550455
+Combo_314 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5973646831678076,5.858249158249158,0.06093782405262251
+Combo_379 (6 feats),6,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5973212636524742,5.932563732563733,0.0601495699634526
+Combo_387 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5971047660333754,5.822558922558923,0.060430308954434714
+Combo_53 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1",0.5970781940816523,5.85954785954786,0.06013629696609019
+Combo_259 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5970366261022436,5.834680134680135,0.06079601962654105
+Combo_328 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5969303705100427,5.815392015392015,0.06086855089802561
+Combo_439 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5969112888275946,5.796969696969698,0.06053513540008215
+Combo_487 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5968906720599831,5.824338624338625,0.060266004041423155
+Combo_406 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5968883609446274,5.9652717652717655,0.05961457683530211
+Combo_422 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5968776248005473,5.908369408369409,0.06046376667410578
+Combo_189 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5968706424311399,5.839634439634438,0.060622492462875016
+Combo_506 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5968199331237399,5.915921115921116,0.059593642500486155
+Combo_130 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1",0.5967733820415091,5.864983164983166,0.06008621453624004
+Combo_333 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5966662035021705,5.846993746993747,0.0601463665066156
+Combo_229 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5965767767896867,5.886435786435786,0.05762248842877582
+Combo_473 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5965019291813088,5.952717652717652,0.05896377487616986
+Combo_316 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5963665839458648,5.933044733044733,0.06051743376492828
+Combo_168 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5963639612886431,5.853102453102452,0.06112044963280916
+Combo_112 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.596281395319025,5.86993746993747,0.06092954179189933
+Combo_456 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5962625647136744,5.93905723905724,0.060085531135006705
+Combo_462 (7 feats),7,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5962493288749768,5.932996632996633,0.05993407081828011
+Combo_368 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5962450275440789,5.881721981721982,0.057680962591944336
+Combo_364 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5961335907469107,5.834439634439634,0.06049536423176345
+Combo_203 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5961179256055616,5.875998075998075,0.060858147526884336
+Combo_362 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5960590929113072,5.797883597883597,0.06055528861526105
+Combo_296 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5960047426557489,5.816738816738817,0.06047611959802903
+Combo_292 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5959912297386456,5.861087061087061,0.06023832650318301
+Combo_315 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5959783120934173,5.976960076960077,0.05969054711779338
+Combo_175 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5959703948782246,5.963540163540165,0.060646939021800406
+Combo_367 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5959041695528563,5.80995670995671,0.05975967034692804
+Combo_300 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5958240442299696,5.945165945165945,0.060246936234716685
+Combo_299 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5958210145481225,5.97065897065897,0.05915985627510977
+Combo_471 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5957861141346865,5.926551226551227,0.06041093987290007
+Combo_472 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5957139367175086,5.876623376623377,0.05994780737281342
+Combo_474 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5956221341305367,5.902741702741704,0.06005235984763851
+Combo_226 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5955930021977636,5.8342472342472345,0.06030247016224486
+Combo_423 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5955921027799552,5.846993746993747,0.06005991469515112
+Combo_459 (7 feats),7,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.595513063334187,5.8041366041366045,0.06003972749886059
+Combo_467 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5954467917863734,5.812025012025012,0.06072738570166641
+Combo_280 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5953881859306667,5.9566137566137565,0.06060006996244748
+Combo_484 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.595380680265027,5.971139971139971,0.06028393370514315
+Combo_331 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5952810269886402,5.838961038961039,0.060301043738780646
+Combo_481 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5951135439563537,5.853054353054353,0.060319117184333554
+Combo_425 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5950813000803886,5.922029822029821,0.06009736447902685
+Combo_153 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5950081453731374,5.902405002405003,0.059807179555020976
+Combo_496 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5949904644442094,5.915295815295815,0.060155992305288584
+Combo_446 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5949403158782769,5.9339105339105345,0.059894487205208666
+Combo_273 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5946953537723698,5.902020202020202,0.06107661584690047
+Combo_418 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5946745302184169,5.818326118326119,0.06078642228318081
+Combo_498 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5946165894120223,5.896200096200096,0.05939991379163326
+Combo_403 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5943863953592217,5.829292929292929,0.0606285275646052
+Combo_295 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5943293387457145,5.890957190957192,0.05941284235210749
+Combo_502 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5940804249528787,5.866714766714767,0.060220718388921485
+Combo_246 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5938827570760363,5.96916786916787,0.06029268580524301
+Combo_330 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.59379079046191,5.860846560846562,0.05805340951532538
+Combo_355 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5937679589107859,5.976767676767676,0.06068429452394524
+Combo_407 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5937220047628539,5.951226551226552,0.06045356898588162
+Combo_383 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5936366157491858,5.898124098124099,0.060056561643116874
+Combo_510 (9 feats),9,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5936357055820026,5.903126503126503,0.059625515892709986
+Combo_312 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5934910118336721,5.822799422799423,0.06067336974987443
+Combo_171 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.593472731754341,5.816738816738816,0.06080518690970875
+Combo_410 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5934535006773536,5.908369408369409,0.060125009059364395
+Combo_257 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5933393828180193,5.877537277537278,0.05981306808370468
+Combo_411 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5933387612415681,5.9886483886483886,0.060872405754251076
+Combo_501 (8 feats),8,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.593284451158918,5.90942760942761,0.05970820033082465
+Combo_444 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5932712946883928,5.858441558441559,0.0597190166167182
+Combo_62 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5932659480271033,5.86950456950457,0.06195547963126304
+Combo_470 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5932347612356534,5.960750360750361,0.05947643734058797
+Combo_421 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5932247184912233,5.973544973544974,0.05953721261453222
+Combo_119 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5932220984639597,5.974555074555074,0.06038459022822237
+Combo_386 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5931679492580547,5.915632515632516,0.05935608570248823
+Combo_442 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.593102046161199,5.923905723905724,0.058565611336949285
+Combo_258 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5930929330201108,5.926647426647427,0.0597305361136105
+Combo_455 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5930853543519001,5.9271765271765275,0.060094892759937964
+Combo_276 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5930463986572309,5.840067340067339,0.060781066860075825
+Combo_511 (10 feats),10,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5930344072103962,5.898653198653199,0.059881385399467676
+Combo_194 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5930135639395625,5.926406926406926,0.05925626315148813
+Combo_441 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.592910563733067,5.859114959114959,0.06041810606911937
+Combo_206 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5927186986056987,5.851082251082252,0.06061857124419841
+Combo_188 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5926798567892028,5.884848484848485,0.058176635682950124
+Combo_151 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.5926085764565278,5.867195767195768,0.06055595846798774
+Combo_466 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5925902361235154,5.904184704184704,0.059648234047253494
+Combo_167 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5925429426609609,5.915873015873017,0.06042402612347441
+Combo_250 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5924756384069287,5.987109187109187,0.06072135916108124
+Combo_504 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5923722991037269,5.91014911014911,0.060279695017415154
+Combo_468 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5922773666627623,5.910774410774411,0.059781019004635526
+Combo_260 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5922615932257546,5.970033670033671,0.059452302230857644
+Combo_489 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5922482772312818,5.915776815776817,0.0603347520914904
+Combo_419 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5921366865727274,5.947570947570947,0.05984808214195259
+Combo_349 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5919532380869478,5.913419913419914,0.06062473824832118
+Combo_509 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5919487435915926,5.948917748917748,0.059946136934224126
+Combo_376 (6 feats),6,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5919249905792463,5.8779701779701785,0.060186466926250876
+Combo_388 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5918049709717873,5.9585858585858595,0.05944740806447071
+Combo_256 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.591741169206071,5.865848965848966,0.06047771057710306
+Combo_461 (7 feats),7,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5917143481103463,5.926984126984127,0.060224413738241694
+Combo_433 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5916609519739459,5.966185666185667,0.059468593266819615
+Combo_317 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5915858623294138,5.853535353535353,0.06093598094608004
+Combo_453 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5915794174761172,5.88917748917749,0.06011765813077033
+Combo_320 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5915397079212824,5.988215488215488,0.060935618025878636
+Combo_385 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5915357525900483,5.971139971139971,0.05987556329333561
+Combo_408 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5915280617020986,5.853054353054353,0.06089603826778334
+Combo_417 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5914223409249972,5.892063492063492,0.059823687102859104
+Combo_272 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5914147252938385,5.9394420394420395,0.06023007651383749
+Combo_365 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.591413558883809,5.936026936026935,0.05862405846702811
+Combo_63 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5914117025144239,6.012217412217413,0.059932936484207826
+Combo_274 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5913508533794177,5.982587782587783,0.05980460912972319
+Combo_140 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.59131202092009,5.993602693602694,0.05986384675861703
+Combo_493 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5912489912708009,5.9406445406445405,0.06007719914003132
+Combo_83 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5911640494525364,5.924915824915826,0.06166546626717498
+Combo_275 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.591163256752,5.878403078403079,0.060394521124168515
+Combo_294 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5910980730955561,5.971139971139971,0.05993946818190128
+Combo_225 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5910732467211504,5.854593554593555,0.05807350526531112
+Combo_279 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5910576944448327,6.007696007696008,0.06021604339059625
+Combo_483 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5910168178317421,5.933718133718134,0.06026172454010014
+Combo_354 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5909978666966331,5.9265031265031265,0.059923979639333776
+Combo_244 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5909568987442536,5.906734006734007,0.06070343041621996
+Combo_173 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5908224157672743,5.888552188552188,0.062065513832254136
+Combo_382 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5907592453704232,5.866522366522367,0.06022194879044415
+Combo_495 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5907453888326082,5.9351611351611355,0.0584928658693569
+Combo_277 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5906671621469701,5.964213564213565,0.05956636353122304
+Combo_139 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5906587737059255,5.901346801346802,0.06190333384815947
+Combo_352 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5906557228431981,5.8822510822510825,0.06078288116494475
+Combo_402 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5906535546780941,5.923039923039924,0.05983873849828531
+Combo_347 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.59057622109898,5.882491582491582,0.06049591384403812
+Combo_155 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5905705866025721,5.989081289081289,0.05951857606735418
+Combo_12 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1",0.5905561198512781,5.914093314093315,0.061259722280075486
+Combo_271 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5904607266630837,5.921067821067822,0.06013915625131149
+Combo_485 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5904268038424066,5.934776334776334,0.06028208508981711
+Combo_500 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5904143818997404,5.946464646464647,0.05986673346263863
+Combo_47 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1",0.5904083984240576,5.918855218855219,0.06115983740265409
+Combo_337 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5902823202534081,5.880182780182779,0.06127553469100266
+Combo_508 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5902158828843963,5.965752765752765,0.06000351076231883
+Combo_152 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5900851387924795,5.903992303992305,0.05990353012862837
+Combo_97 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5900814059374356,5.872775372775373,0.058170821410267234
+Combo_169 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.589998910705511,5.995141895141895,0.059871435861646005
+Combo_291 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5899144599636337,5.878884078884079,0.06031759702953321
+Combo_340 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5898586061878626,5.942087542087543,0.05918977869318575
+Combo_319 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5898368883860938,5.928090428090428,0.060170364329936304
+Combo_138 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5897279414955988,5.9087061087061095,0.06139354220503354
+Combo_242 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5897243680924027,5.888792688792688,0.060520979763056724
+Combo_157 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5897094221835854,5.91091871091871,0.06106531142339802
+Combo_193 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5896718276141963,5.881529581529582,0.061642080938827684
+Combo_482 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5896038436984287,5.960557960557961,0.059397078205085815
+Combo_102 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5895758880766727,5.868734968734969,0.061676599325230064
+Combo_494 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5894363126438619,5.85954785954786,0.05994723577520398
+Combo_174 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5894350124717705,6.01938431938432,0.06027669857330941
+Combo_450 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5894247354781302,5.949543049543049,0.06085521415870405
+Combo_404 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.589398061072835,5.9653198653198665,0.05973577305303397
+Combo_338 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5893551224495517,5.93987493987494,0.059286212329324364
+Combo_434 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5893548515897795,5.941125541125541,0.060332907617679205
+Combo_427 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5893383310040133,5.887349687349687,0.061187552583494106
+Combo_262 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5892374164206846,5.924338624338625,0.06097345297438345
+Combo_341 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5892325268005392,5.95021645021645,0.06095361133149117
+Combo_75 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1",0.5891848724825761,5.876382876382877,0.059899829923211745
+Combo_208 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5891728000452251,5.924675324675325,0.06183969445021185
+Combo_327 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5891701727086303,5.903944203944204,0.059053165559302005
+Combo_460 (7 feats),7,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5891697498745097,5.947282347282347,0.058563064096882694
+Combo_378 (6 feats),6,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5890652461648341,5.969841269841269,0.06015826937532525
+Combo_465 (7 feats),7,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5890371058107943,5.953198653198654,0.05992394238273089
+Combo_61 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.589028986015304,5.921933621933622,0.06153548390958985
+Combo_136 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.5890222890040562,5.944877344877344,0.060451404689145186
+Combo_261 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5889480510354338,5.879942279942281,0.06084659867362658
+Combo_369 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5889046058232263,5.963780663780664,0.05990515312866362
+Combo_339 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5889043203977906,5.892736892736893,0.06140476638210412
+Combo_34 (3 feats),3,"PtsPct_Lag1, PDO_Lag1, GoalDiffPerGame_Lag1",0.5888117999185022,5.92987012987013,0.06170373831545086
+Combo_478 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5886673982757039,5.924867724867725,0.061069530148287594
+Combo_131 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1",0.5886618208116476,5.893410293410293,0.0611759984427965
+Combo_54 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1",0.5886022724116975,5.886916786916786,0.06122940514995411
+Combo_170 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5885316111201632,5.892303992303993,0.06051927720489854
+Combo_234 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5884826618627391,5.911351611351611,0.06146488647952453
+Combo_457 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5883810975646134,5.957239057239058,0.060146423177910746
+Combo_297 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5883642080205042,6.008850408850409,0.05949468647671896
+Combo_448 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5883528667401762,5.887542087542088,0.0609827633822861
+Combo_236 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5883349556852394,5.980711880711881,0.060992840692844545
+Combo_137 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5882971279422416,5.908273208273209,0.06023247836378771
+Combo_166 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5882717189024361,5.934728234728235,0.06024952894132596
+Combo_503 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5881727767308387,5.954256854256855,0.05928588831907407
+Combo_156 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5881677732642906,5.886243386243387,0.060891317792623335
+Combo_436 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5881416821212884,5.952765752765753,0.060341156123619295
+Combo_409 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5881042123070683,5.954497354497354,0.05972141601283675
+Combo_278 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5880851209340406,5.945069745069746,0.06201705669440837
+Combo_329 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.588051481966823,5.9892255892255895,0.05897178673448815
+Combo_60 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5879572581575985,5.916113516113516,0.06030519469322179
+Combo_395 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5879567936218234,5.9185185185185185,0.06159810427399268
+Combo_115 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5879385649809754,5.894853294853294,0.06063120279707064
+Combo_451 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5878845790654232,5.956469456469457,0.06077772944397968
+Combo_449 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5878490596157726,5.96007696007696,0.05908158148788938
+Combo_372 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5878124288290173,5.978691678691678,0.05913261092943339
+Combo_488 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5877791971347649,5.997354497354497,0.05934026256676146
+Combo_350 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5877139027445492,6.008080808080808,0.05861227671756391
+Combo_311 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5876619107912208,5.9468494468494475,0.05993721209000901
+Combo_222 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5876527664566269,5.885762385762385,0.059143713437541406
+Combo_302 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5875450566572096,5.874603174603175,0.061452172298678054
+Combo_59 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.5874545513499887,5.934054834054834,0.060584282970366485
+Combo_304 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5874268003996898,5.912698412698413,0.061672090254173834
+Combo_235 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5871217149599365,5.997065897065897,0.05922200961049389
+Combo_397 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5869558471910216,5.980759980759981,0.061179809936609035
+Combo_117 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5869274372443414,5.943097643097643,0.06187808567377063
+Combo_264 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5869212448791482,5.9609908609908615,0.06060386145340295
+Combo_249 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5868155746337084,5.981289081289081,0.05996063965647438
+Combo_476 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5868019228550568,5.892496392496392,0.061153007466594474
+Combo_247 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5867820122800225,5.901346801346802,0.06077501106208189
+Combo_393 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5866774841570568,5.8994708994708995,0.061423456033016445
+Combo_192 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5864637316996911,5.916931216931217,0.05982605374209398
+Combo_374 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5863725120764657,5.987878787878788,0.06082514156946186
+Combo_371 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5863036651833299,5.899230399230399,0.06099568025324908
+Combo_232 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5861738756503233,5.892977392977394,0.06130233182940346
+Combo_190 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.585933236583389,6.0249158249158254,0.058064723822475676
+Combo_306 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5859272622883519,5.980759980759981,0.06120910110026237
+Combo_332 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5858930009490657,6.025589225589226,0.0581867876318723
+Combo_499 (8 feats),8,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5858657288950718,5.9387686387686385,0.06061971254294003
+Combo_477 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5857138470772237,5.981385281385283,0.060252138836303336
+Combo_380 (6 feats),6,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5855784131100967,5.995189995189995,0.06018647227556264
+Combo_159 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.585551059058579,5.99153439153439,0.06064696661921056
+Combo_158 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5853100268931267,5.88109668109668,0.06190506354404694
+Combo_507 (9 feats),9,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5851509708777745,5.976190476190476,0.06084308700655618
+Combo_392 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5851251763170914,5.924338624338625,0.06055522254590957
+Combo_133 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1",0.5850418028533207,5.941798941798941,0.060808399073474434
+Combo_266 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5849667090841848,5.918662818662819,0.06121220783130636
+Combo_313 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5849479277576026,6.008417508417509,0.0597838450123832
+Combo_186 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.5849461002515869,5.925541125541127,0.059500480385051076
+Combo_361 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5849053964459369,5.903511303511303,0.058932291649804985
+Combo_430 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5848064118913898,6.000913900913901,0.06100466251281956
+Combo_305 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5848036169653327,6.017748917748918,0.06048813260945503
+Combo_440 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5847079673823704,6.006301106301108,0.0590777327040398
+Combo_301 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.584689902646232,5.923713323713324,0.06060366107311206
+Combo_318 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5846336702713012,5.99042809042809,0.05978523529291447
+Combo_172 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5845766871608927,6.008850408850409,0.05961972743420007
+Combo_492 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.584502336093047,5.9762385762385755,0.06088192949177991
+Combo_396 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5844707180481581,6.012121212121213,0.06045346434194076
+Combo_263 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5844162377073204,5.905772005772007,0.06182592954438942
+Combo_480 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5843474325355756,5.923376623376623,0.060738814880357435
+Combo_401 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5840401704869117,5.953679653679654,0.06089843455239201
+Combo_373 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5839933518010078,5.9683982683982695,0.06087485039586583
+Combo_101 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5839052966903376,5.928619528619529,0.05989727421509661
+Combo_26 (3 feats),3,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1",0.5838803820869551,5.906685906685907,0.05993210783889618
+Combo_202 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5838612963648601,6.001346801346801,0.059065239153766914
+Combo_84 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5838432584165503,6.006734006734007,0.05860849613769567
+Combo_464 (7 feats),7,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5838211831436875,5.988119288119288,0.060651421311829594
+Combo_198 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5838010089353746,5.954593554593555,0.06131200670370717
+Combo_429 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5837306427915266,5.932948532948532,0.0611122967534585
+Combo_103 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5834746878093938,5.987012987012988,0.05926249403485844
+Combo_394 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5831897666012504,5.97984607984608,0.06049609382985466
+Combo_326 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5831317406087455,5.92082732082732,0.05947164807783149
+Combo_191 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5831122176278432,5.896584896584897,0.059782275697074595
+Combo_398 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5831046245812609,5.924963924963924,0.06114849613650359
+Combo_479 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5827970024568226,6.025348725348724,0.06103442216874961
+Combo_270 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5827521359779015,5.953246753246754,0.060950206703221425
+Combo_100 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5826577158580529,5.896584896584897,0.05980457270747825
+Combo_209 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5824891523971496,6.0323232323232325,0.058948641469646686
+Combo_57 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1",0.582389490160056,5.942279942279942,0.06162459408999625
+Combo_135 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Made_Playoffs_Lag1",0.5823219090355588,5.976094276094278,0.06031117431937041
+Combo_307 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5822954663478598,5.894227994227995,0.06133967612172358
+Combo_268 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5822610795719494,5.943578643578644,0.061623261333796364
+Combo_161 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5822426231640452,5.9124098124098134,0.06124105935893749
+Combo_289 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5821340466586971,5.935497835497835,0.06126401314308913
+Combo_428 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.58211973867108,5.999567099567099,0.06029565079085588
+Combo_11 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1",0.5820750006584362,5.942039442039444,0.060880790805004636
+Combo_431 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5820556803529616,5.918422318422318,0.060761390169178656
+Combo_231 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5820549151269809,5.946368446368447,0.05955259628294524
+Combo_134 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5819771216237126,5.961087061087062,0.06156750075898749
+Combo_283 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5816649197598608,5.988023088023089,0.06115064654421756
+Combo_95 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.581580454760073,5.925541125541127,0.05953722315741747
+Combo_224 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5815479710600223,6.000481000481,0.059025624817399217
+Combo_400 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.581543829527976,5.953246753246753,0.060822793195911024
+Combo_46 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1",0.5814387086723982,5.960654160654161,0.0608578171356671
+Combo_336 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5813681149946542,5.952861952861952,0.059511038576474246
+Combo_204 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5813637205701975,6.019095719095719,0.058809313628083754
+Combo_438 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5812312471224218,5.964550264550265,0.058828396528799565
+Combo_454 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5811377997816736,6.0323232323232325,0.05857795136015819
+Combo_233 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5810073584025764,5.994420394420394,0.059320690259027024
+Combo_269 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.580903088218012,6.007551707551707,0.06019007131833692
+Combo_363 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5808868005559519,6.018422318422319,0.05913045379506429
+Combo_486 (8 feats),8,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5808585571960424,5.946079846079846,0.061988298590696635
+Combo_105 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5808317018019075,5.972775372775374,0.06112570011384446
+Combo_310 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.580798837150433,5.967580567580568,0.060948886135393066
+Combo_160 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5807311348540031,5.918470418470419,0.06052126024005422
+Combo_399 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5807213502305596,5.978354978354978,0.06002911650573881
+Combo_56 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1",0.580611759541083,5.94987974987975,0.06097710026954294
+Combo_308 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5805915443473201,5.9480519480519485,0.06011737429845052
+Combo_132 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1",0.5804877129482283,5.9615199615199606,0.06055917219829343
+Combo_414 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5803156539420685,5.971188071188072,0.061904228759773465
+Combo_221 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5802950200061304,5.926887926887928,0.059530869468728494
+Combo_74 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1",0.580124977079958,6.035690235690236,0.05861377660934051
+Combo_265 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5799881167249633,5.954834054834055,0.060456670425585564
+Combo_303 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5798718941340605,6.016450216450216,0.06053515742169522
+Combo_267 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5798621654758297,5.963780663780664,0.06020721254359745
+Combo_165 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5797622358082566,5.9597402597402604,0.060979239566335
+Combo_187 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.579757081292883,6.04915824915825,0.05865938462883529
+Combo_287 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5797255036327545,5.9197691197691205,0.06190009485344639
+Combo_345 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5795695056874659,5.9898027898027895,0.06080692699007954
+Combo_29 (3 feats),3,"PtsPct_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5795642160345533,5.973448773448774,0.06138228206161653
+Combo_78 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5794241824919576,5.97926887926888,0.06140461507094564
+Combo_163 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5794181721858587,5.950120250120251,0.061755536414319835
+Combo_309 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5793844473941901,5.948292448292448,0.060844376228839196
+Combo_413 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5793140773011571,5.9947570947570945,0.061207103150194335
+Combo_196 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5792663921272289,5.991390091390091,0.06112301864609828
+Combo_282 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5792171849970505,5.93059163059163,0.06222526415491745
+Combo_99 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5791762873754448,6.042424242424243,0.058166749077687444
+Combo_147 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5791002357127947,5.988023088023088,0.060522523539816665
+Combo_109 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.579048048357542,5.996969696969697,0.06088509973657125
+Combo_240 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5789886695200853,5.992015392015392,0.060865510633108834
+Combo_342 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5789729416767063,5.9671476671476675,0.06093001724968897
+Combo_237 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5788366736418247,5.962433862433863,0.06103792516955763
+Combo_323 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5787279485112198,5.966474266474266,0.06194743369510454
+Combo_107 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5787172287838556,5.980182780182781,0.061430114705973975
+Combo_164 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5786672964658265,5.991149591149591,0.06025413720121899
+Combo_55 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1",0.57865951100191,5.97950937950938,0.06062621648259783
+Combo_412 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5786302422857363,5.942712842712843,0.062248515778308394
+Combo_177 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5785218449639047,5.9252044252044245,0.06226829059333021
+Combo_416 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5784054056661817,5.978354978354978,0.061357884603502756
+Combo_146 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5783074959855908,5.950072150072151,0.06177344316323512
+Combo_452 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5782323733941122,6.007984607984608,0.06067457227542814
+Combo_227 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5781919017780206,6.055459355459356,0.05830651854645046
+Combo_200 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5780586840146239,5.988696488696488,0.060872349467399285
+Combo_288 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5779277626645202,6.007984607984608,0.060609191430534476
+Combo_458 (7 feats),7,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5776641093735569,5.9997113997114,0.06183416210660655
+Combo_16 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GoalDiffPerGame_Lag1",0.5774886247676586,5.924531024531024,0.06294225821636
+Combo_321 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5773763727638168,5.955940355940356,0.06236489137693788
+Combo_184 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5772803202657429,5.966474266474267,0.06126736545304803
+Combo_58 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, Made_Playoffs_Lag1",0.5772442279942136,5.995622895622896,0.06033322946322207
+Combo_344 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5771672763585575,6.006878306878306,0.06078745369172051
+Combo_69 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5771195501947278,5.943145743145743,0.0618531641703081
+Combo_179 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5769729260715489,5.968302068302068,0.06316529932719203
+Combo_199 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5768415817337657,6.004377104377104,0.05911498113254563
+Combo_346 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5768243290723464,6.008080808080808,0.058881806355937476
+Combo_375 (6 feats),6,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5766706981715657,6.003030303030304,0.06071351781761807
+Combo_415 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5764618765978327,5.982876382876383,0.06244890591061085
+Combo_281 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.576428315344192,5.997883597883598,0.061545460682568984
+Combo_149 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5764112923553978,6.007311207311207,0.061137182291046185
+Combo_162 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5760907439457316,5.996536796536796,0.060227552379133305
+Combo_77 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1",0.5756825307480257,6.02034632034632,0.05972619408296289
+Combo_73 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5756741929657444,5.99004329004329,0.06182074910512824
+Combo_239 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5756650853844969,6.026599326599327,0.060792218865959466
+Combo_182 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5756002368216557,5.950312650312651,0.062004996257337804
+Combo_17 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Made_Playoffs_Lag1",0.5754977560604074,6.02053872053872,0.061132029079926035
+Combo_01 (2 feats),2,"PtsPct_Lag1, Pyth_PtsPct_Lag1",0.5754699217352264,5.97926887926888,0.062329506124179875
+Combo_10 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1",0.5754274358901262,5.9732082732082725,0.062202205975108
+Combo_381 (6 feats),6,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5751492656787245,6.018807118807118,0.06186608300662777
+Combo_50 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1",0.5751425972870617,5.97926887926888,0.06212941158505489
+Combo_111 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5751406528936006,6.068013468013468,0.059101200889601385
+Combo_82 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5751331108604377,6.055218855218855,0.059915030334715125
+Combo_145 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5750116875974616,5.979268879268878,0.06121370857626008
+Combo_80 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.57498141947527,6.055892255892257,0.05928079042787326
+Combo_66 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5748885613204154,5.962674362674363,0.06317466549243536
+Combo_245 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5748496346273638,6.08080808080808,0.058646231518194016
+Combo_52 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Made_Playoffs_Lag1",0.5747554337238645,6.019191919191919,0.06109447371802807
+Combo_71 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5747072209747927,5.9745550745550755,0.06298452204724429
+Combo_284 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5746627025325556,5.978643578643579,0.06312571223954924
+Combo_142 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5744733894813417,6.0046176046176045,0.062374489524190974
+Combo_148 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5744625355558937,5.997883597883598,0.06276752203376335
+Combo_67 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5744402964506802,6.038720538720539,0.061709907026199114
+Combo_325 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5743426191696339,6.00976430976431,0.061385777802030764
+Combo_290 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5742938469522709,6.008658008658008,0.061889777973375554
+Combo_49 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1",0.5742915984273816,5.979268879268878,0.061095201093494096
+Combo_356 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5742783046148487,6.015873015873018,0.06212260633400541
+Combo_207 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.574268528204875,6.080134680134679,0.05859315891908718
+Combo_141 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5742214744514413,6.003944203944204,0.061467195417395405
+Combo_64 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5742125953323591,6.004858104858105,0.06153505597684116
+Combo_51 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GoalDiffPerGame_Lag1",0.5742019866916928,5.991390091390091,0.06288044027867448
+Combo_353 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5741957191349946,6.092929292929292,0.058754517717202685
+Combo_324 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5740457189917223,6.0022126022126026,0.0625124383929075
+Combo_92 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.573904862169505,6.01000481000481,0.06259653338195671
+Combo_123 (4 feats),4,"PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5738736406799957,6.004425204425204,0.06303346893746285
+Combo_70 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5738212814180222,6.020105820105821,0.060549094571046645
+Combo_214 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5737691148767379,6.01048581048581,0.06297046323540577
+Combo_65 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5737466973463526,6.010918710918711,0.06249524198387208
+Combo_150 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5736226263730307,6.032467532467532,0.06182366932953398
+Combo_144 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5735872000364796,6.038720538720539,0.06165879952718573
+Combo_14 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1",0.5733743568715025,6.003751803751803,0.061186518107208494
+Combo_38 (3 feats),3,"PtsPct_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5733556565078751,6.022607022607023,0.0629502164298506
+Combo_181 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5733340679708167,6.003511303511304,0.06243872941843726
+Combo_360 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5731964672332002,6.038287638287639,0.06120450822946855
+Combo_195 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5731608186443005,6.032467532467533,0.059548401019360715
+Combo_13 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1",0.5731202081109861,6.016979316979317,0.06240270159085661
+Combo_28 (3 feats),3,"PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1",0.573101936542211,6.019240019240019,0.05971558630804716
+Combo_126 (4 feats),4,"PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5730440137628686,5.998124098124098,0.06172631739220404
+Combo_437 (7 feats),7,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5729378380812337,6.00889850889851,0.06203108293057529
+Combo_19 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1",0.5729316944092441,6.061279461279461,0.05962806001555323
+Combo_358 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5728272361114389,6.018326118326119,0.061748134397698703
+Combo_25 (3 feats),3,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1",0.5727701993184011,6.09023569023569,0.058657448594604096
+Combo_96 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5727656872382022,6.090909090909091,0.05872911370491782
+Combo_251 (5 feats),5,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5727178037051767,6.022607022607023,0.06219938981278534
+Combo_15 (3 feats),3,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Top3_Pts_Lag1",0.572716548043574,6.0113516113516114,0.062337375511329916
+Combo_285 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5726967310927571,6.038720538720539,0.06168176430050909
+Combo_348 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5726913091727083,6.074747474747475,0.05881925518711651
+Combo_201 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5725957302537389,6.067340067340068,0.05918696667280468
+Combo_343 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5724469394731684,6.0360269360269365,0.059161583168430704
+Combo_185 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5722848352718604,6.021885521885522,0.06192856431167075
+Combo_359 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5722824653643547,6.049110149110149,0.0623354411496524
+Combo_143 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5722562109220534,5.9972582972582975,0.06306276168955387
+Combo_43 (3 feats),3,"PtsPct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.5721324314053987,6.017412217412218,0.06270439929247523
+Combo_72 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5718659885009735,6.0586820586820584,0.061180074022656815
+Combo_08 (2 feats),2,"PtsPct_Lag1, GoalDiffPerGame_Lag1",0.5718626056711379,6.004184704184706,0.06275551196874508
+Combo_176 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5718456728400008,6.02977392977393,0.06158485803431513
+Combo_219 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5717703059036446,6.043674843674844,0.06113038763491943
+Combo_180 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5717658160169427,6.044781144781144,0.06173192437718922
+Combo_183 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5717143998778961,6.051274651274652,0.06063603892013354
+Combo_87 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1",0.5716956798051576,6.052910052910054,0.06293509900387108
+Combo_68 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5716813593765242,6.022799422799423,0.06130822667158551
+Combo_48 (4 feats),4,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1",0.5716376342297731,6.02886002886003,0.06235403663635077
+Combo_286 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5715725306431662,6.037421837421837,0.06246172731092017
+Combo_125 (4 feats),4,"PtsPct_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5715188788005847,6.0439153439153435,0.06229622479955348
+Combo_178 (5 feats),5,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5714762991396639,6.0636363636363635,0.061197918322361856
+Combo_220 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.571448225485856,6.044348244348243,0.0616775530565528
+Combo_254 (5 feats),5,"PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5713627635376001,6.0495430495430496,0.06237513131829778
+Combo_217 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1",0.571352704598389,6.0039442039442035,0.06167644581355305
+Combo_41 (3 feats),3,"PtsPct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5711924336509667,6.015632515632515,0.06162789213957827
+Combo_108 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5710874316550667,6.053535353535353,0.059139682907682095
+Combo_45 (3 feats),3,"PtsPct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.571055171187179,6.0636363636363635,0.061627483983680766
+Combo_322 (6 feats),6,"PtsPct_Lag1, Pyth_PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5710356408803174,6.058249158249158,0.06126211632986057
+Combo_377 (6 feats),6,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5710258872105983,6.093602693602693,0.058620901889340084
+Combo_104 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5709086963227452,6.045262145262146,0.05960522104752491
+Combo_94 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5706698752311317,6.067484367484368,0.06160868080269817
+Combo_79 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, Made_Playoffs_Lag1",0.570593979712905,6.094420394420395,0.059122954338648066
+Combo_23 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GoalDiffPerGame_Lag1",0.5704533144857165,6.034247234247235,0.06264396628432678
+Combo_118 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5703967815606155,6.111111111111112,0.059017545965152844
+Combo_128 (4 feats),4,"PtsPct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5703423896727794,6.069023569023568,0.06112617766767381
+Combo_205 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5701339733708622,6.092929292929293,0.05935323010602714
+Combo_216 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5698965387798458,6.074218374218373,0.062261404581179125
+Combo_90 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.569550533483874,6.022126022126022,0.0615823991946487
+Combo_129 (4 feats),4,"PtsPct_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5692179344393667,6.07080327080327,0.061686128666058715
+Combo_255 (5 feats),5,"PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.569214137144588,6.087878787878788,0.06119923435666166
+Combo_212 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5692029667777129,6.033621933621934,0.062048052136534686
+Combo_241 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.568871254495741,6.08080808080808,0.058936253932017964
+Combo_81 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5688336796069575,6.098316498316499,0.059214168600728326
+Combo_238 (5 feats),5,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5688211409759536,6.08989898989899,0.059142802299568434
+Combo_35 (3 feats),3,"PtsPct_Lag1, PDO_Lag1, Made_Playoffs_Lag1",0.5687453063327421,6.097643097643098,0.058694834865366204
+Combo_18 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1",0.5687037168522275,6.063203463203464,0.05970762899120893
+Combo_197 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5683685371882576,6.082972582972584,0.0592305461550612
+Combo_253 (5 feats),5,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1, Made_Playoffs_Lag1",0.5683621623349863,6.056709956709957,0.06177175988597117
+Combo_248 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5683459584170136,6.12996632996633,0.058868326087963864
+Combo_30 (3 feats),3,"PtsPct_Lag1, GA_PerGame_Lag1, Made_Playoffs_Lag1",0.5682397809608126,6.106541606541606,0.05912359856946569
+Combo_31 (3 feats),3,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1",0.568129644884381,6.086195286195286,0.05933365969583715
+Combo_121 (4 feats),4,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, GoalDiffPerGame_Lag1",0.5679088279791705,6.065464165464165,0.06206835756909505
+Combo_76 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1",0.5678715026192402,6.057142857142856,0.05966175060378152
+Combo_113 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5677452300170897,6.104377104377105,0.05886260715776321
+Combo_106 (4 feats),4,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5671595216096506,6.0950937950937965,0.05926932491326497
+Combo_116 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5657550375685183,6.134680134680135,0.05871338291816828
+Combo_27 (3 feats),3,"PtsPct_Lag1, GA_PerGame_Lag1, PIM_PerGame_Lag1",0.5651916082160651,6.099134199134198,0.05968579112599173
+Combo_03 (2 feats),2,"PtsPct_Lag1, GA_PerGame_Lag1",0.5647295452465381,6.105194805194805,0.05970984905217611
+Combo_110 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5641819683462702,6.103703703703704,0.059242812030443785
+Combo_33 (3 feats),3,"PtsPct_Lag1, PDO_Lag1, Top3_Pts_Lag1",0.5640809318590745,6.097643097643098,0.05998391610937912
+Combo_243 (5 feats),5,"PtsPct_Lag1, PDO_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5635553582430766,6.123232323232323,0.058937145148717465
+Combo_91 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5630185783248286,6.089033189033189,0.05959217423649976
+Combo_24 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Made_Playoffs_Lag1",0.5627811549013937,6.11933621933622,0.05986154045681034
+Combo_114 (4 feats),4,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5621922043835519,6.129292929292929,0.05941059247980519
+Combo_04 (2 feats),2,"PtsPct_Lag1, PDO_Lag1",0.5609612314457864,6.134006734006733,0.05964078843647021
+Combo_22 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1",0.560957083453021,6.119095719095719,0.06088947406609699
+Combo_213 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.560906525889302,6.102260702260702,0.06009514866311325
+Combo_32 (3 feats),3,"PtsPct_Lag1, PDO_Lag1, PIM_PerGame_Lag1",0.5603597472999984,6.146801346801348,0.05926544767787975
+Combo_218 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5602050297337875,6.101154401154402,0.0596953645925697
+Combo_21 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1",0.5595911955415107,6.094853294853294,0.060170025385082565
+Combo_93 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5591660114499718,6.14963924963925,0.05994033212904742
+Combo_127 (4 feats),4,"PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5582966793215214,6.155699855699856,0.05971506924724796
+Combo_88 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5580625990522304,6.156132756132757,0.060439053446621864
+Combo_89 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5576991335766911,6.106541606541606,0.06029570744786414
+Combo_86 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5576860254395938,6.124723424723425,0.0612417410208784
+Combo_42 (3 feats),3,"PtsPct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.5574884999822457,6.167821067821069,0.05963612244400524
+Combo_85 (4 feats),4,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.557471012379081,6.0883597883597895,0.06056395592808806
+Combo_09 (2 feats),2,"PtsPct_Lag1, Made_Playoffs_Lag1",0.5574300374091423,6.18049543049543,0.05986267253579205
+Combo_357 (6 feats),6,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.557342979738147,6.138624338624338,0.060158710378298834
+Combo_40 (3 feats),3,"PtsPct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5572534773348963,6.118662818662818,0.06029451937364032
+Combo_07 (2 feats),2,"PtsPct_Lag1, Top3_Pts_Lag1",0.5570909343502567,6.118662818662818,0.06088246876299638
+Combo_06 (2 feats),2,"PtsPct_Lag1, PIM_PerGame_Lag1",0.5569982483284499,6.130784030784031,0.060186432549190365
+Combo_215 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.556878525779518,6.144011544011544,0.06044995624194347
+Combo_39 (3 feats),3,"PtsPct_Lag1, Team_SV_Pct_Lag1, Made_Playoffs_Lag1",0.5560965469855151,6.18037518037518,0.06043076868299957
+Combo_211 (5 feats),5,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5560539617486895,6.106541606541606,0.06064580561378081
+Combo_20 (3 feats),3,"PtsPct_Lag1, SpecialTeams_Index_Lag1, Team_SV_Pct_Lag1",0.5559651749586249,6.142905242905242,0.06117696280573482
+Combo_44 (3 feats),3,"PtsPct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5558508024262863,6.192496392496394,0.05995727074756407
+Combo_00 (1 feats),1,PtsPct_Lag1,0.5556814801137615,6.146272246272247,0.06092848629667697
+Combo_37 (3 feats),3,"PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1",0.5549059341052138,6.130784030784031,0.06122018596215122
+Combo_124 (4 feats),4,"PtsPct_Lag1, Team_SV_Pct_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5548206327882869,6.18037518037518,0.06044249135656956
+Combo_02 (2 feats),2,"PtsPct_Lag1, SpecialTeams_Index_Lag1",0.554223122903388,6.14872534872535,0.06094424019271973
+Combo_05 (2 feats),2,"PtsPct_Lag1, Team_SV_Pct_Lag1",0.5541150686865449,6.155026455026455,0.06118937361099785
+Combo_36 (3 feats),3,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1",0.5540380612897644,6.1368446368446365,0.06056978993542122
+Combo_120 (4 feats),4,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1",0.5539963899790086,6.130784030784032,0.06063912994707361
+Combo_122 (4 feats),4,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Made_Playoffs_Lag1",0.55235567735969,6.1621933621933636,0.060132789596960536
+Combo_252 (5 feats),5,"PtsPct_Lag1, Team_SV_Pct_Lag1, PIM_PerGame_Lag1, Top3_Pts_Lag1, Made_Playoffs_Lag1",0.5502692372954584,6.198556998556998,0.06018533442576122

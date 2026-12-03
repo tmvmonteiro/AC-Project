@@ -1,11 +1,9 @@
 season,tmID,predicted_rank,actual_rank,rank_discrepancy_spots,miss_direction,sports_analytics_explanation
-2008,BOS,24,2,22,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
-2009,PHO,26,4,22,Overperformed vs Prediction,Tip-off of franchise turnaround under Dave Tippett & Bryzgalov Vezina season.
-2001,NYI,29,8,20,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
-2003,SJS,24,3,20,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
-2006,PIT,29,9,20,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
-2007,PHI,30,10,19,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
-2000,FLO,8,26,18,Underperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
-2005,BOS,7,25,18,Underperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
-1998,TOR,23,5,18,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
-2005,CAR,21,3,17,Overperformed vs Prediction,Unforeseen goaltending volatility / key player injuries.
+2008,BOS,24,2,22,Underestimated (Finished Better),Team outperformed prior-year projection by 22 standings spots.
+2009,PHO,26,4,22,Underestimated (Finished Better),Team outperformed prior-year projection by 22 standings spots.
+2001,NYI,29,8,21,Underestimated (Finished Better),Team outperformed prior-year projection by 21 standings spots.
+2006,PIT,29,8,21,Underestimated (Finished Better),Team outperformed prior-year projection by 21 standings spots.
+2003,SJS,24,3,21,Underestimated (Finished Better),Team outperformed prior-year projection by 21 standings spots.
+2007,PHI,30,10,20,Underestimated (Finished Better),Team outperformed prior-year projection by 20 standings spots.
+2000,FLO,8,26,18,Overestimated (Finished Worse),Team underperformed prior-year projection by 18 standings spots.
+2005,CAR,21,3,18,Underestimated (Finished Better),Team outperformed prior-year projection by 18 standings spots.

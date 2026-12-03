@@ -1,12 +1,22 @@
-=== WHITE-BOX LOGISTIC REGRESSION (LOG-ODDS) ===
-LogOdds(InSeasonChange) = -0.0047 -0.0890 * z(GoalDiffPerGame_Lag1) +0.0602 * z(PtsPct_Lag1) -0.1712 * z(PtsPct_Trend) +0.1372 * z(GA_PerGame_Lag1) +0.1202 * z(Made_Playoffs_Lag1)
+=== WHITE-BOX DECISION TREE RULES (COACH CHANGE, Depth=3) ===
+|--- PtsPct_Trend <= 0.1235
+|   |--- PtsPct_Lag1 <= 0.5793
+|   |   |--- GA_PerGame_Lag1 <= 2.9207
+|   |   |   |--- class: 0
+|   |   |--- GA_PerGame_Lag1 >  2.9207
+|   |   |   |--- class: 1
+|   |--- PtsPct_Lag1 >  0.5793
+|   |   |--- PtsPct_Lag1 <= 0.6296
+|   |   |   |--- class: 1
+|   |   |--- PtsPct_Lag1 >  0.6296
+|   |   |   |--- class: 0
+|--- PtsPct_Trend >  0.1235
+|   |--- class: 0
 
-=== WHITE-BOX DECISION TREE RULES (DEPTH=3, BALANCED, PRUNED ccp_alpha=0.01) ===
-|--- GA_PerGame_Lag1 <= 2.93
-|   |--- PtsPct_Lag1 <= 0.59
-|   |   |--- class: 0
-|   |--- PtsPct_Lag1 >  0.59
-|   |   |--- class: 1
-|--- GA_PerGame_Lag1 >  2.93
-|   |--- class: 1
-
+=== WHITE-BOX LOGISTIC REGRESSION (Standardized Log-Odds) ===
+Intercept: -0.0053
+  GA_PerGame_Lag1          : +0.12256
+  PtsPct_Trend             : -0.15182
+  PtsPct_Lag1              : +0.02116
+  GoalDiffPerGame_Lag1     : -0.05328
+  Made_Playoffs_Lag1       : +0.10622

@@ -1,5 +1,5 @@
 algorithm,cv_mae,best_params_json,tuning_window,search_time_s
-RandomForest,17.532363212488878,"{""m__max_depth"": 8}",1995-2008,7.644078162000369
-GradientBoosting,17.805391167168192,"{""m__max_depth"": 4}",1995-2008,25.711840514999494
-KNN,17.822717556960658,"{""m__n_neighbors"": 41}",1995-2008,1.6459648780000862
-DecisionTree,18.411802861305038,"{""m__max_depth"": 7, ""m__min_samples_leaf"": 40}",1995-2008,2.0041723719987203
+RandomForest,17.3857,"{""m__max_depth"": 10, ""m__min_samples_leaf"": 10}",1995-2008,5.43
+GradientBoosting,17.7161,"{""m__learning_rate"": 0.06, ""m__max_depth"": 4, ""m__n_estimators"": 80}",1995-2008,26.938
+KNN,17.8229,"{""m__n_neighbors"": 41}",1995-2008,1.032
+DecisionTree,18.4095,"{""m__max_depth"": 7, ""m__min_samples_leaf"": 35}",1995-2008,1.108
